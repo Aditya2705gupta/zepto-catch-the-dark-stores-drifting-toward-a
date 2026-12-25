@@ -1,0 +1,27 @@
+{
+  "track": "data",
+  "teardown": "phone",
+  "dataSource": {
+    "kind": "synthetic",
+    "urls": [],
+    "why": "Synthetic: per-store hygiene data (inspections, near-expiry stock, spoilage complaints) is not public, and the App Store review feed is now disallowed by itunes.apple.com/robots.txt (/*/rss/*, /search*, checked 2026-12-26)."
+  },
+  "title": "Flag the dark stores going stale weeks before a food inspector does",
+  "summary": "Maharashtra's FDA suspended a Zepto dark store's food licence in Nov 2026 while customers had been reporting rotten and expired food for months. I built a weekly screen that ranks 60 synthetic Maharashtra dark stores by quality complaints per 1,000 fresh orders, with an anomaly model and the SKUs behind each rise. Of the 7 stores it flags, the audit confirms 6, against 2 of 7 when stores are ranked by raw complaint count.",
+  "pitch": "A weekly fresh-quality screen for Zepto's dark stores: complaints per 1,000 fresh orders plus an anomaly flag. On synthetic data, 6 of 7 flagged stores failed the audit, a median 4 weeks ahead.",
+  "headlineMetric": "audit-confirmed share of flagged stores: 2 of 7 (most complaints) → 6 of 7 (rate screen with anomaly flag)",
+  "skills": [
+    "SQL",
+    "Python",
+    "Machine learning (anomaly detection)",
+    "Tableau",
+    "Business analysis",
+    "Data visualisation"
+  ],
+  "intro": {
+    "problem": "Complaints about rotten, expired and damaged fresh food end in a chat refund. Nobody adds them up per dark store, so a store can drift for months.",
+    "evidence": "In Nov 2026 the Maharashtra FDA suspended the licence of Zepto's Sakinaka dark store over cockroaches and expired food kept with sale stock, while reviews had reported rotten and expired items for months.",
+    "solution": "A weekly screen that turns those complaints into a rate per 1,000 fresh orders for every store, flags the ones drifting up, names the SKUs behind it and drafts an audit brief.",
+    "tryFirst": "Report the rotten tomatoes in the phone, then flip to the Zepto team view and rank stores by raw count to see why rates beat counts."
+  }
+}

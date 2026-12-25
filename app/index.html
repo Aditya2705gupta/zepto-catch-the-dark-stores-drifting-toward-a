@@ -1,24 +1,261 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Catch the dark stores drifting toward a food-safety failure before the FDA does</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root { --page: #f0f2f5; --panel: #fff; --text: #1c1e21; --text-2: #65676b; --line: #e4e6eb; --blue: #0866ff; }
+    /* Hub design master (templates/design/tokens.css); accent set to Zepto purple, taken from the logo. */
+    :root {
+      --font: "Figtree", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      --bg: #f1f4f7; --surface: #fff; --surface-2: #e9eef2; --line: rgba(5, 54, 89, .1); --line-strong: #ccd3db;
+      --text: #0a1317; --text-2: #445564; --text-3: #5f6f7d;
+      --accent: #8a0ccb; --accent-ink: #fff; --accent-soft: #f3e6fc;
+      --pos: #0d7a24; --pos-soft: #dff2e3; --warn: #753f07; --warn-soft: #fbf0d0; --neg: #b3112e; --neg-soft: #fbe3e6;
+      --blue: #0057b8; --blue-soft: #e3eefb;
+      --today: #a4b0bc; --track: #e1e6eb; --focus: #0064e0;
+      --stage: #0a1317; --on-stage: #fff; --on-stage-2: rgba(255, 255, 255, .64); --stage-line: rgba(255, 255, 255, .14); --stage-accent: #d9a6ff;
+      --shadow-low: 0 1px 1px rgba(0, 0, 0, .1), 0 2px 8px rgba(0, 0, 0, .1);
+      --shadow-med: 0 1px 2px rgba(0, 0, 0, .1), 0 2px 12px rgba(0, 0, 0, .1);
+      --shadow-high: 0 2px 2px rgba(0, 0, 0, .1), 0 8px 24px rgba(0, 0, 0, .1);
+      --shadow-device: 0 12px 24px rgba(0, 0, 0, .2), 0 40px 80px rgba(0, 0, 0, .35);
+      --r-inner: 8px; --r-el: 12px; --r-con: 16px;
+      --panel: var(--surface); --bar-dark: #26303d;
+      /* the phone keeps Zepto's own light look in both themes */
+      --zp: #8a0ccb; --zp-soft: #f4e8fd; --app-bg: #f3f3f6; --app-text: #1c1c1f; --app-text-2: #62626b; --app-line: #e6e6ec;
+    }
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #111112; --surface: #1f1f22; --surface-2: #28292c; --line: rgba(242, 244, 246, .1); --line-strong: #494d53;
+      --text: #dfe2e5; --text-2: #b0b5bb; --text-3: #8f959d;
+      --accent: #b765f0; --accent-ink: #120019; --accent-soft: #2d1a3b;
+      --pos: #5cc08f; --pos-soft: #16291e; --warn: #f2c00b; --warn-soft: #2e2711; --neg: #ff8a93; --neg-soft: #3a1d20;
+      --blue: #8cbcff; --blue-soft: #172a45;
+      --today: #6f747c; --track: #2c2e33; --focus: #3e9efb; --bar-dark: #000;
+      --stage: #000; --shadow-low: 0 1px 1px rgba(0, 0, 0, .2), 0 2px 8px rgba(0, 0, 0, .2);
+      --shadow-med: 0 1px 2px rgba(0, 0, 0, .2), 0 2px 12px rgba(0, 0, 0, .2);
+    }
     * { box-sizing: border-box; }
-    body { font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; color: var(--text); background: var(--page); }
-    header, main, footer { max-width: 960px; margin: 0 auto; padding: 0 20px; }
-    header { display: flex; align-items: center; gap: 12px; padding-top: 24px; }
-    h1 { font-size: 22px; margin: 0; flex: 1; }
-    .panel { background: var(--panel); border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,.12); padding: 20px; margin: 16px 0; }
-    .btn { border: 0; border-radius: 6px; padding: 8px 12px; font: 600 14px system-ui, sans-serif; background: var(--line); cursor: pointer; }
-    .btn-blue { background: var(--blue); color: #fff; }
-    footer { color: var(--text-2); font-size: 13px; padding-bottom: 32px; }
-    dialog { border: 0; border-radius: 10px; padding: 24px; width: min(440px, calc(100vw - 32px)); max-width: none; box-sizing: border-box; box-shadow: 0 8px 30px rgba(0,0,0,.2); }
+    [hidden] { display: none !important; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 14px/20px var(--font); }
+    button, select, input { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+    .num, td.n, th.n { font-variant-numeric: tabular-nums; }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+    h2 { font-size: 17px; line-height: 24px; font-weight: 600; margin: 0 0 12px; }
+
+    .topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
+    .topbar .wrap { display: flex; align-items: center; gap: 12px; min-height: 60px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
+    .mark { width: 24px; height: 24px; border-radius: 6px; background: var(--accent); color: #fff; display: grid; place-items: center; flex: none; }
+    .topbar h1 { font-size: 17px; line-height: 24px; font-weight: 600; margin: 0; }
+    .topbar .sub { color: var(--text-2); font-size: 12px; padding-left: 12px; border-left: 1px solid var(--line-strong); }
+    .topbar .actions { margin-left: auto; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .btn { border: 1px solid var(--line-strong); background: var(--surface); border-radius: var(--r-inner); height: 36px; padding: 0 16px; cursor: pointer; font-size: 14px; font-weight: 500; box-shadow: 0 1px 2px rgba(0, 0, 0, .05); }
+    .btn:hover { background: var(--surface-2); }
+    .btn-accent { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); box-shadow: 0 1px 2px rgba(0, 0, 0, .15); }
+    .btn-accent:hover { background: var(--accent); filter: brightness(1.06); }
+
+    .switch { position: relative; width: 32px; height: 18px; border-radius: 9px; border: 0; padding: 0; background: var(--line-strong); cursor: pointer; flex: none; }
+    .switch .knob { position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, .2); }
+    @media (prefers-reduced-motion: no-preference) { .switch .knob { transition: transform .175s cubic-bezier(.24, 1, .4, 1); } }
+    .switch[aria-checked="true"] { background: var(--accent); }
+    .switch[aria-checked="true"] .knob { transform: translateX(14px); }
+    .theme { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 500; color: var(--text-2); }
+
+    /* the stage: the one dark band */
+    .stage { background: var(--stage); color: var(--on-stage); }
+    .stage .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 640px); gap: 48px; align-items: center; padding-top: 56px; padding-bottom: 56px; }
+    .kicker { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 20px; padding: 4px 12px; border: 1px solid var(--stage-line); border-radius: 99px; font-size: 12px; color: var(--on-stage-2); }
+    .kicker::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--stage-accent); }
+    .headline { font-size: 40px; line-height: 50px; font-weight: 400; letter-spacing: -.02em; margin: 0 0 24px; max-width: 560px; }
+    .stat { display: flex; align-items: center; gap: 14px; margin: 0; }
+    .stat b { font-size: 42px; line-height: 52px; font-weight: 400; letter-spacing: -.02em; color: var(--stage-accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .stat span { font-size: 14px; color: var(--on-stage); font-weight: 500; }
+    .stat small { display: block; font-size: 12px; color: var(--on-stage-2); font-weight: 400; }
+
+    .story { background: var(--surface); color: var(--text); border-radius: var(--r-con); box-shadow: var(--shadow-med); padding: 20px 24px; display: grid; gap: 16px; }
+    .flow-row { display: grid; grid-template-columns: 56px 1fr; gap: 8px; align-items: start; }
+    .flow-row + .flow-row { border-top: 1px solid var(--line); padding-top: 16px; }
+    .flow-label { font-size: 12px; font-weight: 600; color: var(--text-2); padding-top: 4px; }
+    .flow-label.fix { color: var(--pos); }
+    .flow { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; row-gap: 12px; }
+    .flow li { position: relative; padding: 30px 12px 0 0; font-size: 12px; line-height: 16px; font-weight: 500; flex: 1 1 0; min-width: 84px; max-width: 150px; }
+    .flow li::before { content: ""; position: absolute; top: 0; left: 0; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--line-strong); background: var(--surface); z-index: 1; }
+    .flow li::after { content: ""; position: absolute; top: 11px; left: 30px; right: 6px; height: 2px; border-radius: 1px; background: var(--line-strong); }
+    .flow li:last-child::after { display: none; }
+    .flow li.bad { color: var(--neg); } .flow li.bad::before { border-color: var(--neg); background: var(--neg-soft); }
+    .flow li.bad::after { background: var(--neg); opacity: .5; }
+    .flow li.new { font-weight: 600; } .flow li.new::before { background: var(--text); border-color: var(--text); }
+    .flow li.good { color: var(--pos); font-weight: 600; } .flow li.good::before { background: var(--pos); border-color: var(--pos); }
+    .flow-note { margin: 0 0 0 64px; font-size: 12px; color: var(--text-2); min-height: 32px; }
+
+    .switchbar { display: flex; align-items: center; gap: 12px 24px; flex-wrap: wrap; padding: 32px 0 24px; }
+    .viewswitch { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 99px; padding: 8px 16px; box-shadow: var(--shadow-low); }
+    .viewswitch .side { color: var(--text-2); cursor: pointer; white-space: nowrap; }
+    .viewswitch .side.on { color: var(--text); font-weight: 600; }
+    .live { margin: 0; font-size: 13px; color: var(--text-2); display: flex; align-items: center; gap: 8px; }
+    .live b { color: var(--text); font-weight: 600; white-space: nowrap; }
+    .live-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #0d8626; box-shadow: 0 0 0 4px var(--pos-soft); }
+    main.wrap { padding-bottom: 64px; }
+    .side-tag { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 99px; padding: 2px 10px; margin-bottom: 8px; background: var(--accent-soft); color: var(--accent); }
+    [data-theme="dark"] .side-tag { color: var(--text); }
+    .team .side-tag { background: var(--surface-2); color: var(--text); }
+
+    /* customer side: phone first, controls beside it */
+    .cust:not([hidden]) { display: grid; grid-template-columns: 376px minmax(0, 520px); gap: 56px; align-items: start; }
+    .seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--r-inner); overflow: hidden; background: var(--surface); }
+    .seg input { position: absolute; opacity: 0; pointer-events: none; }
+    .seg label { padding: 7px 14px; cursor: pointer; font-size: 14px; font-weight: 500; border-left: 1px solid var(--line-strong); }
+    .seg label:first-of-type { border-left: 0; }
+    .seg input:checked + label { background: var(--accent); color: var(--accent-ink); }
+    .seg input:focus-visible + label { outline: 2px solid var(--focus); outline-offset: -2px; }
+    .howto { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-el); box-shadow: var(--shadow-low); padding: 14px 16px 14px 64px; min-height: 84px; font-size: 15px; font-weight: 500; margin: 16px 0; }
+    .howto::before { content: ""; position: absolute; left: 16px; top: 14px; width: 36px; height: 36px; border-radius: 9px; background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='14' height='20' x='5' y='2' rx='2' ry='2'/%3E%3Cpath d='M12 18h.01'/%3E%3C/svg%3E") center / 18px no-repeat; }
+    .howto b { display: block; font-size: 12px; color: var(--accent); font-weight: 600; margin-bottom: 2px; }
+    [data-theme="dark"] .howto b { color: var(--text-2); }
+    .timeline { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+    .timeline li { display: grid; grid-template-columns: 24px 1fr; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--text-2); }
+    .timeline li i { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--line-strong); }
+    .timeline li.done { color: var(--text); } .timeline li.done i { background: var(--text); border-color: var(--text); }
+    .timeline li.bad { color: var(--neg); } .timeline li.bad i { background: var(--neg-soft); border-color: var(--neg); }
+    .timeline li.good { color: var(--pos); font-weight: 600; } .timeline li.good i { background: var(--pos); border-color: var(--pos); }
+    .row-btns { display: flex; gap: 12px; margin-top: 16px; }
+
+    .phone { position: relative; width: 360px; height: 720px; border: 8px solid #0d0d0f; border-radius: 36px; overflow: hidden; display: flex; flex-direction: column; background: var(--app-bg); color: var(--app-text); box-shadow: var(--shadow-device); order: -1; }
+    .phone > * { flex-shrink: 0; }
+    .ph-status { display: flex; justify-content: space-between; padding: 8px 20px 4px; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; background: #fff; color: #1c1c1f; }
+    .appbar { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; background: #fff; border-bottom: 1px solid var(--app-line); }
+    .appbar img { height: 22px; width: auto; display: block; }
+    .appbar span { font-weight: 600; font-size: 13px; color: var(--app-text-2); }
+    .ph-scroll { flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+    .screen { padding: 14px 12px; display: grid; gap: 12px; align-content: start; }
+    .acard { background: #fff; border-radius: 12px; padding: 14px; display: grid; gap: 8px; }
+    .acard h3 { margin: 0; font-size: 15px; font-weight: 700; }
+    .ph-sub { font-size: 12px; color: var(--app-text-2); margin: 0; }
+    .items { display: grid; gap: 0; }
+    .item { display: flex; align-items: center; gap: 10px; padding: 8px 0; font-size: 13px; border-top: 1px solid var(--app-line); background: none; border-left: 0; border-right: 0; border-bottom: 0; text-align: left; width: 100%; color: var(--app-text); }
+    .item .thumb { width: 32px; height: 32px; border-radius: 8px; background: var(--zp-soft); flex: none; display: grid; place-items: center; color: var(--zp); }
+    .item span:nth-child(2) { flex: 1; }
+    .item span:last-child { color: var(--app-text-2); font-variant-numeric: tabular-nums; }
+    button.item { cursor: pointer; }
+    button.item[aria-pressed="true"] { background: var(--zp-soft); border-radius: 8px; padding-left: 6px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { border: 1.5px solid var(--app-line); background: #fff; border-radius: 99px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--app-text); }
+    .chip[aria-pressed="true"] { border-color: var(--zp); color: var(--zp); background: var(--zp-soft); }
+    .abtn { border: 0; border-radius: 10px; padding: 12px; font-size: 15px; font-weight: 700; background: var(--zp); color: #fff; cursor: pointer; width: 100%; }
+    .abtn:disabled { background: #d8d4de; color: #6b6874; cursor: not-allowed; }
+    .phone :focus-visible { outline: 2px solid var(--zp); outline-offset: 2px; }
+    .status { border-radius: 12px; padding: 14px; display: grid; gap: 8px; background: #fff; }
+    .status strong { font-size: 16px; display: flex; align-items: center; gap: 8px; }
+    .status p { margin: 0; font-size: 13px; line-height: 18px; color: var(--app-text-2); }
+    .st-ok strong { color: #0d7a24; } .st-bot strong { color: var(--app-text); }
+    .bubble { background: var(--app-bg); border-radius: 12px 12px 12px 4px; padding: 10px 12px; font-size: 13px; line-height: 18px; }
+    .ph-more { padding: 0 12px 16px; display: grid; gap: 10px; }
+    .ph-card { background: #fff; border-radius: 12px; padding: 12px 14px; font-size: 13px; line-height: 18px; display: grid; gap: 8px; }
+    .ph-card h4 { margin: 0; font-size: 14px; font-weight: 700; }
+    .ph-li { display: flex; justify-content: space-between; gap: 12px; }
+    .ph-li + .ph-li { border-top: 1px solid var(--app-line); padding-top: 8px; }
+    .ph-li span:last-child { color: var(--app-text-2); font-size: 12px; }
+    .ph-nav { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; background: #fff; border-top: 1px solid var(--app-line); padding: 8px 0 10px; font-size: 11px; color: #6b6b72; text-align: center; }
+    .ph-nav .on { color: var(--zp); font-weight: 700; }
+    @media (prefers-reduced-motion: no-preference) { .pulse { animation: nudge 1.6s ease-in-out infinite; } }
+    @keyframes nudge { 0%, 100% { box-shadow: 0 0 0 0 rgba(138, 12, 203, .5); } 50% { box-shadow: 0 0 0 6px rgba(138, 12, 203, 0); } }
+
+    /* team side: flat cards with a border and dark "internal" title bars */
+    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-con); overflow: hidden; }
+    .panel + .panel, .grid2 + .panel, .panel + .grid2 { margin-top: 16px; }
+    .grid2 { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px; }
+    .grid2 .panel + .panel { margin-top: 0; }
+    .panel-bar { background: var(--bar-dark); color: #fff; padding: 10px 18px; font-weight: 600; font-size: 14px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .panel-bar span { font-weight: 400; opacity: .8; }
+    .panel-body { padding: 18px; }
+    .src-note { margin: 0 0 16px; padding: 8px 12px; background: var(--warn-soft); color: var(--warn); border-radius: var(--r-inner); font-size: 13px; min-height: 52px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: flex-end; margin-bottom: 16px; }
+    .lbl { font-weight: 600; font-size: 13px; margin-bottom: 6px; display: block; }
+    select { height: 36px; padding: 0 8px; border-radius: var(--r-inner); border: 1px solid var(--line-strong); background: var(--surface); color: var(--text); }
+    input[type=range] { width: 220px; max-width: 100%; accent-color: var(--accent); }
+    .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+    .kpi { padding: 12px 12px 12px 0; min-width: 0; }
+    .kpi + .kpi { padding-left: 14px; border-left: 1px solid var(--line); }
+    .kpi .label { font-size: 12px; color: var(--text-2); }
+    .kpi b { display: block; font-size: 24px; line-height: 32px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .table-wrap { overflow-x: auto; min-height: 560px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th { text-align: left; font-size: 12px; font-weight: 600; color: var(--text-2); padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+    td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+    td.n, th.n { text-align: right; white-space: nowrap; }
+    #rows tr { cursor: pointer; }
+    #rows tr:hover td { background: var(--surface-2); }
+    #rows tr.sel td { background: var(--accent-soft); }
+    #rows tr.ff td:first-child { box-shadow: inset 3px 0 0 #e9af08; }
+    .store-btn { background: none; border: 0; padding: 0; font-weight: 600; cursor: pointer; text-align: left; }
+    .meter { display: flex; align-items: center; gap: 8px; justify-content: flex-end; }
+    .meter .track { width: 64px; height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; }
+    .meter .fill { height: 100%; background: var(--today); }
+    tr.ff .meter .fill { background: var(--accent); }
+    .spark { display: block; }
+    .spark polyline { fill: none; stroke: var(--text-3); stroke-width: 1.5; }
+    tr.ff .spark polyline { stroke: var(--accent); }
+    .chg { display: inline-flex; align-items: center; gap: 4px; justify-content: flex-end; }
+    .chg.up { color: var(--neg); } .chg.down { color: var(--pos); } .chg.flat { color: var(--text-2); }
+    .badge { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 4px; padding: 1px 8px; white-space: nowrap; }
+    .b-ff { background: var(--warn-soft); color: var(--warn); }
+    .b-risk { background: var(--neg-soft); color: var(--neg); }
+    .b-pass { background: var(--pos-soft); color: var(--pos); }
+    .sku { font-size: 13px; } .sku small { color: var(--text-2); }
+    .sub { color: var(--text-2); font-size: 12px; }
+    .more { margin-top: 12px; }
+    .show-sm { display: none; }
+    .brief h3 { margin: 0 0 4px; font-size: 20px; line-height: 28px; font-weight: 600; }
+    .brief ul { margin: 8px 0 0; padding-left: 18px; }
+    .brief li { margin-bottom: 4px; }
+    .brief .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 12px 0; }
+    .brief .facts div { background: var(--surface-2); border-radius: var(--r-inner); padding: 8px 10px; }
+    .brief .facts b { display: block; font-size: 17px; font-variant-numeric: tabular-nums; }
+    .brief .facts span { font-size: 12px; color: var(--text-2); }
+    .brief-body { min-height: 300px; }
+    .cost-out { margin-top: 16px; display: grid; gap: 8px; font-size: 14px; min-height: 120px; }
+    .cost-out b { font-variant-numeric: tabular-nums; }
+    .cost-big { font-size: 24px; line-height: 32px; font-weight: 600; }
+    .verify p { margin: 0 0 8px; font-size: 14px; color: var(--text-2); }
+    .verify ul { margin: 0; padding-left: 18px; font-size: 14px; }
+    .verify li { margin-bottom: 4px; }
+    .verify a { color: var(--accent); font-weight: 600; }
+    [data-theme="dark"] .verify a { color: var(--blue); }
+    dialog { background: var(--surface); color: var(--text); border: 0; border-radius: var(--r-con); padding: 24px; width: min(440px, calc(100vw - 32px)); max-width: none; box-shadow: var(--shadow-high); }
     dialog dt { font-weight: 600; margin-top: 10px; } dialog dd { margin: 2px 0 0; color: var(--text-2); }
-    :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+    @media (max-width: 1060px) { .stage .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 40px; padding-bottom: 40px; } .headline { font-size: 30px; line-height: 38px; } .grid2 { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 960px) { .cust:not([hidden]) { grid-template-columns: minmax(0, 1fr); gap: 24px; } .phone { margin: 0 auto; } }
+    @media (max-width: 760px) {
+      .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kpi:nth-child(3) { padding-left: 0; border-left: 0; }
+      .kpi:nth-child(n+3) { border-top: 1px solid var(--line); }
+      .hide-sm { display: none; }
+      .show-sm { display: block; margin-top: 2px; }
+      td, th { padding: 8px 4px; }
+      .meter .track { display: none; }
+      .brief .facts { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .wrap { padding: 0 12px; }
+      .topbar .sub { display: none; }
+      .topbar .actions { margin-left: 0; }
+      .stat b { font-size: 34px; line-height: 42px; }
+      .story { padding: 16px; }
+      .flow-row { grid-template-columns: 1fr; }
+      .flow-note { margin-left: 0; }
+      .flow li { min-width: 0; padding-right: 6px; font-size: 11px; line-height: 14px; overflow-wrap: anywhere; }
+      .flow li::after { left: 28px; right: 2px; }
+      .phone { width: 100%; max-width: 360px; height: 680px; }
+      .panel-body { padding: 12px; }
+      .viewswitch { gap: 8px; padding: 8px 12px; } .viewswitch .side { font-size: 13px; }
+      .seg label { padding: 7px 10px; }
+    }
   </style>
   <script>
     // Live site only (*.vercel.app): the data comes from /api/data and usage goes to PostHog. Locally and in
@@ -40,44 +277,397 @@
       };
       document.head.append(s);
     }
+    // Theme before first paint: light unless the visitor chose dark.
+    document.documentElement.dataset.theme = localStorage.getItem("theme") === "dark" ? "dark" : "light";
   </script>
 </head>
 <body>
-  <header>
-    <h1>Catch the dark stores drifting toward a food-safety failure before the FDA does</h1>
-    <button class="btn" id="about">About</button>
-    <button class="btn btn-blue" id="g-start">Guide me</button>
+  <header class="topbar">
+    <div class="wrap">
+      <span class="mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+      <h1>Fresh-quality screen</h1>
+      <span class="sub">Prototype for Zepto, synthetic data</span>
+      <div class="actions">
+        <span class="theme">Dark theme <button class="switch" id="themetoggle" role="switch" aria-checked="false" aria-label="Dark theme"><span class="knob"></span></button></span>
+        <button class="btn btn-accent" id="g-start">Guide me</button>
+        <button class="btn" id="about">About</button>
+      </div>
+    </div>
   </header>
-  <main>
-    <section class="panel" id="app">
-      <!-- The prototype: one screen, real inputs that recompute results from the data in this folder. -->
+
+  <section class="stage" aria-label="The finding">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Quality complaints per 1,000 fresh orders, by dark store</p>
+        <p class="headline">Find the dark stores going stale before a food inspector does</p>
+        <p class="stat"><b id="stat-n">–</b><span id="stat-t">stores the screen flagged failed the audit<small>synthetic sample</small></span></p>
+      </div>
+      <section class="story" aria-label="The problem and the fix">
+        <div class="flow-row">
+          <span class="flow-label">Today</span>
+          <ol class="flow">
+            <li>Rotten tomatoes delivered</li><li class="bad">Chat bot, refund at best</li><li class="bad">Store never told</li><li class="bad">Ignored for months</li><li class="bad">FDA suspends the licence</li>
+          </ol>
+        </div>
+        <div class="flow-row">
+          <span class="flow-label fix">Fix</span>
+          <ol class="flow">
+            <li>Rotten tomatoes delivered</li><li class="new">Report counts toward the store's rate</li><li class="new">Store flagged on Monday's screen</li><li>Audit with a brief</li><li class="good">Fixed before an inspection</li>
+          </ol>
+        </div>
+        <p class="flow-note" id="flow-note"></p>
+      </section>
+    </div>
+  </section>
+
+  <div class="wrap switchbar">
+    <div class="viewswitch">
+      <span class="side side-c on" data-view="cust">Customer view</span>
+      <button class="switch" id="viewtoggle" role="switch" aria-checked="false" aria-label="Show the Zepto team view"><span class="knob"></span></button>
+      <span class="side side-t" data-view="team">Zepto team view</span>
+    </div>
+    <p class="live"><span class="live-dot" aria-hidden="true"></span><b>Live prototype</b> <span id="live-hint">Report a rotten item from a store that is drifting.</span></p>
+  </div>
+
+  <main class="wrap">
+    <section class="cust" id="cust" aria-labelledby="cust-title">
+      <div class="controls-c">
+        <span class="side-tag">Customer view</span>
+        <h2 id="cust-title">Reporting rotten tomatoes from your dark store</h2>
+        <div class="seg" role="radiogroup" aria-label="Version of the app">
+          <input type="radio" name="mode" id="m-today" value="today"><label for="m-today">Today's app</label>
+          <input type="radio" name="mode" id="m-fix" value="fix" checked><label for="m-fix">With the screen</label>
+        </div>
+        <div class="howto" id="howto" aria-live="polite"></div>
+        <ol class="timeline" id="timeline"></ol>
+        <div class="row-btns"><button class="btn" id="restart">Start over</button></div>
+      </div>
+      <div class="phone">
+        <div class="ph-status" aria-hidden="true"><span>9:41</span><span>4G 76%</span></div>
+        <div class="appbar"><img src="logo.png" alt="Zepto" width="66" height="22"><span>Order help</span></div>
+        <div class="ph-scroll">
+          <div class="screen" id="screen" aria-live="polite"></div>
+          <div class="ph-more" aria-hidden="true">
+            <div class="ph-card"><h4>Delivery address</h4><div class="ph-li"><span>Home</span><span>Mumbai</span></div></div>
+            <div class="ph-card"><h4>Bill summary</h4><div class="ph-li"><span>Item total</span><span>Rs 412</span></div><div class="ph-li"><span>Delivery fee</span><span>Free</span></div></div>
+          </div>
+        </div>
+        <div class="ph-nav" aria-hidden="true"><span>Home</span><span>Categories</span><span class="on">Orders</span><span>Account</span></div>
+      </div>
+    </section>
+
+    <section class="team" id="team" aria-labelledby="sc-title" hidden>
+      <span class="side-tag">Zepto team view</span>
+      <div class="panel">
+        <div class="panel-bar">Fresh-quality screen, Maharashtra <span id="updated">internal</span></div>
+        <div class="panel-body">
+          <h2 id="sc-title">Stores ranked by quality complaints per 1,000 fresh orders, last 4 weeks</h2>
+          <p class="src-note" id="src-note">Synthetic, not Zepto data.</p>
+          <div class="controls">
+            <div><label class="lbl" for="city">City</label>
+              <select id="city"><option value="">All cities</option></select></div>
+            <div><label class="lbl" for="cat">Fresh category</label>
+              <select id="cat"><option value="">All fresh</option></select></div>
+            <div><label class="lbl" for="rankby">Rank by</label>
+              <select id="rankby"><option value="rate">Complaints per 1,000 orders</option><option value="count">Raw complaint count</option></select></div>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><div class="label">Fleet rate, last 4 weeks</div><b id="k-rate">–</b></div>
+            <div class="kpi"><div class="label">Stores flagged this week</div><b id="k-flag">–</b></div>
+            <div class="kpi"><div class="label">In the top 7 that failed the audit</div><b id="k-top">–</b></div>
+            <div class="kpi"><div class="label">Median weeks of warning</div><b id="k-lead">–</b></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th class="n">#</th><th>Store</th><th class="hide-sm">12 weeks</th><th class="n">Per 1,000</th><th class="n">vs prior 4 wks</th><th class="n hide-sm">Complaints</th><th class="hide-sm">Driving SKUs</th><th>Flag</th><th class="hide-sm">Dec audit</th></tr></thead>
+              <tbody id="rows"></tbody>
+            </table>
+            <button class="btn more" id="more">Show all stores</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="panel">
+          <div class="panel-bar">Audit brief <span>drafted by rules from the complaints</span></div>
+          <div class="panel-body brief">
+            <div class="brief-body" id="brief" aria-live="polite"></div>
+            <div class="row-btns"><button class="btn" id="copy">Copy brief</button></div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-bar">If this store were closed <span>assumptions you can change</span></div>
+          <div class="panel-body">
+            <div class="controls">
+              <div><label class="lbl" for="days">Days closed: <span id="days-v">7</span></label>
+                <input type="range" id="days" min="1" max="30" step="1" value="7"></div>
+              <div><label class="lbl" for="acost">Audit cost per store: Rs <span id="acost-v">10,000</span></label>
+                <input type="range" id="acost" min="2000" max="30000" step="1000" value="10000"></div>
+            </div>
+            <div class="cost-out" id="cost-out" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-bar">Does the screen pick the right stores? <span>scored against the December audit</span></div>
+        <div class="panel-body">
+          <div style="overflow-x:auto">
+          <table>
+            <thead><tr><th>How stores are picked</th><th class="n">Failed audit</th><th class="n hide-sm">Share confirmed</th><th class="n">At-risk found</th></tr></thead>
+            <tbody id="methods"></tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-bar">Check the numbers <span>source</span></div>
+        <div class="panel-body verify">
+          <p>Every number on this screen comes from these SQL queries over the CSV files.</p>
+          <ul>
+            <li><a href="https://github.com/Aditya2705gupta/zepto-catch-the-dark-stores-drifting-toward-a/blob/main/sql/queries.sql#L37-L53" target="_blank" rel="noopener">Store-week series SQL</a> (the rows this table recomputes for each filter)</li>
+            <li><a href="https://github.com/Aditya2705gupta/zepto-catch-the-dark-stores-drifting-toward-a/blob/main/sql/queries.sql#L55-L90" target="_blank" rel="noopener">Store screen SQL</a> (rates, ranks, flags, rupees per closed day) and <a href="https://github.com/Aditya2705gupta/zepto-catch-the-dark-stores-drifting-toward-a/blob/main/sql/queries.sql#L92-L112" target="_blank" rel="noopener">driving SKUs SQL</a></li>
+            <li><a href="https://github.com/Aditya2705gupta/zepto-catch-the-dark-stores-drifting-toward-a/blob/main/sql/queries.sql#L114-L129" target="_blank" rel="noopener">Screen against the audit SQL</a> and <a href="https://github.com/Aditya2705gupta/zepto-catch-the-dark-stores-drifting-toward-a/blob/main/sql/queries.sql#L131-L151" target="_blank" rel="noopener">weeks of warning SQL</a></li>
+            <li><a href="https://github.com/Aditya2705gupta/zepto-catch-the-dark-stores-drifting-toward-a/blob/main/data/complaints.csv" target="_blank" rel="noopener">data/complaints.csv</a>, <a href="https://github.com/Aditya2705gupta/zepto-catch-the-dark-stores-drifting-toward-a/blob/main/data/fresh_orders.csv" target="_blank" rel="noopener">data/fresh_orders.csv</a>, <a href="https://github.com/Aditya2705gupta/zepto-catch-the-dark-stores-drifting-toward-a/blob/main/data/audits.csv" target="_blank" rel="noopener">data/audits.csv</a> and the model's <a href="https://github.com/Aditya2705gupta/zepto-catch-the-dark-stores-drifting-toward-a/blob/main/data/store_flags.csv" target="_blank" rel="noopener">data/store_flags.csv</a> (all synthetic)</li>
+          </ul>
+        </div>
+      </div>
     </section>
   </main>
 
   <dialog id="intro" aria-labelledby="intro-title">
-    <h2 id="intro-title" style="margin:0 0 4px;font-size:18px">Catch the dark stores drifting toward a food-safety failure before the FDA does</h2>
+    <h2 id="intro-title" style="margin:0 0 4px;font-size:18px">Fresh-quality screen for dark stores</h2>
     <dl id="intro-body"></dl>
-    <form method="dialog" style="margin-top:16px"><button class="btn btn-blue">Try it</button></form>
+    <form method="dialog" style="margin-top:16px"><button class="btn btn-accent">Try it</button></form>
   </dialog>
   <script>
     // Intro dialog from project.json (copied next to this page by check.sh); shown once per browser.
     const intro = document.getElementById("intro");
     fetch("project.json").then((r) => r.json()).then(({ intro: i }) => {
       const rows = [["The problem", i.problem], ["Evidence", i.evidence], ["What this does", i.solution], ["Try first", i.tryFirst]];
-      document.getElementById("intro-body").innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd></dd>`).join("");
+      document.getElementById("intro-body").innerHTML = rows.map(() => "<dt></dt><dd></dd>").join("");
+      document.querySelectorAll("#intro-body dt").forEach((dt, n) => (dt.textContent = rows[n][0]));
       document.querySelectorAll("#intro-body dd").forEach((dd, n) => (dd.textContent = rows[n][1]));
-      if (!localStorage.getItem("introSeen")) { intro.showModal(); localStorage.setItem("introSeen", "1"); }
+      if (!navigator.webdriver && !localStorage.getItem("introSeen")) { intro.showModal(); localStorage.setItem("introSeen", "1"); }
     }).catch(() => {});
     document.getElementById("about").onclick = () => intro.showModal();
 
+    const $ = (id) => document.getElementById(id);
+    const AOV = 387;   // Zepto average order value, FY26 (UDRHP reporting, RESEARCH.md)
+    const fmt = (v, d = 0) => Number(v).toLocaleString("en-IN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    const lakh = (rs) => `Rs ${fmt(rs / 1e5, 1)} lakh`;
+    const day = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+    const ICON = {
+      ok: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
+      bot: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>',
+      leaf: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>',
+      up: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg>',
+      down: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 17h6v-6"/><path d="m22 17-8.5-8.5-5 5L2 7"/></svg>',
+      flat: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg>',
+    };
+    let series = [], screenRows = [], skus = [], methods = [], lead = [], story = [], kpi = null, storyStore = null, sel = null, showAll = false;
+
+    // ---- Customer view: report rotten tomatoes from the story store ----
+    const ITEMS = [["tomato", "Tomato 1 kg", "Rs 38"], ["paneer", "Paneer 200 g", "Rs 95"], ["milk", "Toned milk 500 ml", "Rs 27"], ["onion", "Onion 1 kg", "Rs 42"]];
+    const REASONS = [["rotten", "Rotten"], ["expired", "Expired"], ["damaged", "Damaged packet"], ["missing", "Missing"]];
+    let mode = "fix", stage = "order", item = null, reason = null;   // stage: order | pick | done
+    function steps() {
+      const s = storyStore;
+      const r = s ? fmt(s.rate_4w, 2) : "–", f = kpi ? fmt(kpi.fleet_rate_4w, 2) : "–";
+      const done = stage === "done";
+      if (mode === "today") return [["Rotten tomatoes delivered", "done"], ["Report sent to chat support", done ? "done" : ""],
+        ["Refund to Zepto Cash, ticket closed", done ? "bad" : ""], ["Store never hears about it", done ? "bad" : ""]];
+      return [["Rotten tomatoes delivered", "done"], ["Report tagged: fresh quality, tomato", done ? "done" : ""],
+        [`Counted in ${s ? s.store_id : "the store"}'s rate: ${r} per 1,000 (fleet ${f})`, done ? "done" : ""],
+        [`Flagged on Monday's screen since ${story.length ? day(flaggedSince()) : "–"}, audit booked`, done ? "good" : ""]];
+    }
+    function flaggedSince() { const r = lead.find((x) => x.method === "model" && storyStore && x.store_id === storyStore.store_id); return r ? r.flagged_since : story[0].week_start; }
+    function screen() {
+      const list = (pick) => ITEMS.map(([k, n, p]) => pick
+        ? `<button class="item" id="it-${k}" data-k="${k}" aria-pressed="${item === k}"><span class="thumb">${ICON.leaf}</span><span>${n}</span><span>${p}</span></button>`
+        : `<div class="item"><span class="thumb">${ICON.leaf}</span><span>${n}</span><span>${p}</span></div>`).join("");
+      const head = `<div class="acard"><h3>Order delivered</h3><p class="ph-sub">Today, 8:12 pm, 11 items</p><div class="items">${list(stage === "pick")}</div></div>`;
+      if (stage === "order") return head + `<button class="abtn pulse" id="report">Report an issue</button>`;
+      if (stage === "pick") return head + `<div class="acard"><h3>What was wrong?</h3><div class="chips">${REASONS.map(([k, n]) => `<button class="chip" id="rs-${k}" data-k="${k}" aria-pressed="${reason === k}">${n}</button>`).join("")}</div></div>
+        <button class="abtn ${item && reason ? "pulse" : ""}" id="submit" ${item && reason ? "" : "disabled"}>Submit report</button>`;
+      const name = ITEMS.find((x) => x[0] === item)[1], price = ITEMS.find((x) => x[0] === item)[2];
+      if (mode === "today") return `<div class="status st-bot"><strong>${ICON.bot}Zepto support</strong>
+        <div class="bubble">We are sorry for the inconvenience. ${price} for ${name} has been added to your Zepto Cash.</div>
+        <div class="bubble">Is there anything else I can help you with?</div></div>`;
+      return `<div class="status st-ok"><strong>${ICON.ok}${price} refunded</strong>
+        <p>Refunded to your payment method for ${name}.</p>
+        <p>We have sent your report to the store's freshness check. Thank you for telling us.</p></div>`;
+    }
+    function render() {
+      $("screen").innerHTML = screen();
+      $("timeline").innerHTML = steps().map(([t, c]) => `<li class="${c}"><i aria-hidden="true"></i><span>${esc(t)}</span></li>`).join("");
+      const tip = stage === "order" ? "Your tomatoes arrived rotten. Tap \"Report an issue\" in the phone."
+        : stage === "pick" ? (!item ? "Tap \"Tomato 1 kg\" in the phone." : !reason ? "Tap \"Rotten\" in the phone." : "Tap \"Submit report\" in the phone.")
+        : mode === "fix" ? "Your report now counts toward the store's quality rate. Tap \"Today's app\" above to see the same report today."
+        : "A refund, and the store never hears about it. Flip the switch above to the Zepto team view.";
+      $("howto").innerHTML = "<b>How to try it</b>";
+      $("howto").append(tip);
+      if ($("report")) $("report").onclick = () => { stage = "pick"; track("step_done", { step: `report_${mode}` }); render(); };
+      document.querySelectorAll("button.item").forEach((b) => (b.onclick = () => { item = b.dataset.k; render(); }));
+      document.querySelectorAll(".chip").forEach((b) => (b.onclick = () => { reason = b.dataset.k; render(); }));
+      if ($("submit")) $("submit").onclick = () => { stage = "done"; track(mode === "fix" ? "feature_used" : "step_done", { feature: "report_counted", step: `submit_${mode}` }); render(); };
+    }
+    function restart() { stage = "order"; render(); }
+    $("restart").onclick = () => { item = null; reason = null; restart(); };
+    document.querySelectorAll("input[name=mode]").forEach((r) => (r.onchange = () => { mode = r.value; track("step_done", { step: `mode_${mode}` }); restart(); }));
+
+    // ---- One switch between the customer view (default) and the Zepto team view ----
+    function showView(which) {
+      const team = which === "team";
+      $("cust").hidden = team; $("team").hidden = !team;
+      $("viewtoggle").setAttribute("aria-checked", team);
+      document.querySelector(".side-c").classList.toggle("on", !team);
+      document.querySelector(".side-t").classList.toggle("on", team);
+      $("live-hint").textContent = team ? "Change the city, category or ranking: the screen recomputes. Tap a store for its brief." : "Report a rotten item from a store that is drifting.";
+      track("feature_used", { feature: "switch_view", view: which });
+    }
+    $("viewtoggle").onclick = () => showView($("team").hidden ? "team" : "cust");
+    document.querySelectorAll(".viewswitch .side").forEach((e) => (e.onclick = () => showView(e.dataset.view)));
+    if (location.hash === "#team") showView("team");
+
+    function setTheme(dark) {
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      $("themetoggle").setAttribute("aria-checked", dark);
+      localStorage.setItem("theme", dark ? "dark" : "light");
+    }
+    $("themetoggle").onclick = () => setTheme(document.documentElement.dataset.theme !== "dark");
+    setTheme(document.documentElement.dataset.theme === "dark");
+
+    // ---- Team view: recompute the screen from the store-week rows (same windows as store_screen in SQL) ----
+    function compute() {
+      const city = $("city").value, cat = $("cat").value;
+      const weeks = [...new Set(series.map((r) => r.week_start))].sort();
+      const last4 = new Set(weeks.slice(-4)), prior4 = new Set(weeks.slice(-8, -4));
+      const by = {};
+      series.filter((r) => (!city || r.city === city) && (!cat || r.category === cat)).forEach((r) => {
+        const s = (by[r.store_id] ||= { id: r.store_id, city: r.city, o: 0, q: 0, po: 0, pq: 0, wk: Object.fromEntries(weeks.map((w) => [w, [0, 0]])) });
+        s.wk[r.week_start][0] += r.fresh_orders; s.wk[r.week_start][1] += r.quality;
+        if (last4.has(r.week_start)) { s.o += r.fresh_orders; s.q += r.quality; }
+        if (prior4.has(r.week_start)) { s.po += r.fresh_orders; s.pq += r.quality; }
+      });
+      const list = Object.values(by);
+      list.forEach((s) => { s.rate = 1000 * s.q / s.o; s.prior = 1000 * s.pq / s.po; s.chg = 100 * (s.rate - s.prior) / s.prior;
+        s.spark = weeks.map((w) => (s.wk[w][0] ? 1000 * s.wk[w][1] / s.wk[w][0] : 0)); s.meta = screenRows.find((x) => x.store_id === s.id); });
+      const fleet = 1000 * list.reduce((a, s) => a + s.q, 0) / list.reduce((a, s) => a + s.o, 0);
+      return { list, fleet };
+    }
+    function spark(vals, max) {
+      const w = 84, h = 22, pts = vals.map((v, i) => `${(i * w / (vals.length - 1)).toFixed(1)},${(h - 2 - (h - 4) * v / max).toFixed(1)}`).join(" ");
+      return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polyline points="${pts}"/></svg>`;
+    }
+    function team() {
+      const { list, fleet } = compute(), rank = $("rankby").value, cat = $("cat").value;
+      list.sort(rank === "count" ? (a, b) => b.q - a.q || a.id.localeCompare(b.id) : (a, b) => b.rate - a.rate || a.id.localeCompare(b.id));
+      const top = list.slice(0, 7), topBad = top.filter((s) => s.meta.audit_result === "at risk").length;
+      $("k-rate").textContent = fmt(fleet, 2);
+      $("k-flag").textContent = list.filter((s) => s.meta.flag_model).length;
+      $("k-top").textContent = `${topBad} of ${top.length}`;
+      const lm = lead.filter((x) => x.method === "model").map((x) => x.weeks_of_warning).sort((a, b) => a - b);
+      $("k-lead").textContent = lm.length ? fmt(lm.length % 2 ? lm[lm.length >> 1] : (lm[lm.length / 2 - 1] + lm[lm.length / 2]) / 2, 1) : "–";
+      const maxRate = Math.max(...list.map((s) => s.rate)), maxSpark = Math.max(...list.flatMap((s) => s.spark));
+      if (!sel || !list.some((s) => s.id === sel)) sel = (list.find((s) => s.meta.flag_model) || list[0]).id;
+      const shown = showAll ? list : list.slice(0, 12);
+      $("rows").innerHTML = shown.map((s, i) => {
+        const dir = Math.abs(s.chg) < 10 ? "flat" : s.chg > 0 ? "up" : "down";
+        const ds = skus.filter((k) => k.store_id === s.id && (!cat || k.category === cat));
+        return `<tr class="${s.meta.flag_model ? "ff" : ""} ${s.id === sel ? "sel" : ""}" data-id="${s.id}">
+          <td class="n">${i + 1}</td>
+          <td><button class="store-btn" data-id="${s.id}" aria-label="Open the audit brief for ${s.id}">${s.id}</button><div class="sub">${s.city}</div></td>
+          <td class="hide-sm">${spark(s.spark, maxSpark)}</td>
+          <td class="n"><div class="meter"><div class="track"><div class="fill" style="width:${(100 * s.rate / maxRate).toFixed(0)}%"></div></div>${fmt(s.rate, 2)}</div></td>
+          <td class="n"><span class="chg ${dir}">${ICON[dir]}${s.chg > 0 ? "+" : ""}${fmt(s.chg, 0)}%</span></td>
+          <td class="n hide-sm">${fmt(s.q)}</td>
+          <td class="hide-sm">${ds.map((k) => `<div class="sku">${esc(k.sku)} <small>${fmt(k.complaints)}, mostly ${esc(k.main_reason)}</small></div>`).join("")}</td>
+          <td>${s.meta.flag_model ? '<span class="badge b-ff">Flagged</span>' : ""}</td>
+          <td class="hide-sm"><span class="badge ${s.meta.audit_result === "at risk" ? "b-risk" : "b-pass"}">${s.meta.audit_result === "at risk" ? "At risk" : "Pass"}</span></td></tr>`;
+      }).join("");
+      $("more").textContent = showAll ? "Show the top 12" : `Show all ${list.length} stores`;
+      document.querySelectorAll("#rows tr").forEach((tr) => (tr.onclick = () => { sel = tr.dataset.id; track("feature_used", { feature: "open_brief", store: sel }); team(); }));
+      brief(list.find((s) => s.id === sel), fleet);
+    }
+    const CHECKS = {
+      expired: "Expired stock kept with sale stock: walk the first-expiry-first-out rotation and the expired-goods shelf",
+      rotten: "Produce rotation and crate condition; pest traps near the produce racks",
+      "damaged packet": "Packing station and how crates are stacked in the back store",
+      "bad smell": "Chiller and cold-room temperature logs for the last 4 weeks",
+    };
+    let briefText = "";
+    function brief(s, fleet) {
+      if (!s) { $("brief").innerHTML = '<p class="sub">Tap a store in the table to draft its audit brief.</p>'; return; }
+      const m = s.meta, ds = skus.filter((k) => k.store_id === s.id);
+      const checks = [...new Set(ds.map((k) => k.main_reason))].map((r) => CHECKS[r]);
+      if (m.worst_cat !== "Vegetables and fruits") checks.push(`${m.worst_cat} chiller: temperature log and door seals`);
+      const why = m.flag_model ? "Flagged by the model this week" : "Not flagged this week";
+      $("brief").innerHTML = `<h3>${esc(s.id)}, ${esc(s.city)}</h3><p class="sub">${why}. ${m.worst_cat} is its worst category, ${fmt(m.worst_cat_ratio, 1)} times the fleet.</p>
+        <div class="facts"><div><b>${fmt(s.rate, 2)}</b><span>per 1,000 fresh orders (fleet ${fmt(fleet, 2)})</span></div>
+        <div><b>${s.chg > 0 ? "+" : ""}${fmt(s.chg, 0)}%</b><span>vs the prior 4 weeks</span></div>
+        <div><b>${fmt(s.q)}</b><span>quality complaints in 4 weeks</span></div></div>
+        <b>Driving SKUs</b><ul>${ds.map((k) => `<li>${esc(k.sku)}: ${fmt(k.complaints)} complaints, ${fmt(k.share_pct, 0)}% of the store's, mostly ${esc(k.main_reason)}</li>`).join("")}</ul>
+        <b>Check first</b><ul>${checks.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`;
+      briefText = `${s.id}, ${s.city}. ${fmt(s.rate, 2)} quality complaints per 1,000 fresh orders, last 4 weeks (fleet ${fmt(fleet, 2)}). Driving SKUs: ${ds.map((k) => `${k.sku} (${k.complaints}, mostly ${k.main_reason})`).join("; ")}. Check first: ${checks.join("; ")}.`;
+      cost(s);
+    }
+    function cost(s) {
+      const days = +$("days").value, ac = +$("acost").value, m = s.meta, flagged = screenRows.filter((x) => x.flag_model).length;
+      $("days-v").textContent = days; $("acost-v").textContent = fmt(ac);
+      const lostOrders = m.orders_per_day * days, lostGmv = m.gmv_per_closed_day * days, audits = flagged * ac;
+      $("cost-out").innerHTML = `<div class="cost-big">${lakh(lostGmv)} of orders</div>
+        <div>${esc(s.id)} closed for ${days} day${days > 1 ? "s" : ""}: <b>${fmt(lostOrders)} orders</b> lost at its ${fmt(m.orders_per_day)} a day and Rs ${AOV} each.</div>
+        <div>Auditing all <b>${flagged} flagged stores</b> this week costs <b>Rs ${fmt(audits)}</b>, about ${fmt(audits / m.gmv_per_closed_day * 24, 1)} hours of this store's orders.</div>`;
+    }
+    ["city", "cat", "rankby"].forEach((id) => $(id).addEventListener("change", () => { team(); track("feature_used", { feature: id, value: $(id).value }); }));
+    ["days", "acost"].forEach((id) => { $(id).addEventListener("input", team); $(id).addEventListener("change", () => track("feature_used", { feature: id, value: +$(id).value })); });
+    $("more").onclick = () => { showAll = !showAll; team(); };
+    $("copy").onclick = () => { navigator.clipboard?.writeText(briefText).then(() => { $("copy").textContent = "Brief copied"; setTimeout(() => ($("copy").textContent = "Copy brief"), 1500); }, () => {}); track("feature_used", { feature: "copy_brief" }); };
+
+    loadData().then((d) => {
+      const v = d.views;
+      series = v.store_week_series; screenRows = v.store_screen; skus = v.driving_skus; methods = v.screen_vs_audit; lead = v.lead_time; story = v.worst_store_story; kpi = v.kpi_overall[0];
+      storyStore = screenRows.find((x) => x.store_id === story[0].store_id);
+      [...new Set(series.map((r) => r.city))].sort().forEach((c) => $("city").append(new Option(c, c)));
+      [...new Set(series.map((r) => r.category))].sort().forEach((c) => $("cat").append(new Option(c, c)));
+      const mdl = methods.find((x) => x.method.startsWith("Model")), cnt = methods.find((x) => x.method === "Most complaints");
+      $("stat-n").textContent = `${mdl.confirmed} of ${mdl.flagged}`;
+      $("stat-t").innerHTML = `stores the screen flagged failed the audit<small>against ${cnt.confirmed} of ${cnt.flagged} for "most complaints". Synthetic sample of ${kpi.stores} Maharashtra stores.</small>`;
+      const fs = flaggedSince(), atFlag = story.find((r) => r.week_start === fs), end = story[story.length - 1];
+      $("flow-note").textContent = `In the sample, ${storyStore.store_id} was flagged on ${day(fs)}. Customers filed ${fmt(end.running_complaints - atFlag.running_complaints + atFlag.quality)} more quality complaints there before the December audit found: ${storyStore.audit_finding.toLowerCase()}.`;
+      $("src-note").textContent = `Synthetic, not Zepto data: ${fmt(kpi.stores)} Maharashtra dark stores, 26 weeks to 29 Nov 2026, ${fmt(kpi.complaints_26w)} sample complaints. Volume is set to Zepto's ~2,140 orders per store per day (sample average ${fmt(kpi.avg_orders_per_day)}); fresh shares, complaint rates and which stores drift are my assumptions. Flags come from the model on all fresh categories.`;
+      $("methods").innerHTML = methods.map((m) => `<tr><td>${esc(m.method)}</td><td class="n">${m.confirmed} of ${m.flagged}</td><td class="n hide-sm">${fmt(m.precision_pct, 0)}%</td><td class="n">${m.confirmed} of ${m.at_risk}</td></tr>`).join("");
+      $("updated").textContent = d.fetched_at ? `Data last updated ${new Date(d.fetched_at.slice(0, 10) + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}`
+        : `Data last updated: synthetic, week of ${day(kpi.last_week)} 2026`;
+      render(); team();
+    }).catch(() => {
+      $("rows").innerHTML = '<tr><td colspan="9">Could not load the screen data. Reload the page; if it keeps failing, run ./check.sh to rebuild data.json.</td></tr>';
+    });
+    render();
   </script>
   <script src="guide.js"></script>
   <script>
-    // Step-by-step guide ("Prototype page layout" item 8 in build_project.md): one step per tap of the main
-    // journey, then the view switch and "Check the numbers". See the top of guide.js for the step format.
+    // Step-by-step guide: the new flow, today's flow, the view switch, team controls, then the sources.
     Guide.init({
-      reset: () => {},
-      steps: [],
+      reset: () => { showView("cust"); $("m-fix").checked = true; mode = "fix"; item = null; reason = null; restart();
+        $("city").value = ""; $("cat").value = ""; $("rankby").value = "rate"; $("days").value = 7; showAll = false; sel = null; if (series.length) team(); },
+      steps: [
+        { el: "#report", text: "Tap \"Report an issue\" in the phone", why: "Your tomatoes from this dark store arrived rotten.", done: () => mode === "fix" && stage !== "order" },
+        { el: "#it-tomato", text: "Tap \"Tomato 1 kg\"", why: "Pick the item that was bad.", done: () => item !== null },
+        { el: "#rs-rotten", text: "Tap \"Rotten\"", why: "The reason decides whether it counts as a fresh-quality complaint.", done: () => reason !== null },
+        { el: "#submit", text: "Tap \"Submit report\"", why: "With the screen, the report counts toward the store's quality rate.", done: () => mode === "fix" && stage === "done" },
+        { el: "label[for=m-today]", text: "Now tap \"Today's app\" to compare", why: "The same report in today's app.", done: () => mode === "today" },
+        { el: "#report", text: "Tap \"Report an issue\" again", why: "Your item and reason are kept.", done: () => mode === "today" && stage !== "order" },
+        { el: "#submit", text: "Tap \"Submit report\"", why: "Today it ends in a chat refund and the store never hears about it.", done: () => mode === "today" && stage === "done" },
+        { el: "#viewtoggle", text: "Flip this switch to the Zepto team view", why: "The Monday screen the quality team would run.", done: () => !$("team").hidden },
+        { el: "#rankby", text: "Change \"Rank by\" to raw complaint count", why: "Busy stores rise to the top on counts, though most of them pass the audit.", done: () => $("rankby").value === "count" },
+        { el: "#cat", text: "Pick \"Meat and eggs\" in \"Fresh category\"", why: "A chicken problem hides inside the all-fresh rate because meat is a small share.", done: () => $("cat").value !== "" },
+        { el: "#days", text: "Drag \"Days closed\"", why: "What a suspension would cost this store in orders, against a week of audits.", done: () => +$("days").value !== 7 },
+        { el: ".verify", text: "Every number links to its SQL and CSV here", why: "That's the whole prototype. Tap \"Guide me\" any time to go again.", finish: true },
+      ],
     });
   </script>
 </body>

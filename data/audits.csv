@@ -1,0 +1,61 @@
+store_id,audit_date,result,finding
+MUM-01,2026-12-02,pass,None
+MUM-02,2026-12-02,pass,None
+MUM-03,2026-12-02,pass,None
+MUM-04,2026-12-02,pass,None
+MUM-05,2026-12-02,pass,None
+MUM-06,2026-12-02,pass,None
+MUM-07,2026-12-02,at risk,Pests; expired stock kept with sale stock
+MUM-08,2026-12-02,pass,None
+MUM-09,2026-12-02,pass,None
+MUM-10,2026-12-02,pass,None
+MUM-11,2026-12-02,pass,None
+MUM-12,2026-12-02,pass,None
+MUM-13,2026-12-02,pass,None
+MUM-14,2026-12-02,pass,None
+MUM-15,2026-12-02,pass,None
+MUM-16,2026-12-02,pass,None
+MUM-17,2026-12-02,pass,None
+MUM-18,2026-12-02,pass,None
+MUM-19,2026-12-02,at risk,Cold room above 4 C for meat
+MUM-20,2026-12-02,pass,None
+MUM-21,2026-12-02,pass,None
+MUM-22,2026-12-02,pass,None
+MUM-23,2026-12-02,pass,None
+MUM-24,2026-12-02,at risk,Pests near produce racks
+MUM-25,2026-12-02,pass,None
+MUM-26,2026-12-02,pass,None
+MUM-27,2026-12-02,pass,None
+MUM-28,2026-12-02,pass,None
+MUM-29,2026-12-02,pass,None
+MUM-30,2026-12-02,pass,None
+PUN-01,2026-12-02,pass,None
+PUN-02,2026-12-02,pass,None
+PUN-03,2026-12-02,pass,None
+PUN-04,2026-12-02,at risk,Dairy chiller failing; expired curd on shelf
+PUN-05,2026-12-02,pass,None
+PUN-06,2026-12-02,pass,None
+PUN-07,2026-12-02,pass,None
+PUN-08,2026-12-02,pass,None
+PUN-09,2026-12-02,at risk,Cold room door seal broken
+PUN-10,2026-12-02,pass,None
+PUN-11,2026-12-02,pass,None
+PUN-12,2026-12-02,at risk,Pest activity in back store
+PUN-13,2026-12-02,pass,None
+PUN-14,2026-12-02,pass,None
+PUN-15,2026-12-02,pass,None
+THN-01,2026-12-02,pass,None
+THN-02,2026-12-02,pass,None
+THN-03,2026-12-02,at risk,Leafy greens past rotation date
+THN-04,2026-12-02,pass,None
+THN-05,2026-12-02,pass,None
+THN-06,2026-12-02,pass,None
+THN-07,2026-12-02,pass,None
+THN-08,2026-12-02,pass,None
+THN-09,2026-12-02,pass,None
+THN-10,2026-12-02,pass,None
+NAG-01,2026-12-02,pass,None
+NAG-02,2026-12-02,at risk,Expired stock kept with sale stock
+NAG-03,2026-12-02,pass,None
+NAG-04,2026-12-02,at risk,Pest activity in back store
+NAG-05,2026-12-02,pass,None

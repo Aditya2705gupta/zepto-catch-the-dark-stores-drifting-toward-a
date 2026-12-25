@@ -1,0 +1,4681 @@
+store_id,week_start,category,fresh_orders
+MUM-01,2026-06-01,Vegetables and fruits,3710
+MUM-01,2026-06-01,Dairy,2789
+MUM-01,2026-06-01,Meat and eggs,832
+MUM-01,2026-06-08,Vegetables and fruits,3625
+MUM-01,2026-06-08,Dairy,2836
+MUM-01,2026-06-08,Meat and eggs,933
+MUM-01,2026-06-15,Vegetables and fruits,3851
+MUM-01,2026-06-15,Dairy,2887
+MUM-01,2026-06-15,Meat and eggs,760
+MUM-01,2026-06-22,Vegetables and fruits,3624
+MUM-01,2026-06-22,Dairy,2900
+MUM-01,2026-06-22,Meat and eggs,809
+MUM-01,2026-06-29,Vegetables and fruits,3507
+MUM-01,2026-06-29,Dairy,3291
+MUM-01,2026-06-29,Meat and eggs,845
+MUM-01,2026-07-06,Vegetables and fruits,3488
+MUM-01,2026-07-06,Dairy,2923
+MUM-01,2026-07-06,Meat and eggs,822
+MUM-01,2026-07-13,Vegetables and fruits,3661
+MUM-01,2026-07-13,Dairy,3068
+MUM-01,2026-07-13,Meat and eggs,825
+MUM-01,2026-07-20,Vegetables and fruits,3691
+MUM-01,2026-07-20,Dairy,2877
+MUM-01,2026-07-20,Meat and eggs,827
+MUM-01,2026-07-27,Vegetables and fruits,3728
+MUM-01,2026-07-27,Dairy,3124
+MUM-01,2026-07-27,Meat and eggs,838
+MUM-01,2026-08-03,Vegetables and fruits,3565
+MUM-01,2026-08-03,Dairy,2925
+MUM-01,2026-08-03,Meat and eggs,863
+MUM-01,2026-08-10,Vegetables and fruits,3736
+MUM-01,2026-08-10,Dairy,3046
+MUM-01,2026-08-10,Meat and eggs,857
+MUM-01,2026-08-17,Vegetables and fruits,3780
+MUM-01,2026-08-17,Dairy,3141
+MUM-01,2026-08-17,Meat and eggs,816
+MUM-01,2026-08-24,Vegetables and fruits,3916
+MUM-01,2026-08-24,Dairy,2984
+MUM-01,2026-08-24,Meat and eggs,847
+MUM-01,2026-08-31,Vegetables and fruits,3776
+MUM-01,2026-08-31,Dairy,3172
+MUM-01,2026-08-31,Meat and eggs,854
+MUM-01,2026-09-07,Vegetables and fruits,3863
+MUM-01,2026-09-07,Dairy,3201
+MUM-01,2026-09-07,Meat and eggs,856
+MUM-01,2026-09-14,Vegetables and fruits,3515
+MUM-01,2026-09-14,Dairy,2949
+MUM-01,2026-09-14,Meat and eggs,827
+MUM-01,2026-09-21,Vegetables and fruits,3710
+MUM-01,2026-09-21,Dairy,2877
+MUM-01,2026-09-21,Meat and eggs,858
+MUM-01,2026-09-28,Vegetables and fruits,3744
+MUM-01,2026-09-28,Dairy,2906
+MUM-01,2026-09-28,Meat and eggs,847
+MUM-01,2026-10-05,Vegetables and fruits,3645
+MUM-01,2026-10-05,Dairy,3102
+MUM-01,2026-10-05,Meat and eggs,833
+MUM-01,2026-10-12,Vegetables and fruits,3564
+MUM-01,2026-10-12,Dairy,3174
+MUM-01,2026-10-12,Meat and eggs,827
+MUM-01,2026-10-19,Vegetables and fruits,3816
+MUM-01,2026-10-19,Dairy,2848
+MUM-01,2026-10-19,Meat and eggs,837
+MUM-01,2026-10-26,Vegetables and fruits,3721
+MUM-01,2026-10-26,Dairy,2952
+MUM-01,2026-10-26,Meat and eggs,860
+MUM-01,2026-11-02,Vegetables and fruits,3769
+MUM-01,2026-11-02,Dairy,3046
+MUM-01,2026-11-02,Meat and eggs,841
+MUM-01,2026-11-09,Vegetables and fruits,3670
+MUM-01,2026-11-09,Dairy,2977
+MUM-01,2026-11-09,Meat and eggs,823
+MUM-01,2026-11-16,Vegetables and fruits,3684
+MUM-01,2026-11-16,Dairy,2968
+MUM-01,2026-11-16,Meat and eggs,798
+MUM-01,2026-11-23,Vegetables and fruits,3853
+MUM-01,2026-11-23,Dairy,3044
+MUM-01,2026-11-23,Meat and eggs,811
+MUM-02,2026-06-01,Vegetables and fruits,7351
+MUM-02,2026-06-01,Dairy,5540
+MUM-02,2026-06-01,Meat and eggs,1590
+MUM-02,2026-06-08,Vegetables and fruits,6974
+MUM-02,2026-06-08,Dairy,5516
+MUM-02,2026-06-08,Meat and eggs,1604
+MUM-02,2026-06-15,Vegetables and fruits,6978
+MUM-02,2026-06-15,Dairy,6322
+MUM-02,2026-06-15,Meat and eggs,1639
+MUM-02,2026-06-22,Vegetables and fruits,7522
+MUM-02,2026-06-22,Dairy,5702
+MUM-02,2026-06-22,Meat and eggs,1690
+MUM-02,2026-06-29,Vegetables and fruits,6582
+MUM-02,2026-06-29,Dairy,5964
+MUM-02,2026-06-29,Meat and eggs,1487
+MUM-02,2026-07-06,Vegetables and fruits,6972
+MUM-02,2026-07-06,Dairy,5763
+MUM-02,2026-07-06,Meat and eggs,1507
+MUM-02,2026-07-13,Vegetables and fruits,6882
+MUM-02,2026-07-13,Dairy,5854
+MUM-02,2026-07-13,Meat and eggs,1616
+MUM-02,2026-07-20,Vegetables and fruits,7040
+MUM-02,2026-07-20,Dairy,5720
+MUM-02,2026-07-20,Meat and eggs,1547
+MUM-02,2026-07-27,Vegetables and fruits,7074
+MUM-02,2026-07-27,Dairy,5863
+MUM-02,2026-07-27,Meat and eggs,1683
+MUM-02,2026-08-03,Vegetables and fruits,6876
+MUM-02,2026-08-03,Dairy,5786
+MUM-02,2026-08-03,Meat and eggs,1478
+MUM-02,2026-08-10,Vegetables and fruits,6818
+MUM-02,2026-08-10,Dairy,5698
+MUM-02,2026-08-10,Meat and eggs,1633
+MUM-02,2026-08-17,Vegetables and fruits,7320
+MUM-02,2026-08-17,Dairy,5769
+MUM-02,2026-08-17,Meat and eggs,1718
+MUM-02,2026-08-24,Vegetables and fruits,6983
+MUM-02,2026-08-24,Dairy,6110
+MUM-02,2026-08-24,Meat and eggs,1705
+MUM-02,2026-08-31,Vegetables and fruits,6594
+MUM-02,2026-08-31,Dairy,5738
+MUM-02,2026-08-31,Meat and eggs,1478
+MUM-02,2026-09-07,Vegetables and fruits,7109
+MUM-02,2026-09-07,Dairy,5672
+MUM-02,2026-09-07,Meat and eggs,1538
+MUM-02,2026-09-14,Vegetables and fruits,7643
+MUM-02,2026-09-14,Dairy,5644
+MUM-02,2026-09-14,Meat and eggs,1662
+MUM-02,2026-09-21,Vegetables and fruits,6970
+MUM-02,2026-09-21,Dairy,5535
+MUM-02,2026-09-21,Meat and eggs,1511
+MUM-02,2026-09-28,Vegetables and fruits,6774
+MUM-02,2026-09-28,Dairy,5653
+MUM-02,2026-09-28,Meat and eggs,1575
+MUM-02,2026-10-05,Vegetables and fruits,7392
+MUM-02,2026-10-05,Dairy,5735
+MUM-02,2026-10-05,Meat and eggs,1544
+MUM-02,2026-10-12,Vegetables and fruits,7095
+MUM-02,2026-10-12,Dairy,6175
+MUM-02,2026-10-12,Meat and eggs,1670
+MUM-02,2026-10-19,Vegetables and fruits,6919
+MUM-02,2026-10-19,Dairy,5565
+MUM-02,2026-10-19,Meat and eggs,1465
+MUM-02,2026-10-26,Vegetables and fruits,7094
+MUM-02,2026-10-26,Dairy,5999
+MUM-02,2026-10-26,Meat and eggs,1545
+MUM-02,2026-11-02,Vegetables and fruits,7052
+MUM-02,2026-11-02,Dairy,5257
+MUM-02,2026-11-02,Meat and eggs,1506
+MUM-02,2026-11-09,Vegetables and fruits,7098
+MUM-02,2026-11-09,Dairy,5633
+MUM-02,2026-11-09,Meat and eggs,1489
+MUM-02,2026-11-16,Vegetables and fruits,7149
+MUM-02,2026-11-16,Dairy,5602
+MUM-02,2026-11-16,Meat and eggs,1525
+MUM-02,2026-11-23,Vegetables and fruits,7193
+MUM-02,2026-11-23,Dairy,5539
+MUM-02,2026-11-23,Meat and eggs,1599
+MUM-03,2026-06-01,Vegetables and fruits,2964
+MUM-03,2026-06-01,Dairy,2259
+MUM-03,2026-06-01,Meat and eggs,616
+MUM-03,2026-06-08,Vegetables and fruits,2935
+MUM-03,2026-06-08,Dairy,2221
+MUM-03,2026-06-08,Meat and eggs,606
+MUM-03,2026-06-15,Vegetables and fruits,2833
+MUM-03,2026-06-15,Dairy,2391
+MUM-03,2026-06-15,Meat and eggs,623
+MUM-03,2026-06-22,Vegetables and fruits,2792
+MUM-03,2026-06-22,Dairy,2495
+MUM-03,2026-06-22,Meat and eggs,672
+MUM-03,2026-06-29,Vegetables and fruits,2833
+MUM-03,2026-06-29,Dairy,2342
+MUM-03,2026-06-29,Meat and eggs,607
+MUM-03,2026-07-06,Vegetables and fruits,2861
+MUM-03,2026-07-06,Dairy,2303
+MUM-03,2026-07-06,Meat and eggs,651
+MUM-03,2026-07-13,Vegetables and fruits,2776
+MUM-03,2026-07-13,Dairy,2273
+MUM-03,2026-07-13,Meat and eggs,628
+MUM-03,2026-07-20,Vegetables and fruits,2663
+MUM-03,2026-07-20,Dairy,2223
+MUM-03,2026-07-20,Meat and eggs,626
+MUM-03,2026-07-27,Vegetables and fruits,2777
+MUM-03,2026-07-27,Dairy,2353
+MUM-03,2026-07-27,Meat and eggs,619
+MUM-03,2026-08-03,Vegetables and fruits,2737
+MUM-03,2026-08-03,Dairy,2351
+MUM-03,2026-08-03,Meat and eggs,624
+MUM-03,2026-08-10,Vegetables and fruits,2962
+MUM-03,2026-08-10,Dairy,2427
+MUM-03,2026-08-10,Meat and eggs,686
+MUM-03,2026-08-17,Vegetables and fruits,2858
+MUM-03,2026-08-17,Dairy,2295
+MUM-03,2026-08-17,Meat and eggs,641
+MUM-03,2026-08-24,Vegetables and fruits,2700
+MUM-03,2026-08-24,Dairy,2367
+MUM-03,2026-08-24,Meat and eggs,594
+MUM-03,2026-08-31,Vegetables and fruits,2995
+MUM-03,2026-08-31,Dairy,2191
+MUM-03,2026-08-31,Meat and eggs,600
+MUM-03,2026-09-07,Vegetables and fruits,2692
+MUM-03,2026-09-07,Dairy,2238
+MUM-03,2026-09-07,Meat and eggs,608
+MUM-03,2026-09-14,Vegetables and fruits,2741
+MUM-03,2026-09-14,Dairy,2330
+MUM-03,2026-09-14,Meat and eggs,632
+MUM-03,2026-09-21,Vegetables and fruits,2903
+MUM-03,2026-09-21,Dairy,2311
+MUM-03,2026-09-21,Meat and eggs,608
+MUM-03,2026-09-28,Vegetables and fruits,2782
+MUM-03,2026-09-28,Dairy,2043
+MUM-03,2026-09-28,Meat and eggs,652
+MUM-03,2026-10-05,Vegetables and fruits,2880
+MUM-03,2026-10-05,Dairy,2348
+MUM-03,2026-10-05,Meat and eggs,661
+MUM-03,2026-10-12,Vegetables and fruits,2751
+MUM-03,2026-10-12,Dairy,2241
+MUM-03,2026-10-12,Meat and eggs,619
+MUM-03,2026-10-19,Vegetables and fruits,2766
+MUM-03,2026-10-19,Dairy,2259
+MUM-03,2026-10-19,Meat and eggs,648
+MUM-03,2026-10-26,Vegetables and fruits,2766
+MUM-03,2026-10-26,Dairy,2302
+MUM-03,2026-10-26,Meat and eggs,656
+MUM-03,2026-11-02,Vegetables and fruits,2989
+MUM-03,2026-11-02,Dairy,2381
+MUM-03,2026-11-02,Meat and eggs,664
+MUM-03,2026-11-09,Vegetables and fruits,2604
+MUM-03,2026-11-09,Dairy,2307
+MUM-03,2026-11-09,Meat and eggs,620
+MUM-03,2026-11-16,Vegetables and fruits,2682
+MUM-03,2026-11-16,Dairy,2462
+MUM-03,2026-11-16,Meat and eggs,603
+MUM-03,2026-11-23,Vegetables and fruits,2763
+MUM-03,2026-11-23,Dairy,2282
+MUM-03,2026-11-23,Meat and eggs,638
+MUM-04,2026-06-01,Vegetables and fruits,3507
+MUM-04,2026-06-01,Dairy,3017
+MUM-04,2026-06-01,Meat and eggs,862
+MUM-04,2026-06-08,Vegetables and fruits,3775
+MUM-04,2026-06-08,Dairy,2935
+MUM-04,2026-06-08,Meat and eggs,832
+MUM-04,2026-06-15,Vegetables and fruits,3433
+MUM-04,2026-06-15,Dairy,3015
+MUM-04,2026-06-15,Meat and eggs,877
+MUM-04,2026-06-22,Vegetables and fruits,3615
+MUM-04,2026-06-22,Dairy,3129
+MUM-04,2026-06-22,Meat and eggs,836
+MUM-04,2026-06-29,Vegetables and fruits,3663
+MUM-04,2026-06-29,Dairy,2814
+MUM-04,2026-06-29,Meat and eggs,802
+MUM-04,2026-07-06,Vegetables and fruits,3749
+MUM-04,2026-07-06,Dairy,3052
+MUM-04,2026-07-06,Meat and eggs,814
+MUM-04,2026-07-13,Vegetables and fruits,4110
+MUM-04,2026-07-13,Dairy,2867
+MUM-04,2026-07-13,Meat and eggs,827
+MUM-04,2026-07-20,Vegetables and fruits,3359
+MUM-04,2026-07-20,Dairy,2978
+MUM-04,2026-07-20,Meat and eggs,778
+MUM-04,2026-07-27,Vegetables and fruits,3617
+MUM-04,2026-07-27,Dairy,3000
+MUM-04,2026-07-27,Meat and eggs,811
+MUM-04,2026-08-03,Vegetables and fruits,3595
+MUM-04,2026-08-03,Dairy,2952
+MUM-04,2026-08-03,Meat and eggs,853
+MUM-04,2026-08-10,Vegetables and fruits,3529
+MUM-04,2026-08-10,Dairy,3078
+MUM-04,2026-08-10,Meat and eggs,802
+MUM-04,2026-08-17,Vegetables and fruits,3711
+MUM-04,2026-08-17,Dairy,3085
+MUM-04,2026-08-17,Meat and eggs,817
+MUM-04,2026-08-24,Vegetables and fruits,3652
+MUM-04,2026-08-24,Dairy,2908
+MUM-04,2026-08-24,Meat and eggs,816
+MUM-04,2026-08-31,Vegetables and fruits,3459
+MUM-04,2026-08-31,Dairy,2809
+MUM-04,2026-08-31,Meat and eggs,825
+MUM-04,2026-09-07,Vegetables and fruits,3563
+MUM-04,2026-09-07,Dairy,3041
+MUM-04,2026-09-07,Meat and eggs,837
+MUM-04,2026-09-14,Vegetables and fruits,3756
+MUM-04,2026-09-14,Dairy,2786
+MUM-04,2026-09-14,Meat and eggs,833
+MUM-04,2026-09-21,Vegetables and fruits,3537
+MUM-04,2026-09-21,Dairy,3214
+MUM-04,2026-09-21,Meat and eggs,822
+MUM-04,2026-09-28,Vegetables and fruits,3742
+MUM-04,2026-09-28,Dairy,2763
+MUM-04,2026-09-28,Meat and eggs,772
+MUM-04,2026-10-05,Vegetables and fruits,3563
+MUM-04,2026-10-05,Dairy,2979
+MUM-04,2026-10-05,Meat and eggs,880
+MUM-04,2026-10-12,Vegetables and fruits,3828
+MUM-04,2026-10-12,Dairy,2893
+MUM-04,2026-10-12,Meat and eggs,907
+MUM-04,2026-10-19,Vegetables and fruits,3554
+MUM-04,2026-10-19,Dairy,2979
+MUM-04,2026-10-19,Meat and eggs,781
+MUM-04,2026-10-26,Vegetables and fruits,3693
+MUM-04,2026-10-26,Dairy,3011
+MUM-04,2026-10-26,Meat and eggs,841
+MUM-04,2026-11-02,Vegetables and fruits,3539
+MUM-04,2026-11-02,Dairy,3094
+MUM-04,2026-11-02,Meat and eggs,760
+MUM-04,2026-11-09,Vegetables and fruits,3500
+MUM-04,2026-11-09,Dairy,3081
+MUM-04,2026-11-09,Meat and eggs,831
+MUM-04,2026-11-16,Vegetables and fruits,3609
+MUM-04,2026-11-16,Dairy,3125
+MUM-04,2026-11-16,Meat and eggs,809
+MUM-04,2026-11-23,Vegetables and fruits,3651
+MUM-04,2026-11-23,Dairy,2946
+MUM-04,2026-11-23,Meat and eggs,790
+MUM-05,2026-06-01,Vegetables and fruits,3456
+MUM-05,2026-06-01,Dairy,2783
+MUM-05,2026-06-01,Meat and eggs,776
+MUM-05,2026-06-08,Vegetables and fruits,3765
+MUM-05,2026-06-08,Dairy,2994
+MUM-05,2026-06-08,Meat and eggs,749
+MUM-05,2026-06-15,Vegetables and fruits,3427
+MUM-05,2026-06-15,Dairy,2769
+MUM-05,2026-06-15,Meat and eggs,761
+MUM-05,2026-06-22,Vegetables and fruits,3672
+MUM-05,2026-06-22,Dairy,2942
+MUM-05,2026-06-22,Meat and eggs,828
+MUM-05,2026-06-29,Vegetables and fruits,3394
+MUM-05,2026-06-29,Dairy,3127
+MUM-05,2026-06-29,Meat and eggs,763
+MUM-05,2026-07-06,Vegetables and fruits,3661
+MUM-05,2026-07-06,Dairy,2850
+MUM-05,2026-07-06,Meat and eggs,887
+MUM-05,2026-07-13,Vegetables and fruits,3666
+MUM-05,2026-07-13,Dairy,2946
+MUM-05,2026-07-13,Meat and eggs,824
+MUM-05,2026-07-20,Vegetables and fruits,3495
+MUM-05,2026-07-20,Dairy,2941
+MUM-05,2026-07-20,Meat and eggs,783
+MUM-05,2026-07-27,Vegetables and fruits,3287
+MUM-05,2026-07-27,Dairy,2937
+MUM-05,2026-07-27,Meat and eggs,818
+MUM-05,2026-08-03,Vegetables and fruits,3356
+MUM-05,2026-08-03,Dairy,2914
+MUM-05,2026-08-03,Meat and eggs,820
+MUM-05,2026-08-10,Vegetables and fruits,3560
+MUM-05,2026-08-10,Dairy,2954
+MUM-05,2026-08-10,Meat and eggs,791
+MUM-05,2026-08-17,Vegetables and fruits,3682
+MUM-05,2026-08-17,Dairy,2964
+MUM-05,2026-08-17,Meat and eggs,795
+MUM-05,2026-08-24,Vegetables and fruits,3538
+MUM-05,2026-08-24,Dairy,2934
+MUM-05,2026-08-24,Meat and eggs,754
+MUM-05,2026-08-31,Vegetables and fruits,3461
+MUM-05,2026-08-31,Dairy,2956
+MUM-05,2026-08-31,Meat and eggs,767
+MUM-05,2026-09-07,Vegetables and fruits,3511
+MUM-05,2026-09-07,Dairy,3030
+MUM-05,2026-09-07,Meat and eggs,788
+MUM-05,2026-09-14,Vegetables and fruits,3278
+MUM-05,2026-09-14,Dairy,2928
+MUM-05,2026-09-14,Meat and eggs,835
+MUM-05,2026-09-21,Vegetables and fruits,3585
+MUM-05,2026-09-21,Dairy,2731
+MUM-05,2026-09-21,Meat and eggs,777
+MUM-05,2026-09-28,Vegetables and fruits,3378
+MUM-05,2026-09-28,Dairy,2790
+MUM-05,2026-09-28,Meat and eggs,786
+MUM-05,2026-10-05,Vegetables and fruits,3392
+MUM-05,2026-10-05,Dairy,2907
+MUM-05,2026-10-05,Meat and eggs,822
+MUM-05,2026-10-12,Vegetables and fruits,3484
+MUM-05,2026-10-12,Dairy,2811
+MUM-05,2026-10-12,Meat and eggs,814
+MUM-05,2026-10-19,Vegetables and fruits,3706
+MUM-05,2026-10-19,Dairy,2860
+MUM-05,2026-10-19,Meat and eggs,820
+MUM-05,2026-10-26,Vegetables and fruits,3402
+MUM-05,2026-10-26,Dairy,2918
+MUM-05,2026-10-26,Meat and eggs,831
+MUM-05,2026-11-02,Vegetables and fruits,3611
+MUM-05,2026-11-02,Dairy,2925
+MUM-05,2026-11-02,Meat and eggs,807
+MUM-05,2026-11-09,Vegetables and fruits,3268
+MUM-05,2026-11-09,Dairy,2654
+MUM-05,2026-11-09,Meat and eggs,813
+MUM-05,2026-11-16,Vegetables and fruits,3182
+MUM-05,2026-11-16,Dairy,2953
+MUM-05,2026-11-16,Meat and eggs,808
+MUM-05,2026-11-23,Vegetables and fruits,3423
+MUM-05,2026-11-23,Dairy,2997
+MUM-05,2026-11-23,Meat and eggs,756
+MUM-06,2026-06-01,Vegetables and fruits,3967
+MUM-06,2026-06-01,Dairy,3070
+MUM-06,2026-06-01,Meat and eggs,931
+MUM-06,2026-06-08,Vegetables and fruits,4060
+MUM-06,2026-06-08,Dairy,2927
+MUM-06,2026-06-08,Meat and eggs,851
+MUM-06,2026-06-15,Vegetables and fruits,4171
+MUM-06,2026-06-15,Dairy,3456
+MUM-06,2026-06-15,Meat and eggs,895
+MUM-06,2026-06-22,Vegetables and fruits,4242
+MUM-06,2026-06-22,Dairy,3279
+MUM-06,2026-06-22,Meat and eggs,876
+MUM-06,2026-06-29,Vegetables and fruits,3773
+MUM-06,2026-06-29,Dairy,3437
+MUM-06,2026-06-29,Meat and eggs,860
+MUM-06,2026-07-06,Vegetables and fruits,4045
+MUM-06,2026-07-06,Dairy,3156
+MUM-06,2026-07-06,Meat and eggs,908
+MUM-06,2026-07-13,Vegetables and fruits,3905
+MUM-06,2026-07-13,Dairy,3177
+MUM-06,2026-07-13,Meat and eggs,845
+MUM-06,2026-07-20,Vegetables and fruits,3988
+MUM-06,2026-07-20,Dairy,3192
+MUM-06,2026-07-20,Meat and eggs,842
+MUM-06,2026-07-27,Vegetables and fruits,3954
+MUM-06,2026-07-27,Dairy,3137
+MUM-06,2026-07-27,Meat and eggs,922
+MUM-06,2026-08-03,Vegetables and fruits,4162
+MUM-06,2026-08-03,Dairy,3456
+MUM-06,2026-08-03,Meat and eggs,907
+MUM-06,2026-08-10,Vegetables and fruits,4066
+MUM-06,2026-08-10,Dairy,3041
+MUM-06,2026-08-10,Meat and eggs,844
+MUM-06,2026-08-17,Vegetables and fruits,4009
+MUM-06,2026-08-17,Dairy,2961
+MUM-06,2026-08-17,Meat and eggs,875
+MUM-06,2026-08-24,Vegetables and fruits,3838
+MUM-06,2026-08-24,Dairy,3147
+MUM-06,2026-08-24,Meat and eggs,936
+MUM-06,2026-08-31,Vegetables and fruits,3978
+MUM-06,2026-08-31,Dairy,3295
+MUM-06,2026-08-31,Meat and eggs,948
+MUM-06,2026-09-07,Vegetables and fruits,3906
+MUM-06,2026-09-07,Dairy,3244
+MUM-06,2026-09-07,Meat and eggs,867
+MUM-06,2026-09-14,Vegetables and fruits,3616
+MUM-06,2026-09-14,Dairy,3200
+MUM-06,2026-09-14,Meat and eggs,966
+MUM-06,2026-09-21,Vegetables and fruits,3862
+MUM-06,2026-09-21,Dairy,3265
+MUM-06,2026-09-21,Meat and eggs,876
+MUM-06,2026-09-28,Vegetables and fruits,4219
+MUM-06,2026-09-28,Dairy,3179
+MUM-06,2026-09-28,Meat and eggs,936
+MUM-06,2026-10-05,Vegetables and fruits,4104
+MUM-06,2026-10-05,Dairy,3245
+MUM-06,2026-10-05,Meat and eggs,970
+MUM-06,2026-10-12,Vegetables and fruits,3771
+MUM-06,2026-10-12,Dairy,3172
+MUM-06,2026-10-12,Meat and eggs,869
+MUM-06,2026-10-19,Vegetables and fruits,4085
+MUM-06,2026-10-19,Dairy,3176
+MUM-06,2026-10-19,Meat and eggs,883
+MUM-06,2026-10-26,Vegetables and fruits,3795
+MUM-06,2026-10-26,Dairy,3046
+MUM-06,2026-10-26,Meat and eggs,961
+MUM-06,2026-11-02,Vegetables and fruits,4053
+MUM-06,2026-11-02,Dairy,3013
+MUM-06,2026-11-02,Meat and eggs,854
+MUM-06,2026-11-09,Vegetables and fruits,4048
+MUM-06,2026-11-09,Dairy,2984
+MUM-06,2026-11-09,Meat and eggs,876
+MUM-06,2026-11-16,Vegetables and fruits,4151
+MUM-06,2026-11-16,Dairy,3287
+MUM-06,2026-11-16,Meat and eggs,867
+MUM-06,2026-11-23,Vegetables and fruits,3881
+MUM-06,2026-11-23,Dairy,3373
+MUM-06,2026-11-23,Meat and eggs,836
+MUM-07,2026-06-01,Vegetables and fruits,3820
+MUM-07,2026-06-01,Dairy,2763
+MUM-07,2026-06-01,Meat and eggs,734
+MUM-07,2026-06-08,Vegetables and fruits,3375
+MUM-07,2026-06-08,Dairy,2744
+MUM-07,2026-06-08,Meat and eggs,791
+MUM-07,2026-06-15,Vegetables and fruits,3662
+MUM-07,2026-06-15,Dairy,2920
+MUM-07,2026-06-15,Meat and eggs,813
+MUM-07,2026-06-22,Vegetables and fruits,3608
+MUM-07,2026-06-22,Dairy,3002
+MUM-07,2026-06-22,Meat and eggs,858
+MUM-07,2026-06-29,Vegetables and fruits,3657
+MUM-07,2026-06-29,Dairy,2902
+MUM-07,2026-06-29,Meat and eggs,778
+MUM-07,2026-07-06,Vegetables and fruits,3507
+MUM-07,2026-07-06,Dairy,2896
+MUM-07,2026-07-06,Meat and eggs,746
+MUM-07,2026-07-13,Vegetables and fruits,3577
+MUM-07,2026-07-13,Dairy,3049
+MUM-07,2026-07-13,Meat and eggs,810
+MUM-07,2026-07-20,Vegetables and fruits,3265
+MUM-07,2026-07-20,Dairy,2911
+MUM-07,2026-07-20,Meat and eggs,794
+MUM-07,2026-07-27,Vegetables and fruits,3824
+MUM-07,2026-07-27,Dairy,3133
+MUM-07,2026-07-27,Meat and eggs,784
+MUM-07,2026-08-03,Vegetables and fruits,3533
+MUM-07,2026-08-03,Dairy,2843
+MUM-07,2026-08-03,Meat and eggs,805
+MUM-07,2026-08-10,Vegetables and fruits,3478
+MUM-07,2026-08-10,Dairy,2812
+MUM-07,2026-08-10,Meat and eggs,816
+MUM-07,2026-08-17,Vegetables and fruits,3510
+MUM-07,2026-08-17,Dairy,2891
+MUM-07,2026-08-17,Meat and eggs,781
+MUM-07,2026-08-24,Vegetables and fruits,3428
+MUM-07,2026-08-24,Dairy,2888
+MUM-07,2026-08-24,Meat and eggs,756
+MUM-07,2026-08-31,Vegetables and fruits,3161
+MUM-07,2026-08-31,Dairy,2788
+MUM-07,2026-08-31,Meat and eggs,808
+MUM-07,2026-09-07,Vegetables and fruits,3398
+MUM-07,2026-09-07,Dairy,2883
+MUM-07,2026-09-07,Meat and eggs,828
+MUM-07,2026-09-14,Vegetables and fruits,3499
+MUM-07,2026-09-14,Dairy,2739
+MUM-07,2026-09-14,Meat and eggs,820
+MUM-07,2026-09-21,Vegetables and fruits,3681
+MUM-07,2026-09-21,Dairy,2687
+MUM-07,2026-09-21,Meat and eggs,788
+MUM-07,2026-09-28,Vegetables and fruits,3446
+MUM-07,2026-09-28,Dairy,2932
+MUM-07,2026-09-28,Meat and eggs,795
+MUM-07,2026-10-05,Vegetables and fruits,3498
+MUM-07,2026-10-05,Dairy,3205
+MUM-07,2026-10-05,Meat and eggs,830
+MUM-07,2026-10-12,Vegetables and fruits,3551
+MUM-07,2026-10-12,Dairy,2770
+MUM-07,2026-10-12,Meat and eggs,802
+MUM-07,2026-10-19,Vegetables and fruits,3266
+MUM-07,2026-10-19,Dairy,2983
+MUM-07,2026-10-19,Meat and eggs,825
+MUM-07,2026-10-26,Vegetables and fruits,3488
+MUM-07,2026-10-26,Dairy,2972
+MUM-07,2026-10-26,Meat and eggs,841
+MUM-07,2026-11-02,Vegetables and fruits,3268
+MUM-07,2026-11-02,Dairy,2898
+MUM-07,2026-11-02,Meat and eggs,804
+MUM-07,2026-11-09,Vegetables and fruits,3425
+MUM-07,2026-11-09,Dairy,3042
+MUM-07,2026-11-09,Meat and eggs,750
+MUM-07,2026-11-16,Vegetables and fruits,3445
+MUM-07,2026-11-16,Dairy,2926
+MUM-07,2026-11-16,Meat and eggs,786
+MUM-07,2026-11-23,Vegetables and fruits,3626
+MUM-07,2026-11-23,Dairy,2844
+MUM-07,2026-11-23,Meat and eggs,817
+MUM-08,2026-06-01,Vegetables and fruits,4037
+MUM-08,2026-06-01,Dairy,3140
+MUM-08,2026-06-01,Meat and eggs,803
+MUM-08,2026-06-08,Vegetables and fruits,3677
+MUM-08,2026-06-08,Dairy,2920
+MUM-08,2026-06-08,Meat and eggs,883
+MUM-08,2026-06-15,Vegetables and fruits,3686
+MUM-08,2026-06-15,Dairy,3290
+MUM-08,2026-06-15,Meat and eggs,838
+MUM-08,2026-06-22,Vegetables and fruits,3645
+MUM-08,2026-06-22,Dairy,3101
+MUM-08,2026-06-22,Meat and eggs,883
+MUM-08,2026-06-29,Vegetables and fruits,3856
+MUM-08,2026-06-29,Dairy,3186
+MUM-08,2026-06-29,Meat and eggs,904
+MUM-08,2026-07-06,Vegetables and fruits,3459
+MUM-08,2026-07-06,Dairy,3160
+MUM-08,2026-07-06,Meat and eggs,890
+MUM-08,2026-07-13,Vegetables and fruits,3673
+MUM-08,2026-07-13,Dairy,2742
+MUM-08,2026-07-13,Meat and eggs,832
+MUM-08,2026-07-20,Vegetables and fruits,3836
+MUM-08,2026-07-20,Dairy,3032
+MUM-08,2026-07-20,Meat and eggs,876
+MUM-08,2026-07-27,Vegetables and fruits,3727
+MUM-08,2026-07-27,Dairy,3140
+MUM-08,2026-07-27,Meat and eggs,825
+MUM-08,2026-08-03,Vegetables and fruits,3887
+MUM-08,2026-08-03,Dairy,3086
+MUM-08,2026-08-03,Meat and eggs,902
+MUM-08,2026-08-10,Vegetables and fruits,3650
+MUM-08,2026-08-10,Dairy,3002
+MUM-08,2026-08-10,Meat and eggs,901
+MUM-08,2026-08-17,Vegetables and fruits,3781
+MUM-08,2026-08-17,Dairy,3254
+MUM-08,2026-08-17,Meat and eggs,860
+MUM-08,2026-08-24,Vegetables and fruits,3694
+MUM-08,2026-08-24,Dairy,3235
+MUM-08,2026-08-24,Meat and eggs,847
+MUM-08,2026-08-31,Vegetables and fruits,3908
+MUM-08,2026-08-31,Dairy,2954
+MUM-08,2026-08-31,Meat and eggs,846
+MUM-08,2026-09-07,Vegetables and fruits,3745
+MUM-08,2026-09-07,Dairy,3150
+MUM-08,2026-09-07,Meat and eggs,836
+MUM-08,2026-09-14,Vegetables and fruits,3617
+MUM-08,2026-09-14,Dairy,2927
+MUM-08,2026-09-14,Meat and eggs,905
+MUM-08,2026-09-21,Vegetables and fruits,3629
+MUM-08,2026-09-21,Dairy,3083
+MUM-08,2026-09-21,Meat and eggs,892
+MUM-08,2026-09-28,Vegetables and fruits,3824
+MUM-08,2026-09-28,Dairy,2980
+MUM-08,2026-09-28,Meat and eggs,925
+MUM-08,2026-10-05,Vegetables and fruits,3885
+MUM-08,2026-10-05,Dairy,3173
+MUM-08,2026-10-05,Meat and eggs,843
+MUM-08,2026-10-12,Vegetables and fruits,3757
+MUM-08,2026-10-12,Dairy,3154
+MUM-08,2026-10-12,Meat and eggs,834
+MUM-08,2026-10-19,Vegetables and fruits,4021
+MUM-08,2026-10-19,Dairy,3074
+MUM-08,2026-10-19,Meat and eggs,904
+MUM-08,2026-10-26,Vegetables and fruits,4105
+MUM-08,2026-10-26,Dairy,3120
+MUM-08,2026-10-26,Meat and eggs,816
+MUM-08,2026-11-02,Vegetables and fruits,3930
+MUM-08,2026-11-02,Dairy,3096
+MUM-08,2026-11-02,Meat and eggs,879
+MUM-08,2026-11-09,Vegetables and fruits,3590
+MUM-08,2026-11-09,Dairy,3212
+MUM-08,2026-11-09,Meat and eggs,841
+MUM-08,2026-11-16,Vegetables and fruits,3629
+MUM-08,2026-11-16,Dairy,2926
+MUM-08,2026-11-16,Meat and eggs,905
+MUM-08,2026-11-23,Vegetables and fruits,3632
+MUM-08,2026-11-23,Dairy,3223
+MUM-08,2026-11-23,Meat and eggs,875
+MUM-09,2026-06-01,Vegetables and fruits,3708
+MUM-09,2026-06-01,Dairy,3160
+MUM-09,2026-06-01,Meat and eggs,866
+MUM-09,2026-06-08,Vegetables and fruits,3557
+MUM-09,2026-06-08,Dairy,3046
+MUM-09,2026-06-08,Meat and eggs,862
+MUM-09,2026-06-15,Vegetables and fruits,3569
+MUM-09,2026-06-15,Dairy,2869
+MUM-09,2026-06-15,Meat and eggs,846
+MUM-09,2026-06-22,Vegetables and fruits,3815
+MUM-09,2026-06-22,Dairy,2857
+MUM-09,2026-06-22,Meat and eggs,830
+MUM-09,2026-06-29,Vegetables and fruits,3563
+MUM-09,2026-06-29,Dairy,2943
+MUM-09,2026-06-29,Meat and eggs,894
+MUM-09,2026-07-06,Vegetables and fruits,3888
+MUM-09,2026-07-06,Dairy,2901
+MUM-09,2026-07-06,Meat and eggs,868
+MUM-09,2026-07-13,Vegetables and fruits,3683
+MUM-09,2026-07-13,Dairy,3174
+MUM-09,2026-07-13,Meat and eggs,819
+MUM-09,2026-07-20,Vegetables and fruits,3834
+MUM-09,2026-07-20,Dairy,2990
+MUM-09,2026-07-20,Meat and eggs,824
+MUM-09,2026-07-27,Vegetables and fruits,3849
+MUM-09,2026-07-27,Dairy,3025
+MUM-09,2026-07-27,Meat and eggs,833
+MUM-09,2026-08-03,Vegetables and fruits,3776
+MUM-09,2026-08-03,Dairy,3070
+MUM-09,2026-08-03,Meat and eggs,869
+MUM-09,2026-08-10,Vegetables and fruits,3387
+MUM-09,2026-08-10,Dairy,2964
+MUM-09,2026-08-10,Meat and eggs,884
+MUM-09,2026-08-17,Vegetables and fruits,3713
+MUM-09,2026-08-17,Dairy,3081
+MUM-09,2026-08-17,Meat and eggs,828
+MUM-09,2026-08-24,Vegetables and fruits,3636
+MUM-09,2026-08-24,Dairy,3181
+MUM-09,2026-08-24,Meat and eggs,812
+MUM-09,2026-08-31,Vegetables and fruits,3959
+MUM-09,2026-08-31,Dairy,3043
+MUM-09,2026-08-31,Meat and eggs,835
+MUM-09,2026-09-07,Vegetables and fruits,3532
+MUM-09,2026-09-07,Dairy,2950
+MUM-09,2026-09-07,Meat and eggs,878
+MUM-09,2026-09-14,Vegetables and fruits,3649
+MUM-09,2026-09-14,Dairy,2892
+MUM-09,2026-09-14,Meat and eggs,809
+MUM-09,2026-09-21,Vegetables and fruits,3693
+MUM-09,2026-09-21,Dairy,2821
+MUM-09,2026-09-21,Meat and eggs,819
+MUM-09,2026-09-28,Vegetables and fruits,3782
+MUM-09,2026-09-28,Dairy,3046
+MUM-09,2026-09-28,Meat and eggs,830
+MUM-09,2026-10-05,Vegetables and fruits,3750
+MUM-09,2026-10-05,Dairy,2851
+MUM-09,2026-10-05,Meat and eggs,870
+MUM-09,2026-10-12,Vegetables and fruits,3446
+MUM-09,2026-10-12,Dairy,3043
+MUM-09,2026-10-12,Meat and eggs,892
+MUM-09,2026-10-19,Vegetables and fruits,3708
+MUM-09,2026-10-19,Dairy,2992
+MUM-09,2026-10-19,Meat and eggs,847
+MUM-09,2026-10-26,Vegetables and fruits,3749
+MUM-09,2026-10-26,Dairy,3017
+MUM-09,2026-10-26,Meat and eggs,819
+MUM-09,2026-11-02,Vegetables and fruits,3697
+MUM-09,2026-11-02,Dairy,3143
+MUM-09,2026-11-02,Meat and eggs,872
+MUM-09,2026-11-09,Vegetables and fruits,3729
+MUM-09,2026-11-09,Dairy,2860
+MUM-09,2026-11-09,Meat and eggs,859
+MUM-09,2026-11-16,Vegetables and fruits,3776
+MUM-09,2026-11-16,Dairy,2994
+MUM-09,2026-11-16,Meat and eggs,781
+MUM-09,2026-11-23,Vegetables and fruits,3739
+MUM-09,2026-11-23,Dairy,2853
+MUM-09,2026-11-23,Meat and eggs,822
+MUM-10,2026-06-01,Vegetables and fruits,3901
+MUM-10,2026-06-01,Dairy,3332
+MUM-10,2026-06-01,Meat and eggs,912
+MUM-10,2026-06-08,Vegetables and fruits,4018
+MUM-10,2026-06-08,Dairy,3085
+MUM-10,2026-06-08,Meat and eggs,885
+MUM-10,2026-06-15,Vegetables and fruits,4025
+MUM-10,2026-06-15,Dairy,3048
+MUM-10,2026-06-15,Meat and eggs,896
+MUM-10,2026-06-22,Vegetables and fruits,3667
+MUM-10,2026-06-22,Dairy,2887
+MUM-10,2026-06-22,Meat and eggs,850
+MUM-10,2026-06-29,Vegetables and fruits,4220
+MUM-10,2026-06-29,Dairy,3267
+MUM-10,2026-06-29,Meat and eggs,859
+MUM-10,2026-07-06,Vegetables and fruits,3697
+MUM-10,2026-07-06,Dairy,3195
+MUM-10,2026-07-06,Meat and eggs,879
+MUM-10,2026-07-13,Vegetables and fruits,3861
+MUM-10,2026-07-13,Dairy,3073
+MUM-10,2026-07-13,Meat and eggs,907
+MUM-10,2026-07-20,Vegetables and fruits,3912
+MUM-10,2026-07-20,Dairy,3204
+MUM-10,2026-07-20,Meat and eggs,840
+MUM-10,2026-07-27,Vegetables and fruits,3919
+MUM-10,2026-07-27,Dairy,3048
+MUM-10,2026-07-27,Meat and eggs,879
+MUM-10,2026-08-03,Vegetables and fruits,3965
+MUM-10,2026-08-03,Dairy,3354
+MUM-10,2026-08-03,Meat and eggs,895
+MUM-10,2026-08-10,Vegetables and fruits,4032
+MUM-10,2026-08-10,Dairy,3145
+MUM-10,2026-08-10,Meat and eggs,896
+MUM-10,2026-08-17,Vegetables and fruits,3889
+MUM-10,2026-08-17,Dairy,3307
+MUM-10,2026-08-17,Meat and eggs,879
+MUM-10,2026-08-24,Vegetables and fruits,3835
+MUM-10,2026-08-24,Dairy,3480
+MUM-10,2026-08-24,Meat and eggs,920
+MUM-10,2026-08-31,Vegetables and fruits,3949
+MUM-10,2026-08-31,Dairy,3459
+MUM-10,2026-08-31,Meat and eggs,847
+MUM-10,2026-09-07,Vegetables and fruits,4106
+MUM-10,2026-09-07,Dairy,3351
+MUM-10,2026-09-07,Meat and eggs,892
+MUM-10,2026-09-14,Vegetables and fruits,3980
+MUM-10,2026-09-14,Dairy,2957
+MUM-10,2026-09-14,Meat and eggs,865
+MUM-10,2026-09-21,Vegetables and fruits,4261
+MUM-10,2026-09-21,Dairy,3329
+MUM-10,2026-09-21,Meat and eggs,886
+MUM-10,2026-09-28,Vegetables and fruits,4432
+MUM-10,2026-09-28,Dairy,3221
+MUM-10,2026-09-28,Meat and eggs,932
+MUM-10,2026-10-05,Vegetables and fruits,4026
+MUM-10,2026-10-05,Dairy,3458
+MUM-10,2026-10-05,Meat and eggs,889
+MUM-10,2026-10-12,Vegetables and fruits,4036
+MUM-10,2026-10-12,Dairy,3068
+MUM-10,2026-10-12,Meat and eggs,855
+MUM-10,2026-10-19,Vegetables and fruits,3912
+MUM-10,2026-10-19,Dairy,3304
+MUM-10,2026-10-19,Meat and eggs,881
+MUM-10,2026-10-26,Vegetables and fruits,4070
+MUM-10,2026-10-26,Dairy,3048
+MUM-10,2026-10-26,Meat and eggs,951
+MUM-10,2026-11-02,Vegetables and fruits,3818
+MUM-10,2026-11-02,Dairy,3359
+MUM-10,2026-11-02,Meat and eggs,845
+MUM-10,2026-11-09,Vegetables and fruits,3914
+MUM-10,2026-11-09,Dairy,3426
+MUM-10,2026-11-09,Meat and eggs,944
+MUM-10,2026-11-16,Vegetables and fruits,3844
+MUM-10,2026-11-16,Dairy,3105
+MUM-10,2026-11-16,Meat and eggs,877
+MUM-10,2026-11-23,Vegetables and fruits,3966
+MUM-10,2026-11-23,Dairy,3170
+MUM-10,2026-11-23,Meat and eggs,904
+MUM-11,2026-06-01,Vegetables and fruits,5778
+MUM-11,2026-06-01,Dairy,4812
+MUM-11,2026-06-01,Meat and eggs,1513
+MUM-11,2026-06-08,Vegetables and fruits,6382
+MUM-11,2026-06-08,Dairy,5331
+MUM-11,2026-06-08,Meat and eggs,1460
+MUM-11,2026-06-15,Vegetables and fruits,6372
+MUM-11,2026-06-15,Dairy,5048
+MUM-11,2026-06-15,Meat and eggs,1479
+MUM-11,2026-06-22,Vegetables and fruits,6652
+MUM-11,2026-06-22,Dairy,5527
+MUM-11,2026-06-22,Meat and eggs,1357
+MUM-11,2026-06-29,Vegetables and fruits,6021
+MUM-11,2026-06-29,Dairy,5014
+MUM-11,2026-06-29,Meat and eggs,1452
+MUM-11,2026-07-06,Vegetables and fruits,5992
+MUM-11,2026-07-06,Dairy,4932
+MUM-11,2026-07-06,Meat and eggs,1468
+MUM-11,2026-07-13,Vegetables and fruits,6179
+MUM-11,2026-07-13,Dairy,4921
+MUM-11,2026-07-13,Meat and eggs,1422
+MUM-11,2026-07-20,Vegetables and fruits,6435
+MUM-11,2026-07-20,Dairy,5223
+MUM-11,2026-07-20,Meat and eggs,1468
+MUM-11,2026-07-27,Vegetables and fruits,6115
+MUM-11,2026-07-27,Dairy,5198
+MUM-11,2026-07-27,Meat and eggs,1466
+MUM-11,2026-08-03,Vegetables and fruits,6273
+MUM-11,2026-08-03,Dairy,5209
+MUM-11,2026-08-03,Meat and eggs,1447
+MUM-11,2026-08-10,Vegetables and fruits,6600
+MUM-11,2026-08-10,Dairy,5190
+MUM-11,2026-08-10,Meat and eggs,1442
+MUM-11,2026-08-17,Vegetables and fruits,6322
+MUM-11,2026-08-17,Dairy,5198
+MUM-11,2026-08-17,Meat and eggs,1424
+MUM-11,2026-08-24,Vegetables and fruits,6147
+MUM-11,2026-08-24,Dairy,5087
+MUM-11,2026-08-24,Meat and eggs,1404
+MUM-11,2026-08-31,Vegetables and fruits,5919
+MUM-11,2026-08-31,Dairy,5130
+MUM-11,2026-08-31,Meat and eggs,1350
+MUM-11,2026-09-07,Vegetables and fruits,6029
+MUM-11,2026-09-07,Dairy,4979
+MUM-11,2026-09-07,Meat and eggs,1517
+MUM-11,2026-09-14,Vegetables and fruits,6548
+MUM-11,2026-09-14,Dairy,4871
+MUM-11,2026-09-14,Meat and eggs,1407
+MUM-11,2026-09-21,Vegetables and fruits,6068
+MUM-11,2026-09-21,Dairy,5093
+MUM-11,2026-09-21,Meat and eggs,1463
+MUM-11,2026-09-28,Vegetables and fruits,6518
+MUM-11,2026-09-28,Dairy,4928
+MUM-11,2026-09-28,Meat and eggs,1508
+MUM-11,2026-10-05,Vegetables and fruits,6124
+MUM-11,2026-10-05,Dairy,4718
+MUM-11,2026-10-05,Meat and eggs,1471
+MUM-11,2026-10-12,Vegetables and fruits,6623
+MUM-11,2026-10-12,Dairy,5255
+MUM-11,2026-10-12,Meat and eggs,1366
+MUM-11,2026-10-19,Vegetables and fruits,6200
+MUM-11,2026-10-19,Dairy,5282
+MUM-11,2026-10-19,Meat and eggs,1406
+MUM-11,2026-10-26,Vegetables and fruits,6315
+MUM-11,2026-10-26,Dairy,5177
+MUM-11,2026-10-26,Meat and eggs,1434
+MUM-11,2026-11-02,Vegetables and fruits,6236
+MUM-11,2026-11-02,Dairy,5466
+MUM-11,2026-11-02,Meat and eggs,1426
+MUM-11,2026-11-09,Vegetables and fruits,6220
+MUM-11,2026-11-09,Dairy,5459
+MUM-11,2026-11-09,Meat and eggs,1478
+MUM-11,2026-11-16,Vegetables and fruits,6862
+MUM-11,2026-11-16,Dairy,5195
+MUM-11,2026-11-16,Meat and eggs,1385
+MUM-11,2026-11-23,Vegetables and fruits,6039
+MUM-11,2026-11-23,Dairy,5157
+MUM-11,2026-11-23,Meat and eggs,1456
+MUM-12,2026-06-01,Vegetables and fruits,4090
+MUM-12,2026-06-01,Dairy,3336
+MUM-12,2026-06-01,Meat and eggs,979
+MUM-12,2026-06-08,Vegetables and fruits,4069
+MUM-12,2026-06-08,Dairy,3449
+MUM-12,2026-06-08,Meat and eggs,948
+MUM-12,2026-06-15,Vegetables and fruits,4127
+MUM-12,2026-06-15,Dairy,3192
+MUM-12,2026-06-15,Meat and eggs,924
+MUM-12,2026-06-22,Vegetables and fruits,3862
+MUM-12,2026-06-22,Dairy,3485
+MUM-12,2026-06-22,Meat and eggs,957
+MUM-12,2026-06-29,Vegetables and fruits,4069
+MUM-12,2026-06-29,Dairy,3729
+MUM-12,2026-06-29,Meat and eggs,900
+MUM-12,2026-07-06,Vegetables and fruits,4058
+MUM-12,2026-07-06,Dairy,3263
+MUM-12,2026-07-06,Meat and eggs,960
+MUM-12,2026-07-13,Vegetables and fruits,4359
+MUM-12,2026-07-13,Dairy,3367
+MUM-12,2026-07-13,Meat and eggs,924
+MUM-12,2026-07-20,Vegetables and fruits,3950
+MUM-12,2026-07-20,Dairy,3498
+MUM-12,2026-07-20,Meat and eggs,956
+MUM-12,2026-07-27,Vegetables and fruits,4063
+MUM-12,2026-07-27,Dairy,3156
+MUM-12,2026-07-27,Meat and eggs,942
+MUM-12,2026-08-03,Vegetables and fruits,4255
+MUM-12,2026-08-03,Dairy,3288
+MUM-12,2026-08-03,Meat and eggs,908
+MUM-12,2026-08-10,Vegetables and fruits,3990
+MUM-12,2026-08-10,Dairy,3209
+MUM-12,2026-08-10,Meat and eggs,881
+MUM-12,2026-08-17,Vegetables and fruits,4093
+MUM-12,2026-08-17,Dairy,3445
+MUM-12,2026-08-17,Meat and eggs,941
+MUM-12,2026-08-24,Vegetables and fruits,4238
+MUM-12,2026-08-24,Dairy,3306
+MUM-12,2026-08-24,Meat and eggs,958
+MUM-12,2026-08-31,Vegetables and fruits,4106
+MUM-12,2026-08-31,Dairy,3282
+MUM-12,2026-08-31,Meat and eggs,902
+MUM-12,2026-09-07,Vegetables and fruits,4222
+MUM-12,2026-09-07,Dairy,3201
+MUM-12,2026-09-07,Meat and eggs,959
+MUM-12,2026-09-14,Vegetables and fruits,4053
+MUM-12,2026-09-14,Dairy,3240
+MUM-12,2026-09-14,Meat and eggs,966
+MUM-12,2026-09-21,Vegetables and fruits,3933
+MUM-12,2026-09-21,Dairy,3372
+MUM-12,2026-09-21,Meat and eggs,935
+MUM-12,2026-09-28,Vegetables and fruits,4088
+MUM-12,2026-09-28,Dairy,3424
+MUM-12,2026-09-28,Meat and eggs,929
+MUM-12,2026-10-05,Vegetables and fruits,3970
+MUM-12,2026-10-05,Dairy,3245
+MUM-12,2026-10-05,Meat and eggs,897
+MUM-12,2026-10-12,Vegetables and fruits,4017
+MUM-12,2026-10-12,Dairy,3429
+MUM-12,2026-10-12,Meat and eggs,949
+MUM-12,2026-10-19,Vegetables and fruits,4221
+MUM-12,2026-10-19,Dairy,3377
+MUM-12,2026-10-19,Meat and eggs,930
+MUM-12,2026-10-26,Vegetables and fruits,4016
+MUM-12,2026-10-26,Dairy,3362
+MUM-12,2026-10-26,Meat and eggs,948
+MUM-12,2026-11-02,Vegetables and fruits,4063
+MUM-12,2026-11-02,Dairy,3420
+MUM-12,2026-11-02,Meat and eggs,970
+MUM-12,2026-11-09,Vegetables and fruits,4195
+MUM-12,2026-11-09,Dairy,3349
+MUM-12,2026-11-09,Meat and eggs,914
+MUM-12,2026-11-16,Vegetables and fruits,4249
+MUM-12,2026-11-16,Dairy,3480
+MUM-12,2026-11-16,Meat and eggs,927
+MUM-12,2026-11-23,Vegetables and fruits,3959
+MUM-12,2026-11-23,Dairy,3296
+MUM-12,2026-11-23,Meat and eggs,977
+MUM-13,2026-06-01,Vegetables and fruits,3433
+MUM-13,2026-06-01,Dairy,2809
+MUM-13,2026-06-01,Meat and eggs,721
+MUM-13,2026-06-08,Vegetables and fruits,3393
+MUM-13,2026-06-08,Dairy,2875
+MUM-13,2026-06-08,Meat and eggs,765
+MUM-13,2026-06-15,Vegetables and fruits,3467
+MUM-13,2026-06-15,Dairy,2663
+MUM-13,2026-06-15,Meat and eggs,753
+MUM-13,2026-06-22,Vegetables and fruits,3344
+MUM-13,2026-06-22,Dairy,2681
+MUM-13,2026-06-22,Meat and eggs,776
+MUM-13,2026-06-29,Vegetables and fruits,3422
+MUM-13,2026-06-29,Dairy,2660
+MUM-13,2026-06-29,Meat and eggs,781
+MUM-13,2026-07-06,Vegetables and fruits,3270
+MUM-13,2026-07-06,Dairy,2536
+MUM-13,2026-07-06,Meat and eggs,728
+MUM-13,2026-07-13,Vegetables and fruits,3339
+MUM-13,2026-07-13,Dairy,2715
+MUM-13,2026-07-13,Meat and eggs,840
+MUM-13,2026-07-20,Vegetables and fruits,3104
+MUM-13,2026-07-20,Dairy,2685
+MUM-13,2026-07-20,Meat and eggs,787
+MUM-13,2026-07-27,Vegetables and fruits,3318
+MUM-13,2026-07-27,Dairy,2682
+MUM-13,2026-07-27,Meat and eggs,768
+MUM-13,2026-08-03,Vegetables and fruits,3404
+MUM-13,2026-08-03,Dairy,2818
+MUM-13,2026-08-03,Meat and eggs,733
+MUM-13,2026-08-10,Vegetables and fruits,3602
+MUM-13,2026-08-10,Dairy,2924
+MUM-13,2026-08-10,Meat and eggs,731
+MUM-13,2026-08-17,Vegetables and fruits,3655
+MUM-13,2026-08-17,Dairy,2600
+MUM-13,2026-08-17,Meat and eggs,774
+MUM-13,2026-08-24,Vegetables and fruits,3426
+MUM-13,2026-08-24,Dairy,2844
+MUM-13,2026-08-24,Meat and eggs,759
+MUM-13,2026-08-31,Vegetables and fruits,3405
+MUM-13,2026-08-31,Dairy,2644
+MUM-13,2026-08-31,Meat and eggs,764
+MUM-13,2026-09-07,Vegetables and fruits,3102
+MUM-13,2026-09-07,Dairy,2779
+MUM-13,2026-09-07,Meat and eggs,732
+MUM-13,2026-09-14,Vegetables and fruits,3437
+MUM-13,2026-09-14,Dairy,2914
+MUM-13,2026-09-14,Meat and eggs,769
+MUM-13,2026-09-21,Vegetables and fruits,3304
+MUM-13,2026-09-21,Dairy,2951
+MUM-13,2026-09-21,Meat and eggs,773
+MUM-13,2026-09-28,Vegetables and fruits,3137
+MUM-13,2026-09-28,Dairy,2801
+MUM-13,2026-09-28,Meat and eggs,714
+MUM-13,2026-10-05,Vegetables and fruits,3222
+MUM-13,2026-10-05,Dairy,2841
+MUM-13,2026-10-05,Meat and eggs,762
+MUM-13,2026-10-12,Vegetables and fruits,3207
+MUM-13,2026-10-12,Dairy,2808
+MUM-13,2026-10-12,Meat and eggs,800
+MUM-13,2026-10-19,Vegetables and fruits,3390
+MUM-13,2026-10-19,Dairy,2769
+MUM-13,2026-10-19,Meat and eggs,741
+MUM-13,2026-10-26,Vegetables and fruits,3583
+MUM-13,2026-10-26,Dairy,2880
+MUM-13,2026-10-26,Meat and eggs,773
+MUM-13,2026-11-02,Vegetables and fruits,3362
+MUM-13,2026-11-02,Dairy,2865
+MUM-13,2026-11-02,Meat and eggs,730
+MUM-13,2026-11-09,Vegetables and fruits,3286
+MUM-13,2026-11-09,Dairy,2629
+MUM-13,2026-11-09,Meat and eggs,749
+MUM-13,2026-11-16,Vegetables and fruits,3346
+MUM-13,2026-11-16,Dairy,2773
+MUM-13,2026-11-16,Meat and eggs,712
+MUM-13,2026-11-23,Vegetables and fruits,3245
+MUM-13,2026-11-23,Dairy,2676
+MUM-13,2026-11-23,Meat and eggs,799
+MUM-14,2026-06-01,Vegetables and fruits,3737
+MUM-14,2026-06-01,Dairy,3290
+MUM-14,2026-06-01,Meat and eggs,841
+MUM-14,2026-06-08,Vegetables and fruits,3862
+MUM-14,2026-06-08,Dairy,3159
+MUM-14,2026-06-08,Meat and eggs,866
+MUM-14,2026-06-15,Vegetables and fruits,4017
+MUM-14,2026-06-15,Dairy,3072
+MUM-14,2026-06-15,Meat and eggs,850
+MUM-14,2026-06-22,Vegetables and fruits,3420
+MUM-14,2026-06-22,Dairy,3061
+MUM-14,2026-06-22,Meat and eggs,850
+MUM-14,2026-06-29,Vegetables and fruits,3619
+MUM-14,2026-06-29,Dairy,3274
+MUM-14,2026-06-29,Meat and eggs,842
+MUM-14,2026-07-06,Vegetables and fruits,3926
+MUM-14,2026-07-06,Dairy,3075
+MUM-14,2026-07-06,Meat and eggs,784
+MUM-14,2026-07-13,Vegetables and fruits,3535
+MUM-14,2026-07-13,Dairy,3068
+MUM-14,2026-07-13,Meat and eggs,875
+MUM-14,2026-07-20,Vegetables and fruits,4039
+MUM-14,2026-07-20,Dairy,3061
+MUM-14,2026-07-20,Meat and eggs,830
+MUM-14,2026-07-27,Vegetables and fruits,3977
+MUM-14,2026-07-27,Dairy,3078
+MUM-14,2026-07-27,Meat and eggs,817
+MUM-14,2026-08-03,Vegetables and fruits,3690
+MUM-14,2026-08-03,Dairy,3151
+MUM-14,2026-08-03,Meat and eggs,854
+MUM-14,2026-08-10,Vegetables and fruits,3636
+MUM-14,2026-08-10,Dairy,2969
+MUM-14,2026-08-10,Meat and eggs,858
+MUM-14,2026-08-17,Vegetables and fruits,3801
+MUM-14,2026-08-17,Dairy,2935
+MUM-14,2026-08-17,Meat and eggs,812
+MUM-14,2026-08-24,Vegetables and fruits,3822
+MUM-14,2026-08-24,Dairy,3142
+MUM-14,2026-08-24,Meat and eggs,910
+MUM-14,2026-08-31,Vegetables and fruits,3666
+MUM-14,2026-08-31,Dairy,3035
+MUM-14,2026-08-31,Meat and eggs,849
+MUM-14,2026-09-07,Vegetables and fruits,3427
+MUM-14,2026-09-07,Dairy,3215
+MUM-14,2026-09-07,Meat and eggs,822
+MUM-14,2026-09-14,Vegetables and fruits,3962
+MUM-14,2026-09-14,Dairy,3045
+MUM-14,2026-09-14,Meat and eggs,897
+MUM-14,2026-09-21,Vegetables and fruits,3837
+MUM-14,2026-09-21,Dairy,3120
+MUM-14,2026-09-21,Meat and eggs,897
+MUM-14,2026-09-28,Vegetables and fruits,3908
+MUM-14,2026-09-28,Dairy,3203
+MUM-14,2026-09-28,Meat and eggs,871
+MUM-14,2026-10-05,Vegetables and fruits,3635
+MUM-14,2026-10-05,Dairy,3211
+MUM-14,2026-10-05,Meat and eggs,832
+MUM-14,2026-10-12,Vegetables and fruits,3527
+MUM-14,2026-10-12,Dairy,2998
+MUM-14,2026-10-12,Meat and eggs,810
+MUM-14,2026-10-19,Vegetables and fruits,3611
+MUM-14,2026-10-19,Dairy,3097
+MUM-14,2026-10-19,Meat and eggs,863
+MUM-14,2026-10-26,Vegetables and fruits,3920
+MUM-14,2026-10-26,Dairy,3070
+MUM-14,2026-10-26,Meat and eggs,833
+MUM-14,2026-11-02,Vegetables and fruits,3807
+MUM-14,2026-11-02,Dairy,3162
+MUM-14,2026-11-02,Meat and eggs,875
+MUM-14,2026-11-09,Vegetables and fruits,3577
+MUM-14,2026-11-09,Dairy,3189
+MUM-14,2026-11-09,Meat and eggs,895
+MUM-14,2026-11-16,Vegetables and fruits,3622
+MUM-14,2026-11-16,Dairy,3016
+MUM-14,2026-11-16,Meat and eggs,853
+MUM-14,2026-11-23,Vegetables and fruits,3638
+MUM-14,2026-11-23,Dairy,3217
+MUM-14,2026-11-23,Meat and eggs,894
+MUM-15,2026-06-01,Vegetables and fruits,3775
+MUM-15,2026-06-01,Dairy,3053
+MUM-15,2026-06-01,Meat and eggs,855
+MUM-15,2026-06-08,Vegetables and fruits,3520
+MUM-15,2026-06-08,Dairy,3016
+MUM-15,2026-06-08,Meat and eggs,803
+MUM-15,2026-06-15,Vegetables and fruits,3766
+MUM-15,2026-06-15,Dairy,3240
+MUM-15,2026-06-15,Meat and eggs,894
+MUM-15,2026-06-22,Vegetables and fruits,3860
+MUM-15,2026-06-22,Dairy,2854
+MUM-15,2026-06-22,Meat and eggs,831
+MUM-15,2026-06-29,Vegetables and fruits,3687
+MUM-15,2026-06-29,Dairy,3177
+MUM-15,2026-06-29,Meat and eggs,883
+MUM-15,2026-07-06,Vegetables and fruits,3966
+MUM-15,2026-07-06,Dairy,2973
+MUM-15,2026-07-06,Meat and eggs,862
+MUM-15,2026-07-13,Vegetables and fruits,3982
+MUM-15,2026-07-13,Dairy,2997
+MUM-15,2026-07-13,Meat and eggs,884
+MUM-15,2026-07-20,Vegetables and fruits,3842
+MUM-15,2026-07-20,Dairy,3126
+MUM-15,2026-07-20,Meat and eggs,816
+MUM-15,2026-07-27,Vegetables and fruits,3665
+MUM-15,2026-07-27,Dairy,2912
+MUM-15,2026-07-27,Meat and eggs,814
+MUM-15,2026-08-03,Vegetables and fruits,4005
+MUM-15,2026-08-03,Dairy,3034
+MUM-15,2026-08-03,Meat and eggs,844
+MUM-15,2026-08-10,Vegetables and fruits,3996
+MUM-15,2026-08-10,Dairy,3009
+MUM-15,2026-08-10,Meat and eggs,821
+MUM-15,2026-08-17,Vegetables and fruits,3725
+MUM-15,2026-08-17,Dairy,2987
+MUM-15,2026-08-17,Meat and eggs,845
+MUM-15,2026-08-24,Vegetables and fruits,3991
+MUM-15,2026-08-24,Dairy,3147
+MUM-15,2026-08-24,Meat and eggs,811
+MUM-15,2026-08-31,Vegetables and fruits,3632
+MUM-15,2026-08-31,Dairy,3087
+MUM-15,2026-08-31,Meat and eggs,836
+MUM-15,2026-09-07,Vegetables and fruits,3747
+MUM-15,2026-09-07,Dairy,3110
+MUM-15,2026-09-07,Meat and eggs,853
+MUM-15,2026-09-14,Vegetables and fruits,3737
+MUM-15,2026-09-14,Dairy,3080
+MUM-15,2026-09-14,Meat and eggs,897
+MUM-15,2026-09-21,Vegetables and fruits,3894
+MUM-15,2026-09-21,Dairy,2935
+MUM-15,2026-09-21,Meat and eggs,845
+MUM-15,2026-09-28,Vegetables and fruits,3896
+MUM-15,2026-09-28,Dairy,3073
+MUM-15,2026-09-28,Meat and eggs,857
+MUM-15,2026-10-05,Vegetables and fruits,3750
+MUM-15,2026-10-05,Dairy,2734
+MUM-15,2026-10-05,Meat and eggs,809
+MUM-15,2026-10-12,Vegetables and fruits,3801
+MUM-15,2026-10-12,Dairy,2898
+MUM-15,2026-10-12,Meat and eggs,760
+MUM-15,2026-10-19,Vegetables and fruits,3837
+MUM-15,2026-10-19,Dairy,3162
+MUM-15,2026-10-19,Meat and eggs,826
+MUM-15,2026-10-26,Vegetables and fruits,3640
+MUM-15,2026-10-26,Dairy,3101
+MUM-15,2026-10-26,Meat and eggs,839
+MUM-15,2026-11-02,Vegetables and fruits,3600
+MUM-15,2026-11-02,Dairy,3043
+MUM-15,2026-11-02,Meat and eggs,875
+MUM-15,2026-11-09,Vegetables and fruits,3589
+MUM-15,2026-11-09,Dairy,3134
+MUM-15,2026-11-09,Meat and eggs,887
+MUM-15,2026-11-16,Vegetables and fruits,3824
+MUM-15,2026-11-16,Dairy,2991
+MUM-15,2026-11-16,Meat and eggs,833
+MUM-15,2026-11-23,Vegetables and fruits,3757
+MUM-15,2026-11-23,Dairy,2973
+MUM-15,2026-11-23,Meat and eggs,908
+MUM-16,2026-06-01,Vegetables and fruits,4520
+MUM-16,2026-06-01,Dairy,3844
+MUM-16,2026-06-01,Meat and eggs,968
+MUM-16,2026-06-08,Vegetables and fruits,4691
+MUM-16,2026-06-08,Dairy,3414
+MUM-16,2026-06-08,Meat and eggs,1103
+MUM-16,2026-06-15,Vegetables and fruits,4646
+MUM-16,2026-06-15,Dairy,3788
+MUM-16,2026-06-15,Meat and eggs,974
+MUM-16,2026-06-22,Vegetables and fruits,4414
+MUM-16,2026-06-22,Dairy,3657
+MUM-16,2026-06-22,Meat and eggs,1022
+MUM-16,2026-06-29,Vegetables and fruits,4714
+MUM-16,2026-06-29,Dairy,3757
+MUM-16,2026-06-29,Meat and eggs,981
+MUM-16,2026-07-06,Vegetables and fruits,4464
+MUM-16,2026-07-06,Dairy,3996
+MUM-16,2026-07-06,Meat and eggs,978
+MUM-16,2026-07-13,Vegetables and fruits,4561
+MUM-16,2026-07-13,Dairy,3770
+MUM-16,2026-07-13,Meat and eggs,1055
+MUM-16,2026-07-20,Vegetables and fruits,4739
+MUM-16,2026-07-20,Dairy,3788
+MUM-16,2026-07-20,Meat and eggs,1055
+MUM-16,2026-07-27,Vegetables and fruits,4733
+MUM-16,2026-07-27,Dairy,3687
+MUM-16,2026-07-27,Meat and eggs,1034
+MUM-16,2026-08-03,Vegetables and fruits,4415
+MUM-16,2026-08-03,Dairy,3463
+MUM-16,2026-08-03,Meat and eggs,1029
+MUM-16,2026-08-10,Vegetables and fruits,4355
+MUM-16,2026-08-10,Dairy,3700
+MUM-16,2026-08-10,Meat and eggs,1068
+MUM-16,2026-08-17,Vegetables and fruits,4175
+MUM-16,2026-08-17,Dairy,3669
+MUM-16,2026-08-17,Meat and eggs,1027
+MUM-16,2026-08-24,Vegetables and fruits,4167
+MUM-16,2026-08-24,Dairy,3605
+MUM-16,2026-08-24,Meat and eggs,1108
+MUM-16,2026-08-31,Vegetables and fruits,4720
+MUM-16,2026-08-31,Dairy,3804
+MUM-16,2026-08-31,Meat and eggs,1054
+MUM-16,2026-09-07,Vegetables and fruits,4593
+MUM-16,2026-09-07,Dairy,3789
+MUM-16,2026-09-07,Meat and eggs,984
+MUM-16,2026-09-14,Vegetables and fruits,4539
+MUM-16,2026-09-14,Dairy,3707
+MUM-16,2026-09-14,Meat and eggs,1052
+MUM-16,2026-09-21,Vegetables and fruits,4564
+MUM-16,2026-09-21,Dairy,3898
+MUM-16,2026-09-21,Meat and eggs,1031
+MUM-16,2026-09-28,Vegetables and fruits,4734
+MUM-16,2026-09-28,Dairy,3863
+MUM-16,2026-09-28,Meat and eggs,1062
+MUM-16,2026-10-05,Vegetables and fruits,4784
+MUM-16,2026-10-05,Dairy,3907
+MUM-16,2026-10-05,Meat and eggs,1086
+MUM-16,2026-10-12,Vegetables and fruits,4903
+MUM-16,2026-10-12,Dairy,3752
+MUM-16,2026-10-12,Meat and eggs,991
+MUM-16,2026-10-19,Vegetables and fruits,4474
+MUM-16,2026-10-19,Dairy,3886
+MUM-16,2026-10-19,Meat and eggs,1052
+MUM-16,2026-10-26,Vegetables and fruits,4654
+MUM-16,2026-10-26,Dairy,3505
+MUM-16,2026-10-26,Meat and eggs,1014
+MUM-16,2026-11-02,Vegetables and fruits,4356
+MUM-16,2026-11-02,Dairy,3806
+MUM-16,2026-11-02,Meat and eggs,982
+MUM-16,2026-11-09,Vegetables and fruits,4283
+MUM-16,2026-11-09,Dairy,3698
+MUM-16,2026-11-09,Meat and eggs,1030
+MUM-16,2026-11-16,Vegetables and fruits,4733
+MUM-16,2026-11-16,Dairy,3696
+MUM-16,2026-11-16,Meat and eggs,1038
+MUM-16,2026-11-23,Vegetables and fruits,4695
+MUM-16,2026-11-23,Dairy,3804
+MUM-16,2026-11-23,Meat and eggs,1114
+MUM-17,2026-06-01,Vegetables and fruits,3359
+MUM-17,2026-06-01,Dairy,2586
+MUM-17,2026-06-01,Meat and eggs,754
+MUM-17,2026-06-08,Vegetables and fruits,3425
+MUM-17,2026-06-08,Dairy,2873
+MUM-17,2026-06-08,Meat and eggs,749
+MUM-17,2026-06-15,Vegetables and fruits,3143
+MUM-17,2026-06-15,Dairy,2777
+MUM-17,2026-06-15,Meat and eggs,746
+MUM-17,2026-06-22,Vegetables and fruits,3486
+MUM-17,2026-06-22,Dairy,2651
+MUM-17,2026-06-22,Meat and eggs,786
+MUM-17,2026-06-29,Vegetables and fruits,3189
+MUM-17,2026-06-29,Dairy,2624
+MUM-17,2026-06-29,Meat and eggs,726
+MUM-17,2026-07-06,Vegetables and fruits,3642
+MUM-17,2026-07-06,Dairy,2731
+MUM-17,2026-07-06,Meat and eggs,736
+MUM-17,2026-07-13,Vegetables and fruits,3154
+MUM-17,2026-07-13,Dairy,2867
+MUM-17,2026-07-13,Meat and eggs,744
+MUM-17,2026-07-20,Vegetables and fruits,3317
+MUM-17,2026-07-20,Dairy,2881
+MUM-17,2026-07-20,Meat and eggs,768
+MUM-17,2026-07-27,Vegetables and fruits,3255
+MUM-17,2026-07-27,Dairy,2839
+MUM-17,2026-07-27,Meat and eggs,742
+MUM-17,2026-08-03,Vegetables and fruits,3214
+MUM-17,2026-08-03,Dairy,2685
+MUM-17,2026-08-03,Meat and eggs,693
+MUM-17,2026-08-10,Vegetables and fruits,3305
+MUM-17,2026-08-10,Dairy,2760
+MUM-17,2026-08-10,Meat and eggs,773
+MUM-17,2026-08-17,Vegetables and fruits,3257
+MUM-17,2026-08-17,Dairy,2730
+MUM-17,2026-08-17,Meat and eggs,719
+MUM-17,2026-08-24,Vegetables and fruits,3254
+MUM-17,2026-08-24,Dairy,2740
+MUM-17,2026-08-24,Meat and eggs,789
+MUM-17,2026-08-31,Vegetables and fruits,3284
+MUM-17,2026-08-31,Dairy,2858
+MUM-17,2026-08-31,Meat and eggs,787
+MUM-17,2026-09-07,Vegetables and fruits,3282
+MUM-17,2026-09-07,Dairy,2592
+MUM-17,2026-09-07,Meat and eggs,758
+MUM-17,2026-09-14,Vegetables and fruits,3560
+MUM-17,2026-09-14,Dairy,2772
+MUM-17,2026-09-14,Meat and eggs,740
+MUM-17,2026-09-21,Vegetables and fruits,3243
+MUM-17,2026-09-21,Dairy,2795
+MUM-17,2026-09-21,Meat and eggs,773
+MUM-17,2026-09-28,Vegetables and fruits,3286
+MUM-17,2026-09-28,Dairy,2717
+MUM-17,2026-09-28,Meat and eggs,769
+MUM-17,2026-10-05,Vegetables and fruits,3316
+MUM-17,2026-10-05,Dairy,2696
+MUM-17,2026-10-05,Meat and eggs,741
+MUM-17,2026-10-12,Vegetables and fruits,3450
+MUM-17,2026-10-12,Dairy,2820
+MUM-17,2026-10-12,Meat and eggs,785
+MUM-17,2026-10-19,Vegetables and fruits,3494
+MUM-17,2026-10-19,Dairy,2811
+MUM-17,2026-10-19,Meat and eggs,772
+MUM-17,2026-10-26,Vegetables and fruits,3136
+MUM-17,2026-10-26,Dairy,2719
+MUM-17,2026-10-26,Meat and eggs,773
+MUM-17,2026-11-02,Vegetables and fruits,3258
+MUM-17,2026-11-02,Dairy,2685
+MUM-17,2026-11-02,Meat and eggs,756
+MUM-17,2026-11-09,Vegetables and fruits,3310
+MUM-17,2026-11-09,Dairy,2641
+MUM-17,2026-11-09,Meat and eggs,760
+MUM-17,2026-11-16,Vegetables and fruits,3485
+MUM-17,2026-11-16,Dairy,2711
+MUM-17,2026-11-16,Meat and eggs,777
+MUM-17,2026-11-23,Vegetables and fruits,3224
+MUM-17,2026-11-23,Dairy,2844
+MUM-17,2026-11-23,Meat and eggs,778
+MUM-18,2026-06-01,Vegetables and fruits,3983
+MUM-18,2026-06-01,Dairy,2944
+MUM-18,2026-06-01,Meat and eggs,861
+MUM-18,2026-06-08,Vegetables and fruits,3890
+MUM-18,2026-06-08,Dairy,3074
+MUM-18,2026-06-08,Meat and eggs,834
+MUM-18,2026-06-15,Vegetables and fruits,3689
+MUM-18,2026-06-15,Dairy,3032
+MUM-18,2026-06-15,Meat and eggs,852
+MUM-18,2026-06-22,Vegetables and fruits,3904
+MUM-18,2026-06-22,Dairy,2992
+MUM-18,2026-06-22,Meat and eggs,881
+MUM-18,2026-06-29,Vegetables and fruits,3317
+MUM-18,2026-06-29,Dairy,3243
+MUM-18,2026-06-29,Meat and eggs,840
+MUM-18,2026-07-06,Vegetables and fruits,3772
+MUM-18,2026-07-06,Dairy,3266
+MUM-18,2026-07-06,Meat and eggs,831
+MUM-18,2026-07-13,Vegetables and fruits,3907
+MUM-18,2026-07-13,Dairy,2976
+MUM-18,2026-07-13,Meat and eggs,793
+MUM-18,2026-07-20,Vegetables and fruits,3713
+MUM-18,2026-07-20,Dairy,3438
+MUM-18,2026-07-20,Meat and eggs,825
+MUM-18,2026-07-27,Vegetables and fruits,3765
+MUM-18,2026-07-27,Dairy,3178
+MUM-18,2026-07-27,Meat and eggs,920
+MUM-18,2026-08-03,Vegetables and fruits,3492
+MUM-18,2026-08-03,Dairy,3244
+MUM-18,2026-08-03,Meat and eggs,910
+MUM-18,2026-08-10,Vegetables and fruits,3788
+MUM-18,2026-08-10,Dairy,3087
+MUM-18,2026-08-10,Meat and eggs,912
+MUM-18,2026-08-17,Vegetables and fruits,3812
+MUM-18,2026-08-17,Dairy,3061
+MUM-18,2026-08-17,Meat and eggs,855
+MUM-18,2026-08-24,Vegetables and fruits,3756
+MUM-18,2026-08-24,Dairy,3049
+MUM-18,2026-08-24,Meat and eggs,876
+MUM-18,2026-08-31,Vegetables and fruits,3817
+MUM-18,2026-08-31,Dairy,3139
+MUM-18,2026-08-31,Meat and eggs,944
+MUM-18,2026-09-07,Vegetables and fruits,3857
+MUM-18,2026-09-07,Dairy,3310
+MUM-18,2026-09-07,Meat and eggs,847
+MUM-18,2026-09-14,Vegetables and fruits,3780
+MUM-18,2026-09-14,Dairy,3175
+MUM-18,2026-09-14,Meat and eggs,879
+MUM-18,2026-09-21,Vegetables and fruits,3772
+MUM-18,2026-09-21,Dairy,3305
+MUM-18,2026-09-21,Meat and eggs,874
+MUM-18,2026-09-28,Vegetables and fruits,4010
+MUM-18,2026-09-28,Dairy,3159
+MUM-18,2026-09-28,Meat and eggs,792
+MUM-18,2026-10-05,Vegetables and fruits,3960
+MUM-18,2026-10-05,Dairy,3079
+MUM-18,2026-10-05,Meat and eggs,854
+MUM-18,2026-10-12,Vegetables and fruits,3642
+MUM-18,2026-10-12,Dairy,3017
+MUM-18,2026-10-12,Meat and eggs,827
+MUM-18,2026-10-19,Vegetables and fruits,3977
+MUM-18,2026-10-19,Dairy,3187
+MUM-18,2026-10-19,Meat and eggs,902
+MUM-18,2026-10-26,Vegetables and fruits,3977
+MUM-18,2026-10-26,Dairy,3140
+MUM-18,2026-10-26,Meat and eggs,853
+MUM-18,2026-11-02,Vegetables and fruits,4073
+MUM-18,2026-11-02,Dairy,3273
+MUM-18,2026-11-02,Meat and eggs,898
+MUM-18,2026-11-09,Vegetables and fruits,3847
+MUM-18,2026-11-09,Dairy,2991
+MUM-18,2026-11-09,Meat and eggs,860
+MUM-18,2026-11-16,Vegetables and fruits,3667
+MUM-18,2026-11-16,Dairy,3109
+MUM-18,2026-11-16,Meat and eggs,811
+MUM-18,2026-11-23,Vegetables and fruits,3926
+MUM-18,2026-11-23,Dairy,3081
+MUM-18,2026-11-23,Meat and eggs,873
+MUM-19,2026-06-01,Vegetables and fruits,3364
+MUM-19,2026-06-01,Dairy,2702
+MUM-19,2026-06-01,Meat and eggs,810
+MUM-19,2026-06-08,Vegetables and fruits,3555
+MUM-19,2026-06-08,Dairy,2881
+MUM-19,2026-06-08,Meat and eggs,819
+MUM-19,2026-06-15,Vegetables and fruits,3448
+MUM-19,2026-06-15,Dairy,2955
+MUM-19,2026-06-15,Meat and eggs,775
+MUM-19,2026-06-22,Vegetables and fruits,3551
+MUM-19,2026-06-22,Dairy,3015
+MUM-19,2026-06-22,Meat and eggs,787
+MUM-19,2026-06-29,Vegetables and fruits,3667
+MUM-19,2026-06-29,Dairy,2954
+MUM-19,2026-06-29,Meat and eggs,788
+MUM-19,2026-07-06,Vegetables and fruits,3583
+MUM-19,2026-07-06,Dairy,2673
+MUM-19,2026-07-06,Meat and eggs,869
+MUM-19,2026-07-13,Vegetables and fruits,3756
+MUM-19,2026-07-13,Dairy,2993
+MUM-19,2026-07-13,Meat and eggs,777
+MUM-19,2026-07-20,Vegetables and fruits,3530
+MUM-19,2026-07-20,Dairy,2824
+MUM-19,2026-07-20,Meat and eggs,775
+MUM-19,2026-07-27,Vegetables and fruits,3567
+MUM-19,2026-07-27,Dairy,2861
+MUM-19,2026-07-27,Meat and eggs,805
+MUM-19,2026-08-03,Vegetables and fruits,3264
+MUM-19,2026-08-03,Dairy,2974
+MUM-19,2026-08-03,Meat and eggs,813
+MUM-19,2026-08-10,Vegetables and fruits,3571
+MUM-19,2026-08-10,Dairy,2830
+MUM-19,2026-08-10,Meat and eggs,829
+MUM-19,2026-08-17,Vegetables and fruits,3425
+MUM-19,2026-08-17,Dairy,2803
+MUM-19,2026-08-17,Meat and eggs,762
+MUM-19,2026-08-24,Vegetables and fruits,3595
+MUM-19,2026-08-24,Dairy,2929
+MUM-19,2026-08-24,Meat and eggs,791
+MUM-19,2026-08-31,Vegetables and fruits,3411
+MUM-19,2026-08-31,Dairy,2792
+MUM-19,2026-08-31,Meat and eggs,745
+MUM-19,2026-09-07,Vegetables and fruits,3315
+MUM-19,2026-09-07,Dairy,2803
+MUM-19,2026-09-07,Meat and eggs,799
+MUM-19,2026-09-14,Vegetables and fruits,3452
+MUM-19,2026-09-14,Dairy,2922
+MUM-19,2026-09-14,Meat and eggs,777
+MUM-19,2026-09-21,Vegetables and fruits,3432
+MUM-19,2026-09-21,Dairy,2872
+MUM-19,2026-09-21,Meat and eggs,792
+MUM-19,2026-09-28,Vegetables and fruits,3683
+MUM-19,2026-09-28,Dairy,2783
+MUM-19,2026-09-28,Meat and eggs,824
+MUM-19,2026-10-05,Vegetables and fruits,3382
+MUM-19,2026-10-05,Dairy,2923
+MUM-19,2026-10-05,Meat and eggs,764
+MUM-19,2026-10-12,Vegetables and fruits,3564
+MUM-19,2026-10-12,Dairy,2798
+MUM-19,2026-10-12,Meat and eggs,786
+MUM-19,2026-10-19,Vegetables and fruits,3432
+MUM-19,2026-10-19,Dairy,3146
+MUM-19,2026-10-19,Meat and eggs,746
+MUM-19,2026-10-26,Vegetables and fruits,3519
+MUM-19,2026-10-26,Dairy,2939
+MUM-19,2026-10-26,Meat and eggs,737
+MUM-19,2026-11-02,Vegetables and fruits,3837
+MUM-19,2026-11-02,Dairy,2799
+MUM-19,2026-11-02,Meat and eggs,786
+MUM-19,2026-11-09,Vegetables and fruits,3552
+MUM-19,2026-11-09,Dairy,2820
+MUM-19,2026-11-09,Meat and eggs,837
+MUM-19,2026-11-16,Vegetables and fruits,3412
+MUM-19,2026-11-16,Dairy,2946
+MUM-19,2026-11-16,Meat and eggs,744
+MUM-19,2026-11-23,Vegetables and fruits,3736
+MUM-19,2026-11-23,Dairy,2774
+MUM-19,2026-11-23,Meat and eggs,865
+MUM-20,2026-06-01,Vegetables and fruits,3310
+MUM-20,2026-06-01,Dairy,2687
+MUM-20,2026-06-01,Meat and eggs,716
+MUM-20,2026-06-08,Vegetables and fruits,3340
+MUM-20,2026-06-08,Dairy,2435
+MUM-20,2026-06-08,Meat and eggs,729
+MUM-20,2026-06-15,Vegetables and fruits,3135
+MUM-20,2026-06-15,Dairy,2651
+MUM-20,2026-06-15,Meat and eggs,721
+MUM-20,2026-06-22,Vegetables and fruits,3538
+MUM-20,2026-06-22,Dairy,2687
+MUM-20,2026-06-22,Meat and eggs,734
+MUM-20,2026-06-29,Vegetables and fruits,3277
+MUM-20,2026-06-29,Dairy,2735
+MUM-20,2026-06-29,Meat and eggs,732
+MUM-20,2026-07-06,Vegetables and fruits,3206
+MUM-20,2026-07-06,Dairy,2642
+MUM-20,2026-07-06,Meat and eggs,724
+MUM-20,2026-07-13,Vegetables and fruits,3106
+MUM-20,2026-07-13,Dairy,2731
+MUM-20,2026-07-13,Meat and eggs,724
+MUM-20,2026-07-20,Vegetables and fruits,3228
+MUM-20,2026-07-20,Dairy,2700
+MUM-20,2026-07-20,Meat and eggs,752
+MUM-20,2026-07-27,Vegetables and fruits,3320
+MUM-20,2026-07-27,Dairy,2596
+MUM-20,2026-07-27,Meat and eggs,719
+MUM-20,2026-08-03,Vegetables and fruits,3287
+MUM-20,2026-08-03,Dairy,2569
+MUM-20,2026-08-03,Meat and eggs,758
+MUM-20,2026-08-10,Vegetables and fruits,3255
+MUM-20,2026-08-10,Dairy,2512
+MUM-20,2026-08-10,Meat and eggs,698
+MUM-20,2026-08-17,Vegetables and fruits,3288
+MUM-20,2026-08-17,Dairy,2530
+MUM-20,2026-08-17,Meat and eggs,750
+MUM-20,2026-08-24,Vegetables and fruits,3237
+MUM-20,2026-08-24,Dairy,2529
+MUM-20,2026-08-24,Meat and eggs,746
+MUM-20,2026-08-31,Vegetables and fruits,3293
+MUM-20,2026-08-31,Dairy,2743
+MUM-20,2026-08-31,Meat and eggs,694
+MUM-20,2026-09-07,Vegetables and fruits,3187
+MUM-20,2026-09-07,Dairy,2562
+MUM-20,2026-09-07,Meat and eggs,767
+MUM-20,2026-09-14,Vegetables and fruits,3294
+MUM-20,2026-09-14,Dairy,2654
+MUM-20,2026-09-14,Meat and eggs,759
+MUM-20,2026-09-21,Vegetables and fruits,3069
+MUM-20,2026-09-21,Dairy,2617
+MUM-20,2026-09-21,Meat and eggs,727
+MUM-20,2026-09-28,Vegetables and fruits,2970
+MUM-20,2026-09-28,Dairy,2578
+MUM-20,2026-09-28,Meat and eggs,778
+MUM-20,2026-10-05,Vegetables and fruits,3325
+MUM-20,2026-10-05,Dairy,2647
+MUM-20,2026-10-05,Meat and eggs,720
+MUM-20,2026-10-12,Vegetables and fruits,3189
+MUM-20,2026-10-12,Dairy,2611
+MUM-20,2026-10-12,Meat and eggs,759
+MUM-20,2026-10-19,Vegetables and fruits,3256
+MUM-20,2026-10-19,Dairy,2734
+MUM-20,2026-10-19,Meat and eggs,708
+MUM-20,2026-10-26,Vegetables and fruits,3103
+MUM-20,2026-10-26,Dairy,2824
+MUM-20,2026-10-26,Meat and eggs,694
+MUM-20,2026-11-02,Vegetables and fruits,3285
+MUM-20,2026-11-02,Dairy,2652
+MUM-20,2026-11-02,Meat and eggs,730
+MUM-20,2026-11-09,Vegetables and fruits,3158
+MUM-20,2026-11-09,Dairy,2662
+MUM-20,2026-11-09,Meat and eggs,709
+MUM-20,2026-11-16,Vegetables and fruits,3271
+MUM-20,2026-11-16,Dairy,2645
+MUM-20,2026-11-16,Meat and eggs,721
+MUM-20,2026-11-23,Vegetables and fruits,3111
+MUM-20,2026-11-23,Dairy,2660
+MUM-20,2026-11-23,Meat and eggs,775
+MUM-21,2026-06-01,Vegetables and fruits,3704
+MUM-21,2026-06-01,Dairy,3287
+MUM-21,2026-06-01,Meat and eggs,862
+MUM-21,2026-06-08,Vegetables and fruits,3710
+MUM-21,2026-06-08,Dairy,3262
+MUM-21,2026-06-08,Meat and eggs,885
+MUM-21,2026-06-15,Vegetables and fruits,3860
+MUM-21,2026-06-15,Dairy,3167
+MUM-21,2026-06-15,Meat and eggs,861
+MUM-21,2026-06-22,Vegetables and fruits,3867
+MUM-21,2026-06-22,Dairy,3263
+MUM-21,2026-06-22,Meat and eggs,916
+MUM-21,2026-06-29,Vegetables and fruits,3736
+MUM-21,2026-06-29,Dairy,3229
+MUM-21,2026-06-29,Meat and eggs,883
+MUM-21,2026-07-06,Vegetables and fruits,4235
+MUM-21,2026-07-06,Dairy,2917
+MUM-21,2026-07-06,Meat and eggs,828
+MUM-21,2026-07-13,Vegetables and fruits,3847
+MUM-21,2026-07-13,Dairy,3071
+MUM-21,2026-07-13,Meat and eggs,939
+MUM-21,2026-07-20,Vegetables and fruits,3871
+MUM-21,2026-07-20,Dairy,3244
+MUM-21,2026-07-20,Meat and eggs,932
+MUM-21,2026-07-27,Vegetables and fruits,3712
+MUM-21,2026-07-27,Dairy,3110
+MUM-21,2026-07-27,Meat and eggs,894
+MUM-21,2026-08-03,Vegetables and fruits,3951
+MUM-21,2026-08-03,Dairy,2911
+MUM-21,2026-08-03,Meat and eggs,857
+MUM-21,2026-08-10,Vegetables and fruits,3928
+MUM-21,2026-08-10,Dairy,3188
+MUM-21,2026-08-10,Meat and eggs,904
+MUM-21,2026-08-17,Vegetables and fruits,4012
+MUM-21,2026-08-17,Dairy,3052
+MUM-21,2026-08-17,Meat and eggs,846
+MUM-21,2026-08-24,Vegetables and fruits,3475
+MUM-21,2026-08-24,Dairy,3427
+MUM-21,2026-08-24,Meat and eggs,851
+MUM-21,2026-08-31,Vegetables and fruits,3910
+MUM-21,2026-08-31,Dairy,3099
+MUM-21,2026-08-31,Meat and eggs,908
+MUM-21,2026-09-07,Vegetables and fruits,3729
+MUM-21,2026-09-07,Dairy,3309
+MUM-21,2026-09-07,Meat and eggs,813
+MUM-21,2026-09-14,Vegetables and fruits,3966
+MUM-21,2026-09-14,Dairy,3263
+MUM-21,2026-09-14,Meat and eggs,865
+MUM-21,2026-09-21,Vegetables and fruits,3784
+MUM-21,2026-09-21,Dairy,3304
+MUM-21,2026-09-21,Meat and eggs,888
+MUM-21,2026-09-28,Vegetables and fruits,3869
+MUM-21,2026-09-28,Dairy,3438
+MUM-21,2026-09-28,Meat and eggs,882
+MUM-21,2026-10-05,Vegetables and fruits,3961
+MUM-21,2026-10-05,Dairy,3064
+MUM-21,2026-10-05,Meat and eggs,871
+MUM-21,2026-10-12,Vegetables and fruits,4069
+MUM-21,2026-10-12,Dairy,3043
+MUM-21,2026-10-12,Meat and eggs,861
+MUM-21,2026-10-19,Vegetables and fruits,3546
+MUM-21,2026-10-19,Dairy,3207
+MUM-21,2026-10-19,Meat and eggs,890
+MUM-21,2026-10-26,Vegetables and fruits,3902
+MUM-21,2026-10-26,Dairy,2934
+MUM-21,2026-10-26,Meat and eggs,912
+MUM-21,2026-11-02,Vegetables and fruits,3672
+MUM-21,2026-11-02,Dairy,2984
+MUM-21,2026-11-02,Meat and eggs,860
+MUM-21,2026-11-09,Vegetables and fruits,4072
+MUM-21,2026-11-09,Dairy,3327
+MUM-21,2026-11-09,Meat and eggs,926
+MUM-21,2026-11-16,Vegetables and fruits,3720
+MUM-21,2026-11-16,Dairy,3083
+MUM-21,2026-11-16,Meat and eggs,873
+MUM-21,2026-11-23,Vegetables and fruits,3717
+MUM-21,2026-11-23,Dairy,3303
+MUM-21,2026-11-23,Meat and eggs,909
+MUM-22,2026-06-01,Vegetables and fruits,3191
+MUM-22,2026-06-01,Dairy,2620
+MUM-22,2026-06-01,Meat and eggs,753
+MUM-22,2026-06-08,Vegetables and fruits,3397
+MUM-22,2026-06-08,Dairy,2593
+MUM-22,2026-06-08,Meat and eggs,765
+MUM-22,2026-06-15,Vegetables and fruits,3149
+MUM-22,2026-06-15,Dairy,2681
+MUM-22,2026-06-15,Meat and eggs,746
+MUM-22,2026-06-22,Vegetables and fruits,3168
+MUM-22,2026-06-22,Dairy,2690
+MUM-22,2026-06-22,Meat and eggs,753
+MUM-22,2026-06-29,Vegetables and fruits,3292
+MUM-22,2026-06-29,Dairy,2618
+MUM-22,2026-06-29,Meat and eggs,781
+MUM-22,2026-07-06,Vegetables and fruits,3209
+MUM-22,2026-07-06,Dairy,2780
+MUM-22,2026-07-06,Meat and eggs,710
+MUM-22,2026-07-13,Vegetables and fruits,3436
+MUM-22,2026-07-13,Dairy,2573
+MUM-22,2026-07-13,Meat and eggs,717
+MUM-22,2026-07-20,Vegetables and fruits,3336
+MUM-22,2026-07-20,Dairy,2658
+MUM-22,2026-07-20,Meat and eggs,674
+MUM-22,2026-07-27,Vegetables and fruits,3373
+MUM-22,2026-07-27,Dairy,2651
+MUM-22,2026-07-27,Meat and eggs,802
+MUM-22,2026-08-03,Vegetables and fruits,3308
+MUM-22,2026-08-03,Dairy,2583
+MUM-22,2026-08-03,Meat and eggs,629
+MUM-22,2026-08-10,Vegetables and fruits,3130
+MUM-22,2026-08-10,Dairy,2494
+MUM-22,2026-08-10,Meat and eggs,753
+MUM-22,2026-08-17,Vegetables and fruits,3206
+MUM-22,2026-08-17,Dairy,2514
+MUM-22,2026-08-17,Meat and eggs,690
+MUM-22,2026-08-24,Vegetables and fruits,3201
+MUM-22,2026-08-24,Dairy,2492
+MUM-22,2026-08-24,Meat and eggs,762
+MUM-22,2026-08-31,Vegetables and fruits,3270
+MUM-22,2026-08-31,Dairy,2605
+MUM-22,2026-08-31,Meat and eggs,744
+MUM-22,2026-09-07,Vegetables and fruits,3500
+MUM-22,2026-09-07,Dairy,2848
+MUM-22,2026-09-07,Meat and eggs,736
+MUM-22,2026-09-14,Vegetables and fruits,3442
+MUM-22,2026-09-14,Dairy,2624
+MUM-22,2026-09-14,Meat and eggs,838
+MUM-22,2026-09-21,Vegetables and fruits,3180
+MUM-22,2026-09-21,Dairy,2601
+MUM-22,2026-09-21,Meat and eggs,756
+MUM-22,2026-09-28,Vegetables and fruits,3235
+MUM-22,2026-09-28,Dairy,2697
+MUM-22,2026-09-28,Meat and eggs,739
+MUM-22,2026-10-05,Vegetables and fruits,3200
+MUM-22,2026-10-05,Dairy,2792
+MUM-22,2026-10-05,Meat and eggs,761
+MUM-22,2026-10-12,Vegetables and fruits,3447
+MUM-22,2026-10-12,Dairy,2601
+MUM-22,2026-10-12,Meat and eggs,755
+MUM-22,2026-10-19,Vegetables and fruits,3384
+MUM-22,2026-10-19,Dairy,2683
+MUM-22,2026-10-19,Meat and eggs,753
+MUM-22,2026-10-26,Vegetables and fruits,3383
+MUM-22,2026-10-26,Dairy,2733
+MUM-22,2026-10-26,Meat and eggs,770
+MUM-22,2026-11-02,Vegetables and fruits,3245
+MUM-22,2026-11-02,Dairy,2732
+MUM-22,2026-11-02,Meat and eggs,755
+MUM-22,2026-11-09,Vegetables and fruits,3339
+MUM-22,2026-11-09,Dairy,2488
+MUM-22,2026-11-09,Meat and eggs,756
+MUM-22,2026-11-16,Vegetables and fruits,3308
+MUM-22,2026-11-16,Dairy,2554
+MUM-22,2026-11-16,Meat and eggs,731
+MUM-22,2026-11-23,Vegetables and fruits,3300
+MUM-22,2026-11-23,Dairy,2727
+MUM-22,2026-11-23,Meat and eggs,736
+MUM-23,2026-06-01,Vegetables and fruits,3705
+MUM-23,2026-06-01,Dairy,3021
+MUM-23,2026-06-01,Meat and eggs,800
+MUM-23,2026-06-08,Vegetables and fruits,3432
+MUM-23,2026-06-08,Dairy,2975
+MUM-23,2026-06-08,Meat and eggs,813
+MUM-23,2026-06-15,Vegetables and fruits,3457
+MUM-23,2026-06-15,Dairy,3086
+MUM-23,2026-06-15,Meat and eggs,832
+MUM-23,2026-06-22,Vegetables and fruits,3474
+MUM-23,2026-06-22,Dairy,3050
+MUM-23,2026-06-22,Meat and eggs,852
+MUM-23,2026-06-29,Vegetables and fruits,3682
+MUM-23,2026-06-29,Dairy,2816
+MUM-23,2026-06-29,Meat and eggs,811
+MUM-23,2026-07-06,Vegetables and fruits,3737
+MUM-23,2026-07-06,Dairy,2960
+MUM-23,2026-07-06,Meat and eggs,799
+MUM-23,2026-07-13,Vegetables and fruits,3516
+MUM-23,2026-07-13,Dairy,2784
+MUM-23,2026-07-13,Meat and eggs,842
+MUM-23,2026-07-20,Vegetables and fruits,3534
+MUM-23,2026-07-20,Dairy,2791
+MUM-23,2026-07-20,Meat and eggs,828
+MUM-23,2026-07-27,Vegetables and fruits,3572
+MUM-23,2026-07-27,Dairy,2904
+MUM-23,2026-07-27,Meat and eggs,899
+MUM-23,2026-08-03,Vegetables and fruits,3437
+MUM-23,2026-08-03,Dairy,2733
+MUM-23,2026-08-03,Meat and eggs,807
+MUM-23,2026-08-10,Vegetables and fruits,3496
+MUM-23,2026-08-10,Dairy,2961
+MUM-23,2026-08-10,Meat and eggs,848
+MUM-23,2026-08-17,Vegetables and fruits,3700
+MUM-23,2026-08-17,Dairy,3034
+MUM-23,2026-08-17,Meat and eggs,802
+MUM-23,2026-08-24,Vegetables and fruits,3539
+MUM-23,2026-08-24,Dairy,3012
+MUM-23,2026-08-24,Meat and eggs,758
+MUM-23,2026-08-31,Vegetables and fruits,3573
+MUM-23,2026-08-31,Dairy,3209
+MUM-23,2026-08-31,Meat and eggs,812
+MUM-23,2026-09-07,Vegetables and fruits,3808
+MUM-23,2026-09-07,Dairy,2961
+MUM-23,2026-09-07,Meat and eggs,839
+MUM-23,2026-09-14,Vegetables and fruits,3244
+MUM-23,2026-09-14,Dairy,3043
+MUM-23,2026-09-14,Meat and eggs,820
+MUM-23,2026-09-21,Vegetables and fruits,3537
+MUM-23,2026-09-21,Dairy,2839
+MUM-23,2026-09-21,Meat and eggs,876
+MUM-23,2026-09-28,Vegetables and fruits,3633
+MUM-23,2026-09-28,Dairy,3070
+MUM-23,2026-09-28,Meat and eggs,800
+MUM-23,2026-10-05,Vegetables and fruits,3541
+MUM-23,2026-10-05,Dairy,2993
+MUM-23,2026-10-05,Meat and eggs,790
+MUM-23,2026-10-12,Vegetables and fruits,3497
+MUM-23,2026-10-12,Dairy,2883
+MUM-23,2026-10-12,Meat and eggs,846
+MUM-23,2026-10-19,Vegetables and fruits,3705
+MUM-23,2026-10-19,Dairy,2848
+MUM-23,2026-10-19,Meat and eggs,774
+MUM-23,2026-10-26,Vegetables and fruits,3497
+MUM-23,2026-10-26,Dairy,2825
+MUM-23,2026-10-26,Meat and eggs,826
+MUM-23,2026-11-02,Vegetables and fruits,3564
+MUM-23,2026-11-02,Dairy,3045
+MUM-23,2026-11-02,Meat and eggs,821
+MUM-23,2026-11-09,Vegetables and fruits,3575
+MUM-23,2026-11-09,Dairy,3121
+MUM-23,2026-11-09,Meat and eggs,796
+MUM-23,2026-11-16,Vegetables and fruits,3697
+MUM-23,2026-11-16,Dairy,3124
+MUM-23,2026-11-16,Meat and eggs,850
+MUM-23,2026-11-23,Vegetables and fruits,3520
+MUM-23,2026-11-23,Dairy,3039
+MUM-23,2026-11-23,Meat and eggs,806
+MUM-24,2026-06-01,Vegetables and fruits,4004
+MUM-24,2026-06-01,Dairy,3063
+MUM-24,2026-06-01,Meat and eggs,917
+MUM-24,2026-06-08,Vegetables and fruits,4059
+MUM-24,2026-06-08,Dairy,3157
+MUM-24,2026-06-08,Meat and eggs,889
+MUM-24,2026-06-15,Vegetables and fruits,4010
+MUM-24,2026-06-15,Dairy,3145
+MUM-24,2026-06-15,Meat and eggs,910
+MUM-24,2026-06-22,Vegetables and fruits,3590
+MUM-24,2026-06-22,Dairy,3273
+MUM-24,2026-06-22,Meat and eggs,843
+MUM-24,2026-06-29,Vegetables and fruits,3801
+MUM-24,2026-06-29,Dairy,3109
+MUM-24,2026-06-29,Meat and eggs,930
+MUM-24,2026-07-06,Vegetables and fruits,3754
+MUM-24,2026-07-06,Dairy,3130
+MUM-24,2026-07-06,Meat and eggs,881
+MUM-24,2026-07-13,Vegetables and fruits,3920
+MUM-24,2026-07-13,Dairy,3284
+MUM-24,2026-07-13,Meat and eggs,903
+MUM-24,2026-07-20,Vegetables and fruits,4014
+MUM-24,2026-07-20,Dairy,3072
+MUM-24,2026-07-20,Meat and eggs,909
+MUM-24,2026-07-27,Vegetables and fruits,3960
+MUM-24,2026-07-27,Dairy,3526
+MUM-24,2026-07-27,Meat and eggs,940
+MUM-24,2026-08-03,Vegetables and fruits,3832
+MUM-24,2026-08-03,Dairy,3120
+MUM-24,2026-08-03,Meat and eggs,867
+MUM-24,2026-08-10,Vegetables and fruits,4126
+MUM-24,2026-08-10,Dairy,3152
+MUM-24,2026-08-10,Meat and eggs,917
+MUM-24,2026-08-17,Vegetables and fruits,3996
+MUM-24,2026-08-17,Dairy,3100
+MUM-24,2026-08-17,Meat and eggs,891
+MUM-24,2026-08-24,Vegetables and fruits,3951
+MUM-24,2026-08-24,Dairy,3243
+MUM-24,2026-08-24,Meat and eggs,858
+MUM-24,2026-08-31,Vegetables and fruits,4129
+MUM-24,2026-08-31,Dairy,3051
+MUM-24,2026-08-31,Meat and eggs,910
+MUM-24,2026-09-07,Vegetables and fruits,3756
+MUM-24,2026-09-07,Dairy,3062
+MUM-24,2026-09-07,Meat and eggs,861
+MUM-24,2026-09-14,Vegetables and fruits,3950
+MUM-24,2026-09-14,Dairy,3101
+MUM-24,2026-09-14,Meat and eggs,858
+MUM-24,2026-09-21,Vegetables and fruits,3979
+MUM-24,2026-09-21,Dairy,3169
+MUM-24,2026-09-21,Meat and eggs,897
+MUM-24,2026-09-28,Vegetables and fruits,3981
+MUM-24,2026-09-28,Dairy,3421
+MUM-24,2026-09-28,Meat and eggs,847
+MUM-24,2026-10-05,Vegetables and fruits,3962
+MUM-24,2026-10-05,Dairy,3104
+MUM-24,2026-10-05,Meat and eggs,874
+MUM-24,2026-10-12,Vegetables and fruits,4233
+MUM-24,2026-10-12,Dairy,3066
+MUM-24,2026-10-12,Meat and eggs,915
+MUM-24,2026-10-19,Vegetables and fruits,3901
+MUM-24,2026-10-19,Dairy,3253
+MUM-24,2026-10-19,Meat and eggs,890
+MUM-24,2026-10-26,Vegetables and fruits,4271
+MUM-24,2026-10-26,Dairy,3376
+MUM-24,2026-10-26,Meat and eggs,916
+MUM-24,2026-11-02,Vegetables and fruits,3859
+MUM-24,2026-11-02,Dairy,3070
+MUM-24,2026-11-02,Meat and eggs,851
+MUM-24,2026-11-09,Vegetables and fruits,4200
+MUM-24,2026-11-09,Dairy,3047
+MUM-24,2026-11-09,Meat and eggs,853
+MUM-24,2026-11-16,Vegetables and fruits,3850
+MUM-24,2026-11-16,Dairy,2997
+MUM-24,2026-11-16,Meat and eggs,932
+MUM-24,2026-11-23,Vegetables and fruits,3823
+MUM-24,2026-11-23,Dairy,3313
+MUM-24,2026-11-23,Meat and eggs,895
+MUM-25,2026-06-01,Vegetables and fruits,3831
+MUM-25,2026-06-01,Dairy,3162
+MUM-25,2026-06-01,Meat and eggs,831
+MUM-25,2026-06-08,Vegetables and fruits,3975
+MUM-25,2026-06-08,Dairy,3149
+MUM-25,2026-06-08,Meat and eggs,878
+MUM-25,2026-06-15,Vegetables and fruits,3975
+MUM-25,2026-06-15,Dairy,3181
+MUM-25,2026-06-15,Meat and eggs,857
+MUM-25,2026-06-22,Vegetables and fruits,3793
+MUM-25,2026-06-22,Dairy,3012
+MUM-25,2026-06-22,Meat and eggs,825
+MUM-25,2026-06-29,Vegetables and fruits,3848
+MUM-25,2026-06-29,Dairy,3044
+MUM-25,2026-06-29,Meat and eggs,857
+MUM-25,2026-07-06,Vegetables and fruits,4027
+MUM-25,2026-07-06,Dairy,3118
+MUM-25,2026-07-06,Meat and eggs,870
+MUM-25,2026-07-13,Vegetables and fruits,3715
+MUM-25,2026-07-13,Dairy,2823
+MUM-25,2026-07-13,Meat and eggs,836
+MUM-25,2026-07-20,Vegetables and fruits,3658
+MUM-25,2026-07-20,Dairy,3218
+MUM-25,2026-07-20,Meat and eggs,903
+MUM-25,2026-07-27,Vegetables and fruits,3996
+MUM-25,2026-07-27,Dairy,3067
+MUM-25,2026-07-27,Meat and eggs,867
+MUM-25,2026-08-03,Vegetables and fruits,3988
+MUM-25,2026-08-03,Dairy,3283
+MUM-25,2026-08-03,Meat and eggs,888
+MUM-25,2026-08-10,Vegetables and fruits,4091
+MUM-25,2026-08-10,Dairy,3231
+MUM-25,2026-08-10,Meat and eggs,838
+MUM-25,2026-08-17,Vegetables and fruits,3602
+MUM-25,2026-08-17,Dairy,3111
+MUM-25,2026-08-17,Meat and eggs,901
+MUM-25,2026-08-24,Vegetables and fruits,3709
+MUM-25,2026-08-24,Dairy,3069
+MUM-25,2026-08-24,Meat and eggs,888
+MUM-25,2026-08-31,Vegetables and fruits,3539
+MUM-25,2026-08-31,Dairy,3130
+MUM-25,2026-08-31,Meat and eggs,827
+MUM-25,2026-09-07,Vegetables and fruits,3630
+MUM-25,2026-09-07,Dairy,3128
+MUM-25,2026-09-07,Meat and eggs,879
+MUM-25,2026-09-14,Vegetables and fruits,4011
+MUM-25,2026-09-14,Dairy,3037
+MUM-25,2026-09-14,Meat and eggs,860
+MUM-25,2026-09-21,Vegetables and fruits,3887
+MUM-25,2026-09-21,Dairy,3232
+MUM-25,2026-09-21,Meat and eggs,864
+MUM-25,2026-09-28,Vegetables and fruits,3795
+MUM-25,2026-09-28,Dairy,3034
+MUM-25,2026-09-28,Meat and eggs,862
+MUM-25,2026-10-05,Vegetables and fruits,3650
+MUM-25,2026-10-05,Dairy,2896
+MUM-25,2026-10-05,Meat and eggs,860
+MUM-25,2026-10-12,Vegetables and fruits,3923
+MUM-25,2026-10-12,Dairy,3304
+MUM-25,2026-10-12,Meat and eggs,811
+MUM-25,2026-10-19,Vegetables and fruits,3916
+MUM-25,2026-10-19,Dairy,3071
+MUM-25,2026-10-19,Meat and eggs,850
+MUM-25,2026-10-26,Vegetables and fruits,3954
+MUM-25,2026-10-26,Dairy,3151
+MUM-25,2026-10-26,Meat and eggs,841
+MUM-25,2026-11-02,Vegetables and fruits,4030
+MUM-25,2026-11-02,Dairy,3311
+MUM-25,2026-11-02,Meat and eggs,846
+MUM-25,2026-11-09,Vegetables and fruits,3829
+MUM-25,2026-11-09,Dairy,3220
+MUM-25,2026-11-09,Meat and eggs,869
+MUM-25,2026-11-16,Vegetables and fruits,3936
+MUM-25,2026-11-16,Dairy,3168
+MUM-25,2026-11-16,Meat and eggs,838
+MUM-25,2026-11-23,Vegetables and fruits,3927
+MUM-25,2026-11-23,Dairy,3231
+MUM-25,2026-11-23,Meat and eggs,832
+MUM-26,2026-06-01,Vegetables and fruits,3744
+MUM-26,2026-06-01,Dairy,2828
+MUM-26,2026-06-01,Meat and eggs,800
+MUM-26,2026-06-08,Vegetables and fruits,3921
+MUM-26,2026-06-08,Dairy,2905
+MUM-26,2026-06-08,Meat and eggs,809
+MUM-26,2026-06-15,Vegetables and fruits,3725
+MUM-26,2026-06-15,Dairy,2955
+MUM-26,2026-06-15,Meat and eggs,875
+MUM-26,2026-06-22,Vegetables and fruits,3841
+MUM-26,2026-06-22,Dairy,3052
+MUM-26,2026-06-22,Meat and eggs,794
+MUM-26,2026-06-29,Vegetables and fruits,3653
+MUM-26,2026-06-29,Dairy,3036
+MUM-26,2026-06-29,Meat and eggs,842
+MUM-26,2026-07-06,Vegetables and fruits,3536
+MUM-26,2026-07-06,Dairy,2975
+MUM-26,2026-07-06,Meat and eggs,870
+MUM-26,2026-07-13,Vegetables and fruits,3706
+MUM-26,2026-07-13,Dairy,3068
+MUM-26,2026-07-13,Meat and eggs,828
+MUM-26,2026-07-20,Vegetables and fruits,3666
+MUM-26,2026-07-20,Dairy,2990
+MUM-26,2026-07-20,Meat and eggs,848
+MUM-26,2026-07-27,Vegetables and fruits,3694
+MUM-26,2026-07-27,Dairy,2841
+MUM-26,2026-07-27,Meat and eggs,822
+MUM-26,2026-08-03,Vegetables and fruits,3822
+MUM-26,2026-08-03,Dairy,2894
+MUM-26,2026-08-03,Meat and eggs,812
+MUM-26,2026-08-10,Vegetables and fruits,3894
+MUM-26,2026-08-10,Dairy,3116
+MUM-26,2026-08-10,Meat and eggs,811
+MUM-26,2026-08-17,Vegetables and fruits,3609
+MUM-26,2026-08-17,Dairy,2875
+MUM-26,2026-08-17,Meat and eggs,799
+MUM-26,2026-08-24,Vegetables and fruits,3488
+MUM-26,2026-08-24,Dairy,2943
+MUM-26,2026-08-24,Meat and eggs,783
+MUM-26,2026-08-31,Vegetables and fruits,3573
+MUM-26,2026-08-31,Dairy,2945
+MUM-26,2026-08-31,Meat and eggs,823
+MUM-26,2026-09-07,Vegetables and fruits,3602
+MUM-26,2026-09-07,Dairy,2872
+MUM-26,2026-09-07,Meat and eggs,896
+MUM-26,2026-09-14,Vegetables and fruits,3625
+MUM-26,2026-09-14,Dairy,2873
+MUM-26,2026-09-14,Meat and eggs,821
+MUM-26,2026-09-21,Vegetables and fruits,3663
+MUM-26,2026-09-21,Dairy,3076
+MUM-26,2026-09-21,Meat and eggs,880
+MUM-26,2026-09-28,Vegetables and fruits,3702
+MUM-26,2026-09-28,Dairy,2905
+MUM-26,2026-09-28,Meat and eggs,796
+MUM-26,2026-10-05,Vegetables and fruits,3506
+MUM-26,2026-10-05,Dairy,3004
+MUM-26,2026-10-05,Meat and eggs,771
+MUM-26,2026-10-12,Vegetables and fruits,3537
+MUM-26,2026-10-12,Dairy,3039
+MUM-26,2026-10-12,Meat and eggs,849
+MUM-26,2026-10-19,Vegetables and fruits,3533
+MUM-26,2026-10-19,Dairy,2904
+MUM-26,2026-10-19,Meat and eggs,787
+MUM-26,2026-10-26,Vegetables and fruits,3758
+MUM-26,2026-10-26,Dairy,2746
+MUM-26,2026-10-26,Meat and eggs,852
+MUM-26,2026-11-02,Vegetables and fruits,3774
+MUM-26,2026-11-02,Dairy,2971
+MUM-26,2026-11-02,Meat and eggs,861
+MUM-26,2026-11-09,Vegetables and fruits,3823
+MUM-26,2026-11-09,Dairy,2923
+MUM-26,2026-11-09,Meat and eggs,851
+MUM-26,2026-11-16,Vegetables and fruits,3624
+MUM-26,2026-11-16,Dairy,3092
+MUM-26,2026-11-16,Meat and eggs,792
+MUM-26,2026-11-23,Vegetables and fruits,3520
+MUM-26,2026-11-23,Dairy,2983
+MUM-26,2026-11-23,Meat and eggs,826
+MUM-27,2026-06-01,Vegetables and fruits,2913
+MUM-27,2026-06-01,Dairy,2691
+MUM-27,2026-06-01,Meat and eggs,674
+MUM-27,2026-06-08,Vegetables and fruits,3012
+MUM-27,2026-06-08,Dairy,2358
+MUM-27,2026-06-08,Meat and eggs,686
+MUM-27,2026-06-15,Vegetables and fruits,3066
+MUM-27,2026-06-15,Dairy,2460
+MUM-27,2026-06-15,Meat and eggs,701
+MUM-27,2026-06-22,Vegetables and fruits,2958
+MUM-27,2026-06-22,Dairy,2358
+MUM-27,2026-06-22,Meat and eggs,662
+MUM-27,2026-06-29,Vegetables and fruits,2832
+MUM-27,2026-06-29,Dairy,2499
+MUM-27,2026-06-29,Meat and eggs,679
+MUM-27,2026-07-06,Vegetables and fruits,3157
+MUM-27,2026-07-06,Dairy,2385
+MUM-27,2026-07-06,Meat and eggs,689
+MUM-27,2026-07-13,Vegetables and fruits,3052
+MUM-27,2026-07-13,Dairy,2399
+MUM-27,2026-07-13,Meat and eggs,656
+MUM-27,2026-07-20,Vegetables and fruits,2859
+MUM-27,2026-07-20,Dairy,2483
+MUM-27,2026-07-20,Meat and eggs,664
+MUM-27,2026-07-27,Vegetables and fruits,2917
+MUM-27,2026-07-27,Dairy,2393
+MUM-27,2026-07-27,Meat and eggs,641
+MUM-27,2026-08-03,Vegetables and fruits,2995
+MUM-27,2026-08-03,Dairy,2341
+MUM-27,2026-08-03,Meat and eggs,721
+MUM-27,2026-08-10,Vegetables and fruits,2918
+MUM-27,2026-08-10,Dairy,2540
+MUM-27,2026-08-10,Meat and eggs,694
+MUM-27,2026-08-17,Vegetables and fruits,3010
+MUM-27,2026-08-17,Dairy,2371
+MUM-27,2026-08-17,Meat and eggs,634
+MUM-27,2026-08-24,Vegetables and fruits,3014
+MUM-27,2026-08-24,Dairy,2590
+MUM-27,2026-08-24,Meat and eggs,696
+MUM-27,2026-08-31,Vegetables and fruits,2877
+MUM-27,2026-08-31,Dairy,2509
+MUM-27,2026-08-31,Meat and eggs,683
+MUM-27,2026-09-07,Vegetables and fruits,3087
+MUM-27,2026-09-07,Dairy,2346
+MUM-27,2026-09-07,Meat and eggs,634
+MUM-27,2026-09-14,Vegetables and fruits,3139
+MUM-27,2026-09-14,Dairy,2440
+MUM-27,2026-09-14,Meat and eggs,668
+MUM-27,2026-09-21,Vegetables and fruits,2829
+MUM-27,2026-09-21,Dairy,2500
+MUM-27,2026-09-21,Meat and eggs,712
+MUM-27,2026-09-28,Vegetables and fruits,3196
+MUM-27,2026-09-28,Dairy,2356
+MUM-27,2026-09-28,Meat and eggs,711
+MUM-27,2026-10-05,Vegetables and fruits,3087
+MUM-27,2026-10-05,Dairy,2485
+MUM-27,2026-10-05,Meat and eggs,660
+MUM-27,2026-10-12,Vegetables and fruits,3004
+MUM-27,2026-10-12,Dairy,2428
+MUM-27,2026-10-12,Meat and eggs,692
+MUM-27,2026-10-19,Vegetables and fruits,2996
+MUM-27,2026-10-19,Dairy,2378
+MUM-27,2026-10-19,Meat and eggs,661
+MUM-27,2026-10-26,Vegetables and fruits,2905
+MUM-27,2026-10-26,Dairy,2507
+MUM-27,2026-10-26,Meat and eggs,671
+MUM-27,2026-11-02,Vegetables and fruits,2884
+MUM-27,2026-11-02,Dairy,2429
+MUM-27,2026-11-02,Meat and eggs,688
+MUM-27,2026-11-09,Vegetables and fruits,2866
+MUM-27,2026-11-09,Dairy,2449
+MUM-27,2026-11-09,Meat and eggs,636
+MUM-27,2026-11-16,Vegetables and fruits,2911
+MUM-27,2026-11-16,Dairy,2503
+MUM-27,2026-11-16,Meat and eggs,668
+MUM-27,2026-11-23,Vegetables and fruits,2786
+MUM-27,2026-11-23,Dairy,2232
+MUM-27,2026-11-23,Meat and eggs,656
+MUM-28,2026-06-01,Vegetables and fruits,3356
+MUM-28,2026-06-01,Dairy,2713
+MUM-28,2026-06-01,Meat and eggs,706
+MUM-28,2026-06-08,Vegetables and fruits,3160
+MUM-28,2026-06-08,Dairy,2898
+MUM-28,2026-06-08,Meat and eggs,842
+MUM-28,2026-06-15,Vegetables and fruits,3412
+MUM-28,2026-06-15,Dairy,2690
+MUM-28,2026-06-15,Meat and eggs,793
+MUM-28,2026-06-22,Vegetables and fruits,3259
+MUM-28,2026-06-22,Dairy,2656
+MUM-28,2026-06-22,Meat and eggs,725
+MUM-28,2026-06-29,Vegetables and fruits,2940
+MUM-28,2026-06-29,Dairy,2643
+MUM-28,2026-06-29,Meat and eggs,794
+MUM-28,2026-07-06,Vegetables and fruits,3499
+MUM-28,2026-07-06,Dairy,2478
+MUM-28,2026-07-06,Meat and eggs,813
+MUM-28,2026-07-13,Vegetables and fruits,3324
+MUM-28,2026-07-13,Dairy,2860
+MUM-28,2026-07-13,Meat and eggs,738
+MUM-28,2026-07-20,Vegetables and fruits,3126
+MUM-28,2026-07-20,Dairy,2689
+MUM-28,2026-07-20,Meat and eggs,766
+MUM-28,2026-07-27,Vegetables and fruits,3222
+MUM-28,2026-07-27,Dairy,2830
+MUM-28,2026-07-27,Meat and eggs,750
+MUM-28,2026-08-03,Vegetables and fruits,3474
+MUM-28,2026-08-03,Dairy,2783
+MUM-28,2026-08-03,Meat and eggs,778
+MUM-28,2026-08-10,Vegetables and fruits,3109
+MUM-28,2026-08-10,Dairy,2749
+MUM-28,2026-08-10,Meat and eggs,763
+MUM-28,2026-08-17,Vegetables and fruits,3369
+MUM-28,2026-08-17,Dairy,2722
+MUM-28,2026-08-17,Meat and eggs,788
+MUM-28,2026-08-24,Vegetables and fruits,3258
+MUM-28,2026-08-24,Dairy,2611
+MUM-28,2026-08-24,Meat and eggs,765
+MUM-28,2026-08-31,Vegetables and fruits,3469
+MUM-28,2026-08-31,Dairy,2744
+MUM-28,2026-08-31,Meat and eggs,762
+MUM-28,2026-09-07,Vegetables and fruits,3220
+MUM-28,2026-09-07,Dairy,2726
+MUM-28,2026-09-07,Meat and eggs,732
+MUM-28,2026-09-14,Vegetables and fruits,3317
+MUM-28,2026-09-14,Dairy,2712
+MUM-28,2026-09-14,Meat and eggs,807
+MUM-28,2026-09-21,Vegetables and fruits,3345
+MUM-28,2026-09-21,Dairy,2717
+MUM-28,2026-09-21,Meat and eggs,712
+MUM-28,2026-09-28,Vegetables and fruits,3226
+MUM-28,2026-09-28,Dairy,2623
+MUM-28,2026-09-28,Meat and eggs,770
+MUM-28,2026-10-05,Vegetables and fruits,3637
+MUM-28,2026-10-05,Dairy,2635
+MUM-28,2026-10-05,Meat and eggs,792
+MUM-28,2026-10-12,Vegetables and fruits,3318
+MUM-28,2026-10-12,Dairy,2714
+MUM-28,2026-10-12,Meat and eggs,717
+MUM-28,2026-10-19,Vegetables and fruits,3475
+MUM-28,2026-10-19,Dairy,2838
+MUM-28,2026-10-19,Meat and eggs,753
+MUM-28,2026-10-26,Vegetables and fruits,3510
+MUM-28,2026-10-26,Dairy,2890
+MUM-28,2026-10-26,Meat and eggs,804
+MUM-28,2026-11-02,Vegetables and fruits,3498
+MUM-28,2026-11-02,Dairy,2789
+MUM-28,2026-11-02,Meat and eggs,781
+MUM-28,2026-11-09,Vegetables and fruits,3415
+MUM-28,2026-11-09,Dairy,2844
+MUM-28,2026-11-09,Meat and eggs,757
+MUM-28,2026-11-16,Vegetables and fruits,3201
+MUM-28,2026-11-16,Dairy,2688
+MUM-28,2026-11-16,Meat and eggs,691
+MUM-28,2026-11-23,Vegetables and fruits,3473
+MUM-28,2026-11-23,Dairy,2710
+MUM-28,2026-11-23,Meat and eggs,751
+MUM-29,2026-06-01,Vegetables and fruits,3282
+MUM-29,2026-06-01,Dairy,2844
+MUM-29,2026-06-01,Meat and eggs,742
+MUM-29,2026-06-08,Vegetables and fruits,3138
+MUM-29,2026-06-08,Dairy,2777
+MUM-29,2026-06-08,Meat and eggs,793
+MUM-29,2026-06-15,Vegetables and fruits,3267
+MUM-29,2026-06-15,Dairy,2681
+MUM-29,2026-06-15,Meat and eggs,845
+MUM-29,2026-06-22,Vegetables and fruits,3539
+MUM-29,2026-06-22,Dairy,2992
+MUM-29,2026-06-22,Meat and eggs,809
+MUM-29,2026-06-29,Vegetables and fruits,3498
+MUM-29,2026-06-29,Dairy,3025
+MUM-29,2026-06-29,Meat and eggs,773
+MUM-29,2026-07-06,Vegetables and fruits,3406
+MUM-29,2026-07-06,Dairy,3029
+MUM-29,2026-07-06,Meat and eggs,755
+MUM-29,2026-07-13,Vegetables and fruits,3328
+MUM-29,2026-07-13,Dairy,2857
+MUM-29,2026-07-13,Meat and eggs,811
+MUM-29,2026-07-20,Vegetables and fruits,3222
+MUM-29,2026-07-20,Dairy,2747
+MUM-29,2026-07-20,Meat and eggs,760
+MUM-29,2026-07-27,Vegetables and fruits,3515
+MUM-29,2026-07-27,Dairy,2660
+MUM-29,2026-07-27,Meat and eggs,812
+MUM-29,2026-08-03,Vegetables and fruits,3367
+MUM-29,2026-08-03,Dairy,2839
+MUM-29,2026-08-03,Meat and eggs,726
+MUM-29,2026-08-10,Vegetables and fruits,3443
+MUM-29,2026-08-10,Dairy,2699
+MUM-29,2026-08-10,Meat and eggs,815
+MUM-29,2026-08-17,Vegetables and fruits,3298
+MUM-29,2026-08-17,Dairy,2948
+MUM-29,2026-08-17,Meat and eggs,820
+MUM-29,2026-08-24,Vegetables and fruits,3376
+MUM-29,2026-08-24,Dairy,2881
+MUM-29,2026-08-24,Meat and eggs,791
+MUM-29,2026-08-31,Vegetables and fruits,3440
+MUM-29,2026-08-31,Dairy,2868
+MUM-29,2026-08-31,Meat and eggs,788
+MUM-29,2026-09-07,Vegetables and fruits,3401
+MUM-29,2026-09-07,Dairy,2649
+MUM-29,2026-09-07,Meat and eggs,809
+MUM-29,2026-09-14,Vegetables and fruits,3301
+MUM-29,2026-09-14,Dairy,2670
+MUM-29,2026-09-14,Meat and eggs,705
+MUM-29,2026-09-21,Vegetables and fruits,3481
+MUM-29,2026-09-21,Dairy,2828
+MUM-29,2026-09-21,Meat and eggs,821
+MUM-29,2026-09-28,Vegetables and fruits,3292
+MUM-29,2026-09-28,Dairy,2765
+MUM-29,2026-09-28,Meat and eggs,827
+MUM-29,2026-10-05,Vegetables and fruits,3473
+MUM-29,2026-10-05,Dairy,2684
+MUM-29,2026-10-05,Meat and eggs,818
+MUM-29,2026-10-12,Vegetables and fruits,3368
+MUM-29,2026-10-12,Dairy,2693
+MUM-29,2026-10-12,Meat and eggs,798
+MUM-29,2026-10-19,Vegetables and fruits,3504
+MUM-29,2026-10-19,Dairy,2895
+MUM-29,2026-10-19,Meat and eggs,807
+MUM-29,2026-10-26,Vegetables and fruits,3279
+MUM-29,2026-10-26,Dairy,2890
+MUM-29,2026-10-26,Meat and eggs,778
+MUM-29,2026-11-02,Vegetables and fruits,3608
+MUM-29,2026-11-02,Dairy,2731
+MUM-29,2026-11-02,Meat and eggs,772
+MUM-29,2026-11-09,Vegetables and fruits,3763
+MUM-29,2026-11-09,Dairy,2969
+MUM-29,2026-11-09,Meat and eggs,714
+MUM-29,2026-11-16,Vegetables and fruits,3352
+MUM-29,2026-11-16,Dairy,2735
+MUM-29,2026-11-16,Meat and eggs,786
+MUM-29,2026-11-23,Vegetables and fruits,3545
+MUM-29,2026-11-23,Dairy,2792
+MUM-29,2026-11-23,Meat and eggs,806
+MUM-30,2026-06-01,Vegetables and fruits,3197
+MUM-30,2026-06-01,Dairy,2650
+MUM-30,2026-06-01,Meat and eggs,699
+MUM-30,2026-06-08,Vegetables and fruits,3164
+MUM-30,2026-06-08,Dairy,2571
+MUM-30,2026-06-08,Meat and eggs,717
+MUM-30,2026-06-15,Vegetables and fruits,3346
+MUM-30,2026-06-15,Dairy,2430
+MUM-30,2026-06-15,Meat and eggs,712
+MUM-30,2026-06-22,Vegetables and fruits,3313
+MUM-30,2026-06-22,Dairy,2518
+MUM-30,2026-06-22,Meat and eggs,673
+MUM-30,2026-06-29,Vegetables and fruits,3284
+MUM-30,2026-06-29,Dairy,2690
+MUM-30,2026-06-29,Meat and eggs,755
+MUM-30,2026-07-06,Vegetables and fruits,3150
+MUM-30,2026-07-06,Dairy,2759
+MUM-30,2026-07-06,Meat and eggs,711
+MUM-30,2026-07-13,Vegetables and fruits,3399
+MUM-30,2026-07-13,Dairy,2621
+MUM-30,2026-07-13,Meat and eggs,726
+MUM-30,2026-07-20,Vegetables and fruits,3282
+MUM-30,2026-07-20,Dairy,2721
+MUM-30,2026-07-20,Meat and eggs,744
+MUM-30,2026-07-27,Vegetables and fruits,3285
+MUM-30,2026-07-27,Dairy,2417
+MUM-30,2026-07-27,Meat and eggs,711
+MUM-30,2026-08-03,Vegetables and fruits,3296
+MUM-30,2026-08-03,Dairy,2527
+MUM-30,2026-08-03,Meat and eggs,765
+MUM-30,2026-08-10,Vegetables and fruits,3138
+MUM-30,2026-08-10,Dairy,2541
+MUM-30,2026-08-10,Meat and eggs,755
+MUM-30,2026-08-17,Vegetables and fruits,3099
+MUM-30,2026-08-17,Dairy,2833
+MUM-30,2026-08-17,Meat and eggs,724
+MUM-30,2026-08-24,Vegetables and fruits,3126
+MUM-30,2026-08-24,Dairy,2508
+MUM-30,2026-08-24,Meat and eggs,762
+MUM-30,2026-08-31,Vegetables and fruits,3194
+MUM-30,2026-08-31,Dairy,2598
+MUM-30,2026-08-31,Meat and eggs,736
+MUM-30,2026-09-07,Vegetables and fruits,2968
+MUM-30,2026-09-07,Dairy,2610
+MUM-30,2026-09-07,Meat and eggs,756
+MUM-30,2026-09-14,Vegetables and fruits,3185
+MUM-30,2026-09-14,Dairy,2529
+MUM-30,2026-09-14,Meat and eggs,710
+MUM-30,2026-09-21,Vegetables and fruits,3244
+MUM-30,2026-09-21,Dairy,2676
+MUM-30,2026-09-21,Meat and eggs,700
+MUM-30,2026-09-28,Vegetables and fruits,3127
+MUM-30,2026-09-28,Dairy,2491
+MUM-30,2026-09-28,Meat and eggs,744
+MUM-30,2026-10-05,Vegetables and fruits,3141
+MUM-30,2026-10-05,Dairy,2618
+MUM-30,2026-10-05,Meat and eggs,776
+MUM-30,2026-10-12,Vegetables and fruits,3239
+MUM-30,2026-10-12,Dairy,2510
+MUM-30,2026-10-12,Meat and eggs,772
+MUM-30,2026-10-19,Vegetables and fruits,3329
+MUM-30,2026-10-19,Dairy,2867
+MUM-30,2026-10-19,Meat and eggs,729
+MUM-30,2026-10-26,Vegetables and fruits,3060
+MUM-30,2026-10-26,Dairy,2459
+MUM-30,2026-10-26,Meat and eggs,708
+MUM-30,2026-11-02,Vegetables and fruits,2956
+MUM-30,2026-11-02,Dairy,2736
+MUM-30,2026-11-02,Meat and eggs,686
+MUM-30,2026-11-09,Vegetables and fruits,3178
+MUM-30,2026-11-09,Dairy,2549
+MUM-30,2026-11-09,Meat and eggs,776
+MUM-30,2026-11-16,Vegetables and fruits,3188
+MUM-30,2026-11-16,Dairy,2538
+MUM-30,2026-11-16,Meat and eggs,740
+MUM-30,2026-11-23,Vegetables and fruits,3013
+MUM-30,2026-11-23,Dairy,2409
+MUM-30,2026-11-23,Meat and eggs,750
+PUN-01,2026-06-01,Vegetables and fruits,4788
+PUN-01,2026-06-01,Dairy,3887
+PUN-01,2026-06-01,Meat and eggs,1120
+PUN-01,2026-06-08,Vegetables and fruits,4731
+PUN-01,2026-06-08,Dairy,3801
+PUN-01,2026-06-08,Meat and eggs,1114
+PUN-01,2026-06-15,Vegetables and fruits,4548
+PUN-01,2026-06-15,Dairy,3823
+PUN-01,2026-06-15,Meat and eggs,1156
+PUN-01,2026-06-22,Vegetables and fruits,4771
+PUN-01,2026-06-22,Dairy,4101
+PUN-01,2026-06-22,Meat and eggs,1052
+PUN-01,2026-06-29,Vegetables and fruits,4903
+PUN-01,2026-06-29,Dairy,4106
+PUN-01,2026-06-29,Meat and eggs,1108
+PUN-01,2026-07-06,Vegetables and fruits,4781
+PUN-01,2026-07-06,Dairy,3777
+PUN-01,2026-07-06,Meat and eggs,1101
+PUN-01,2026-07-13,Vegetables and fruits,4699
+PUN-01,2026-07-13,Dairy,3828
+PUN-01,2026-07-13,Meat and eggs,1157
+PUN-01,2026-07-20,Vegetables and fruits,4466
+PUN-01,2026-07-20,Dairy,3840
+PUN-01,2026-07-20,Meat and eggs,1072
+PUN-01,2026-07-27,Vegetables and fruits,4890
+PUN-01,2026-07-27,Dairy,4001
+PUN-01,2026-07-27,Meat and eggs,1126
+PUN-01,2026-08-03,Vegetables and fruits,4623
+PUN-01,2026-08-03,Dairy,3822
+PUN-01,2026-08-03,Meat and eggs,1132
+PUN-01,2026-08-10,Vegetables and fruits,4701
+PUN-01,2026-08-10,Dairy,3760
+PUN-01,2026-08-10,Meat and eggs,1047
+PUN-01,2026-08-17,Vegetables and fruits,4938
+PUN-01,2026-08-17,Dairy,3986
+PUN-01,2026-08-17,Meat and eggs,1061
+PUN-01,2026-08-24,Vegetables and fruits,4758
+PUN-01,2026-08-24,Dairy,3995
+PUN-01,2026-08-24,Meat and eggs,1025
+PUN-01,2026-08-31,Vegetables and fruits,4964
+PUN-01,2026-08-31,Dairy,3885
+PUN-01,2026-08-31,Meat and eggs,1089
+PUN-01,2026-09-07,Vegetables and fruits,4832
+PUN-01,2026-09-07,Dairy,3781
+PUN-01,2026-09-07,Meat and eggs,1038
+PUN-01,2026-09-14,Vegetables and fruits,4612
+PUN-01,2026-09-14,Dairy,3863
+PUN-01,2026-09-14,Meat and eggs,1065
+PUN-01,2026-09-21,Vegetables and fruits,4714
+PUN-01,2026-09-21,Dairy,3835
+PUN-01,2026-09-21,Meat and eggs,1127
+PUN-01,2026-09-28,Vegetables and fruits,4930
+PUN-01,2026-09-28,Dairy,3970
+PUN-01,2026-09-28,Meat and eggs,1100
+PUN-01,2026-10-05,Vegetables and fruits,4949
+PUN-01,2026-10-05,Dairy,3581
+PUN-01,2026-10-05,Meat and eggs,1162
+PUN-01,2026-10-12,Vegetables and fruits,4501
+PUN-01,2026-10-12,Dairy,3756
+PUN-01,2026-10-12,Meat and eggs,1052
+PUN-01,2026-10-19,Vegetables and fruits,4704
+PUN-01,2026-10-19,Dairy,3570
+PUN-01,2026-10-19,Meat and eggs,1021
+PUN-01,2026-10-26,Vegetables and fruits,4318
+PUN-01,2026-10-26,Dairy,3641
+PUN-01,2026-10-26,Meat and eggs,1060
+PUN-01,2026-11-02,Vegetables and fruits,4931
+PUN-01,2026-11-02,Dairy,3756
+PUN-01,2026-11-02,Meat and eggs,1062
+PUN-01,2026-11-09,Vegetables and fruits,4719
+PUN-01,2026-11-09,Dairy,4119
+PUN-01,2026-11-09,Meat and eggs,1147
+PUN-01,2026-11-16,Vegetables and fruits,4784
+PUN-01,2026-11-16,Dairy,3710
+PUN-01,2026-11-16,Meat and eggs,1110
+PUN-01,2026-11-23,Vegetables and fruits,4618
+PUN-01,2026-11-23,Dairy,3990
+PUN-01,2026-11-23,Meat and eggs,1104
+PUN-02,2026-06-01,Vegetables and fruits,3075
+PUN-02,2026-06-01,Dairy,2660
+PUN-02,2026-06-01,Meat and eggs,748
+PUN-02,2026-06-08,Vegetables and fruits,3477
+PUN-02,2026-06-08,Dairy,2575
+PUN-02,2026-06-08,Meat and eggs,763
+PUN-02,2026-06-15,Vegetables and fruits,3400
+PUN-02,2026-06-15,Dairy,2698
+PUN-02,2026-06-15,Meat and eggs,720
+PUN-02,2026-06-22,Vegetables and fruits,3062
+PUN-02,2026-06-22,Dairy,2490
+PUN-02,2026-06-22,Meat and eggs,738
+PUN-02,2026-06-29,Vegetables and fruits,3317
+PUN-02,2026-06-29,Dairy,2731
+PUN-02,2026-06-29,Meat and eggs,815
+PUN-02,2026-07-06,Vegetables and fruits,3450
+PUN-02,2026-07-06,Dairy,2672
+PUN-02,2026-07-06,Meat and eggs,754
+PUN-02,2026-07-13,Vegetables and fruits,3370
+PUN-02,2026-07-13,Dairy,2571
+PUN-02,2026-07-13,Meat and eggs,699
+PUN-02,2026-07-20,Vegetables and fruits,3201
+PUN-02,2026-07-20,Dairy,2582
+PUN-02,2026-07-20,Meat and eggs,774
+PUN-02,2026-07-27,Vegetables and fruits,3477
+PUN-02,2026-07-27,Dairy,2711
+PUN-02,2026-07-27,Meat and eggs,752
+PUN-02,2026-08-03,Vegetables and fruits,3477
+PUN-02,2026-08-03,Dairy,2773
+PUN-02,2026-08-03,Meat and eggs,787
+PUN-02,2026-08-10,Vegetables and fruits,3268
+PUN-02,2026-08-10,Dairy,2587
+PUN-02,2026-08-10,Meat and eggs,715
+PUN-02,2026-08-17,Vegetables and fruits,3349
+PUN-02,2026-08-17,Dairy,2738
+PUN-02,2026-08-17,Meat and eggs,725
+PUN-02,2026-08-24,Vegetables and fruits,3212
+PUN-02,2026-08-24,Dairy,2768
+PUN-02,2026-08-24,Meat and eggs,760
+PUN-02,2026-08-31,Vegetables and fruits,3083
+PUN-02,2026-08-31,Dairy,2848
+PUN-02,2026-08-31,Meat and eggs,734
+PUN-02,2026-09-07,Vegetables and fruits,3076
+PUN-02,2026-09-07,Dairy,2794
+PUN-02,2026-09-07,Meat and eggs,745
+PUN-02,2026-09-14,Vegetables and fruits,3381
+PUN-02,2026-09-14,Dairy,2783
+PUN-02,2026-09-14,Meat and eggs,795
+PUN-02,2026-09-21,Vegetables and fruits,3291
+PUN-02,2026-09-21,Dairy,2785
+PUN-02,2026-09-21,Meat and eggs,731
+PUN-02,2026-09-28,Vegetables and fruits,3228
+PUN-02,2026-09-28,Dairy,2524
+PUN-02,2026-09-28,Meat and eggs,748
+PUN-02,2026-10-05,Vegetables and fruits,3640
+PUN-02,2026-10-05,Dairy,2514
+PUN-02,2026-10-05,Meat and eggs,773
+PUN-02,2026-10-12,Vegetables and fruits,3235
+PUN-02,2026-10-12,Dairy,2620
+PUN-02,2026-10-12,Meat and eggs,745
+PUN-02,2026-10-19,Vegetables and fruits,3106
+PUN-02,2026-10-19,Dairy,2689
+PUN-02,2026-10-19,Meat and eggs,697
+PUN-02,2026-10-26,Vegetables and fruits,3350
+PUN-02,2026-10-26,Dairy,2656
+PUN-02,2026-10-26,Meat and eggs,735
+PUN-02,2026-11-02,Vegetables and fruits,3242
+PUN-02,2026-11-02,Dairy,2642
+PUN-02,2026-11-02,Meat and eggs,758
+PUN-02,2026-11-09,Vegetables and fruits,3345
+PUN-02,2026-11-09,Dairy,2816
+PUN-02,2026-11-09,Meat and eggs,770
+PUN-02,2026-11-16,Vegetables and fruits,3372
+PUN-02,2026-11-16,Dairy,2799
+PUN-02,2026-11-16,Meat and eggs,742
+PUN-02,2026-11-23,Vegetables and fruits,3324
+PUN-02,2026-11-23,Dairy,2693
+PUN-02,2026-11-23,Meat and eggs,749
+PUN-03,2026-06-01,Vegetables and fruits,3518
+PUN-03,2026-06-01,Dairy,3007
+PUN-03,2026-06-01,Meat and eggs,832
+PUN-03,2026-06-08,Vegetables and fruits,3622
+PUN-03,2026-06-08,Dairy,3010
+PUN-03,2026-06-08,Meat and eggs,890
+PUN-03,2026-06-15,Vegetables and fruits,3779
+PUN-03,2026-06-15,Dairy,3106
+PUN-03,2026-06-15,Meat and eggs,833
+PUN-03,2026-06-22,Vegetables and fruits,3380
+PUN-03,2026-06-22,Dairy,2959
+PUN-03,2026-06-22,Meat and eggs,811
+PUN-03,2026-06-29,Vegetables and fruits,3444
+PUN-03,2026-06-29,Dairy,2944
+PUN-03,2026-06-29,Meat and eggs,802
+PUN-03,2026-07-06,Vegetables and fruits,3404
+PUN-03,2026-07-06,Dairy,2832
+PUN-03,2026-07-06,Meat and eggs,805
+PUN-03,2026-07-13,Vegetables and fruits,3719
+PUN-03,2026-07-13,Dairy,2865
+PUN-03,2026-07-13,Meat and eggs,773
+PUN-03,2026-07-20,Vegetables and fruits,3464
+PUN-03,2026-07-20,Dairy,2873
+PUN-03,2026-07-20,Meat and eggs,790
+PUN-03,2026-07-27,Vegetables and fruits,3670
+PUN-03,2026-07-27,Dairy,3032
+PUN-03,2026-07-27,Meat and eggs,768
+PUN-03,2026-08-03,Vegetables and fruits,3568
+PUN-03,2026-08-03,Dairy,2966
+PUN-03,2026-08-03,Meat and eggs,746
+PUN-03,2026-08-10,Vegetables and fruits,3276
+PUN-03,2026-08-10,Dairy,2679
+PUN-03,2026-08-10,Meat and eggs,807
+PUN-03,2026-08-17,Vegetables and fruits,3410
+PUN-03,2026-08-17,Dairy,2983
+PUN-03,2026-08-17,Meat and eggs,796
+PUN-03,2026-08-24,Vegetables and fruits,3542
+PUN-03,2026-08-24,Dairy,2826
+PUN-03,2026-08-24,Meat and eggs,771
+PUN-03,2026-08-31,Vegetables and fruits,3370
+PUN-03,2026-08-31,Dairy,2942
+PUN-03,2026-08-31,Meat and eggs,781
+PUN-03,2026-09-07,Vegetables and fruits,3429
+PUN-03,2026-09-07,Dairy,2831
+PUN-03,2026-09-07,Meat and eggs,811
+PUN-03,2026-09-14,Vegetables and fruits,3658
+PUN-03,2026-09-14,Dairy,3057
+PUN-03,2026-09-14,Meat and eggs,792
+PUN-03,2026-09-21,Vegetables and fruits,3517
+PUN-03,2026-09-21,Dairy,2845
+PUN-03,2026-09-21,Meat and eggs,795
+PUN-03,2026-09-28,Vegetables and fruits,3489
+PUN-03,2026-09-28,Dairy,2679
+PUN-03,2026-09-28,Meat and eggs,798
+PUN-03,2026-10-05,Vegetables and fruits,3108
+PUN-03,2026-10-05,Dairy,2919
+PUN-03,2026-10-05,Meat and eggs,772
+PUN-03,2026-10-12,Vegetables and fruits,3432
+PUN-03,2026-10-12,Dairy,2620
+PUN-03,2026-10-12,Meat and eggs,825
+PUN-03,2026-10-19,Vegetables and fruits,3445
+PUN-03,2026-10-19,Dairy,2802
+PUN-03,2026-10-19,Meat and eggs,743
+PUN-03,2026-10-26,Vegetables and fruits,3595
+PUN-03,2026-10-26,Dairy,2949
+PUN-03,2026-10-26,Meat and eggs,792
+PUN-03,2026-11-02,Vegetables and fruits,3755
+PUN-03,2026-11-02,Dairy,2994
+PUN-03,2026-11-02,Meat and eggs,800
+PUN-03,2026-11-09,Vegetables and fruits,3581
+PUN-03,2026-11-09,Dairy,3239
+PUN-03,2026-11-09,Meat and eggs,805
+PUN-03,2026-11-16,Vegetables and fruits,3792
+PUN-03,2026-11-16,Dairy,2888
+PUN-03,2026-11-16,Meat and eggs,861
+PUN-03,2026-11-23,Vegetables and fruits,3462
+PUN-03,2026-11-23,Dairy,2885
+PUN-03,2026-11-23,Meat and eggs,853
+PUN-04,2026-06-01,Vegetables and fruits,3157
+PUN-04,2026-06-01,Dairy,2516
+PUN-04,2026-06-01,Meat and eggs,755
+PUN-04,2026-06-08,Vegetables and fruits,3043
+PUN-04,2026-06-08,Dairy,2376
+PUN-04,2026-06-08,Meat and eggs,746
+PUN-04,2026-06-15,Vegetables and fruits,2950
+PUN-04,2026-06-15,Dairy,2437
+PUN-04,2026-06-15,Meat and eggs,647
+PUN-04,2026-06-22,Vegetables and fruits,3057
+PUN-04,2026-06-22,Dairy,2630
+PUN-04,2026-06-22,Meat and eggs,763
+PUN-04,2026-06-29,Vegetables and fruits,2785
+PUN-04,2026-06-29,Dairy,2594
+PUN-04,2026-06-29,Meat and eggs,743
+PUN-04,2026-07-06,Vegetables and fruits,3189
+PUN-04,2026-07-06,Dairy,2648
+PUN-04,2026-07-06,Meat and eggs,717
+PUN-04,2026-07-13,Vegetables and fruits,3218
+PUN-04,2026-07-13,Dairy,2485
+PUN-04,2026-07-13,Meat and eggs,710
+PUN-04,2026-07-20,Vegetables and fruits,3042
+PUN-04,2026-07-20,Dairy,2536
+PUN-04,2026-07-20,Meat and eggs,755
+PUN-04,2026-07-27,Vegetables and fruits,3114
+PUN-04,2026-07-27,Dairy,2720
+PUN-04,2026-07-27,Meat and eggs,682
+PUN-04,2026-08-03,Vegetables and fruits,3168
+PUN-04,2026-08-03,Dairy,2706
+PUN-04,2026-08-03,Meat and eggs,726
+PUN-04,2026-08-10,Vegetables and fruits,3031
+PUN-04,2026-08-10,Dairy,2570
+PUN-04,2026-08-10,Meat and eggs,686
+PUN-04,2026-08-17,Vegetables and fruits,3017
+PUN-04,2026-08-17,Dairy,2519
+PUN-04,2026-08-17,Meat and eggs,738
+PUN-04,2026-08-24,Vegetables and fruits,2882
+PUN-04,2026-08-24,Dairy,2494
+PUN-04,2026-08-24,Meat and eggs,757
+PUN-04,2026-08-31,Vegetables and fruits,3387
+PUN-04,2026-08-31,Dairy,2492
+PUN-04,2026-08-31,Meat and eggs,699
+PUN-04,2026-09-07,Vegetables and fruits,3225
+PUN-04,2026-09-07,Dairy,2634
+PUN-04,2026-09-07,Meat and eggs,702
+PUN-04,2026-09-14,Vegetables and fruits,3318
+PUN-04,2026-09-14,Dairy,2398
+PUN-04,2026-09-14,Meat and eggs,682
+PUN-04,2026-09-21,Vegetables and fruits,3050
+PUN-04,2026-09-21,Dairy,2629
+PUN-04,2026-09-21,Meat and eggs,721
+PUN-04,2026-09-28,Vegetables and fruits,3116
+PUN-04,2026-09-28,Dairy,2745
+PUN-04,2026-09-28,Meat and eggs,737
+PUN-04,2026-10-05,Vegetables and fruits,3047
+PUN-04,2026-10-05,Dairy,2720
+PUN-04,2026-10-05,Meat and eggs,690
+PUN-04,2026-10-12,Vegetables and fruits,2955
+PUN-04,2026-10-12,Dairy,2707
+PUN-04,2026-10-12,Meat and eggs,675
+PUN-04,2026-10-19,Vegetables and fruits,3232
+PUN-04,2026-10-19,Dairy,2603
+PUN-04,2026-10-19,Meat and eggs,711
+PUN-04,2026-10-26,Vegetables and fruits,2869
+PUN-04,2026-10-26,Dairy,2500
+PUN-04,2026-10-26,Meat and eggs,738
+PUN-04,2026-11-02,Vegetables and fruits,3110
+PUN-04,2026-11-02,Dairy,2582
+PUN-04,2026-11-02,Meat and eggs,730
+PUN-04,2026-11-09,Vegetables and fruits,3152
+PUN-04,2026-11-09,Dairy,2544
+PUN-04,2026-11-09,Meat and eggs,676
+PUN-04,2026-11-16,Vegetables and fruits,2840
+PUN-04,2026-11-16,Dairy,2562
+PUN-04,2026-11-16,Meat and eggs,763
+PUN-04,2026-11-23,Vegetables and fruits,3149
+PUN-04,2026-11-23,Dairy,2512
+PUN-04,2026-11-23,Meat and eggs,772
+PUN-05,2026-06-01,Vegetables and fruits,3691
+PUN-05,2026-06-01,Dairy,3067
+PUN-05,2026-06-01,Meat and eggs,751
+PUN-05,2026-06-08,Vegetables and fruits,3807
+PUN-05,2026-06-08,Dairy,3112
+PUN-05,2026-06-08,Meat and eggs,790
+PUN-05,2026-06-15,Vegetables and fruits,3520
+PUN-05,2026-06-15,Dairy,2857
+PUN-05,2026-06-15,Meat and eggs,881
+PUN-05,2026-06-22,Vegetables and fruits,3854
+PUN-05,2026-06-22,Dairy,2882
+PUN-05,2026-06-22,Meat and eggs,776
+PUN-05,2026-06-29,Vegetables and fruits,3535
+PUN-05,2026-06-29,Dairy,2838
+PUN-05,2026-06-29,Meat and eggs,798
+PUN-05,2026-07-06,Vegetables and fruits,3461
+PUN-05,2026-07-06,Dairy,2999
+PUN-05,2026-07-06,Meat and eggs,815
+PUN-05,2026-07-13,Vegetables and fruits,3443
+PUN-05,2026-07-13,Dairy,3002
+PUN-05,2026-07-13,Meat and eggs,765
+PUN-05,2026-07-20,Vegetables and fruits,3511
+PUN-05,2026-07-20,Dairy,2923
+PUN-05,2026-07-20,Meat and eggs,798
+PUN-05,2026-07-27,Vegetables and fruits,3707
+PUN-05,2026-07-27,Dairy,2911
+PUN-05,2026-07-27,Meat and eggs,787
+PUN-05,2026-08-03,Vegetables and fruits,3810
+PUN-05,2026-08-03,Dairy,2861
+PUN-05,2026-08-03,Meat and eggs,770
+PUN-05,2026-08-10,Vegetables and fruits,3649
+PUN-05,2026-08-10,Dairy,2849
+PUN-05,2026-08-10,Meat and eggs,816
+PUN-05,2026-08-17,Vegetables and fruits,3656
+PUN-05,2026-08-17,Dairy,2892
+PUN-05,2026-08-17,Meat and eggs,774
+PUN-05,2026-08-24,Vegetables and fruits,3559
+PUN-05,2026-08-24,Dairy,2787
+PUN-05,2026-08-24,Meat and eggs,768
+PUN-05,2026-08-31,Vegetables and fruits,3656
+PUN-05,2026-08-31,Dairy,2974
+PUN-05,2026-08-31,Meat and eggs,715
+PUN-05,2026-09-07,Vegetables and fruits,3587
+PUN-05,2026-09-07,Dairy,2668
+PUN-05,2026-09-07,Meat and eggs,804
+PUN-05,2026-09-14,Vegetables and fruits,3730
+PUN-05,2026-09-14,Dairy,2680
+PUN-05,2026-09-14,Meat and eggs,780
+PUN-05,2026-09-21,Vegetables and fruits,3643
+PUN-05,2026-09-21,Dairy,2784
+PUN-05,2026-09-21,Meat and eggs,780
+PUN-05,2026-09-28,Vegetables and fruits,3318
+PUN-05,2026-09-28,Dairy,2829
+PUN-05,2026-09-28,Meat and eggs,796
+PUN-05,2026-10-05,Vegetables and fruits,3546
+PUN-05,2026-10-05,Dairy,2837
+PUN-05,2026-10-05,Meat and eggs,848
+PUN-05,2026-10-12,Vegetables and fruits,3645
+PUN-05,2026-10-12,Dairy,3073
+PUN-05,2026-10-12,Meat and eggs,840
+PUN-05,2026-10-19,Vegetables and fruits,3905
+PUN-05,2026-10-19,Dairy,2803
+PUN-05,2026-10-19,Meat and eggs,831
+PUN-05,2026-10-26,Vegetables and fruits,3823
+PUN-05,2026-10-26,Dairy,2890
+PUN-05,2026-10-26,Meat and eggs,812
+PUN-05,2026-11-02,Vegetables and fruits,3558
+PUN-05,2026-11-02,Dairy,2969
+PUN-05,2026-11-02,Meat and eggs,792
+PUN-05,2026-11-09,Vegetables and fruits,3372
+PUN-05,2026-11-09,Dairy,3163
+PUN-05,2026-11-09,Meat and eggs,822
+PUN-05,2026-11-16,Vegetables and fruits,3450
+PUN-05,2026-11-16,Dairy,2990
+PUN-05,2026-11-16,Meat and eggs,757
+PUN-05,2026-11-23,Vegetables and fruits,3433
+PUN-05,2026-11-23,Dairy,2795
+PUN-05,2026-11-23,Meat and eggs,783
+PUN-06,2026-06-01,Vegetables and fruits,2673
+PUN-06,2026-06-01,Dairy,2158
+PUN-06,2026-06-01,Meat and eggs,648
+PUN-06,2026-06-08,Vegetables and fruits,2690
+PUN-06,2026-06-08,Dairy,2301
+PUN-06,2026-06-08,Meat and eggs,620
+PUN-06,2026-06-15,Vegetables and fruits,2949
+PUN-06,2026-06-15,Dairy,2085
+PUN-06,2026-06-15,Meat and eggs,679
+PUN-06,2026-06-22,Vegetables and fruits,2693
+PUN-06,2026-06-22,Dairy,2378
+PUN-06,2026-06-22,Meat and eggs,623
+PUN-06,2026-06-29,Vegetables and fruits,2787
+PUN-06,2026-06-29,Dairy,2514
+PUN-06,2026-06-29,Meat and eggs,660
+PUN-06,2026-07-06,Vegetables and fruits,2747
+PUN-06,2026-07-06,Dairy,2237
+PUN-06,2026-07-06,Meat and eggs,692
+PUN-06,2026-07-13,Vegetables and fruits,2723
+PUN-06,2026-07-13,Dairy,2198
+PUN-06,2026-07-13,Meat and eggs,632
+PUN-06,2026-07-20,Vegetables and fruits,2739
+PUN-06,2026-07-20,Dairy,2353
+PUN-06,2026-07-20,Meat and eggs,628
+PUN-06,2026-07-27,Vegetables and fruits,2733
+PUN-06,2026-07-27,Dairy,2420
+PUN-06,2026-07-27,Meat and eggs,629
+PUN-06,2026-08-03,Vegetables and fruits,2860
+PUN-06,2026-08-03,Dairy,2182
+PUN-06,2026-08-03,Meat and eggs,647
+PUN-06,2026-08-10,Vegetables and fruits,2715
+PUN-06,2026-08-10,Dairy,2250
+PUN-06,2026-08-10,Meat and eggs,652
+PUN-06,2026-08-17,Vegetables and fruits,2823
+PUN-06,2026-08-17,Dairy,2227
+PUN-06,2026-08-17,Meat and eggs,613
+PUN-06,2026-08-24,Vegetables and fruits,2526
+PUN-06,2026-08-24,Dairy,2370
+PUN-06,2026-08-24,Meat and eggs,605
+PUN-06,2026-08-31,Vegetables and fruits,2790
+PUN-06,2026-08-31,Dairy,2231
+PUN-06,2026-08-31,Meat and eggs,660
+PUN-06,2026-09-07,Vegetables and fruits,2656
+PUN-06,2026-09-07,Dairy,2111
+PUN-06,2026-09-07,Meat and eggs,601
+PUN-06,2026-09-14,Vegetables and fruits,2914
+PUN-06,2026-09-14,Dairy,2551
+PUN-06,2026-09-14,Meat and eggs,652
+PUN-06,2026-09-21,Vegetables and fruits,2862
+PUN-06,2026-09-21,Dairy,2305
+PUN-06,2026-09-21,Meat and eggs,619
+PUN-06,2026-09-28,Vegetables and fruits,2684
+PUN-06,2026-09-28,Dairy,2294
+PUN-06,2026-09-28,Meat and eggs,650
+PUN-06,2026-10-05,Vegetables and fruits,2820
+PUN-06,2026-10-05,Dairy,2285
+PUN-06,2026-10-05,Meat and eggs,648
+PUN-06,2026-10-12,Vegetables and fruits,2824
+PUN-06,2026-10-12,Dairy,2307
+PUN-06,2026-10-12,Meat and eggs,640
+PUN-06,2026-10-19,Vegetables and fruits,2753
+PUN-06,2026-10-19,Dairy,2182
+PUN-06,2026-10-19,Meat and eggs,670
+PUN-06,2026-10-26,Vegetables and fruits,2585
+PUN-06,2026-10-26,Dairy,2296
+PUN-06,2026-10-26,Meat and eggs,675
+PUN-06,2026-11-02,Vegetables and fruits,2669
+PUN-06,2026-11-02,Dairy,2260
+PUN-06,2026-11-02,Meat and eggs,612
+PUN-06,2026-11-09,Vegetables and fruits,2702
+PUN-06,2026-11-09,Dairy,2173
+PUN-06,2026-11-09,Meat and eggs,640
+PUN-06,2026-11-16,Vegetables and fruits,2757
+PUN-06,2026-11-16,Dairy,2281
+PUN-06,2026-11-16,Meat and eggs,643
+PUN-06,2026-11-23,Vegetables and fruits,2724
+PUN-06,2026-11-23,Dairy,2280
+PUN-06,2026-11-23,Meat and eggs,638
+PUN-07,2026-06-01,Vegetables and fruits,2915
+PUN-07,2026-06-01,Dairy,2358
+PUN-07,2026-06-01,Meat and eggs,643
+PUN-07,2026-06-08,Vegetables and fruits,2959
+PUN-07,2026-06-08,Dairy,2459
+PUN-07,2026-06-08,Meat and eggs,641
+PUN-07,2026-06-15,Vegetables and fruits,2907
+PUN-07,2026-06-15,Dairy,2358
+PUN-07,2026-06-15,Meat and eggs,635
+PUN-07,2026-06-22,Vegetables and fruits,2817
+PUN-07,2026-06-22,Dairy,2401
+PUN-07,2026-06-22,Meat and eggs,655
+PUN-07,2026-06-29,Vegetables and fruits,2856
+PUN-07,2026-06-29,Dairy,2334
+PUN-07,2026-06-29,Meat and eggs,666
+PUN-07,2026-07-06,Vegetables and fruits,3012
+PUN-07,2026-07-06,Dairy,2266
+PUN-07,2026-07-06,Meat and eggs,633
+PUN-07,2026-07-13,Vegetables and fruits,2780
+PUN-07,2026-07-13,Dairy,2447
+PUN-07,2026-07-13,Meat and eggs,661
+PUN-07,2026-07-20,Vegetables and fruits,2924
+PUN-07,2026-07-20,Dairy,2268
+PUN-07,2026-07-20,Meat and eggs,618
+PUN-07,2026-07-27,Vegetables and fruits,3057
+PUN-07,2026-07-27,Dairy,2440
+PUN-07,2026-07-27,Meat and eggs,672
+PUN-07,2026-08-03,Vegetables and fruits,2745
+PUN-07,2026-08-03,Dairy,2467
+PUN-07,2026-08-03,Meat and eggs,676
+PUN-07,2026-08-10,Vegetables and fruits,2762
+PUN-07,2026-08-10,Dairy,2420
+PUN-07,2026-08-10,Meat and eggs,629
+PUN-07,2026-08-17,Vegetables and fruits,3174
+PUN-07,2026-08-17,Dairy,2437
+PUN-07,2026-08-17,Meat and eggs,636
+PUN-07,2026-08-24,Vegetables and fruits,2948
+PUN-07,2026-08-24,Dairy,2241
+PUN-07,2026-08-24,Meat and eggs,667
+PUN-07,2026-08-31,Vegetables and fruits,2890
+PUN-07,2026-08-31,Dairy,2338
+PUN-07,2026-08-31,Meat and eggs,673
+PUN-07,2026-09-07,Vegetables and fruits,2857
+PUN-07,2026-09-07,Dairy,2466
+PUN-07,2026-09-07,Meat and eggs,699
+PUN-07,2026-09-14,Vegetables and fruits,2777
+PUN-07,2026-09-14,Dairy,2432
+PUN-07,2026-09-14,Meat and eggs,656
+PUN-07,2026-09-21,Vegetables and fruits,2947
+PUN-07,2026-09-21,Dairy,2474
+PUN-07,2026-09-21,Meat and eggs,671
+PUN-07,2026-09-28,Vegetables and fruits,2892
+PUN-07,2026-09-28,Dairy,2258
+PUN-07,2026-09-28,Meat and eggs,652
+PUN-07,2026-10-05,Vegetables and fruits,2825
+PUN-07,2026-10-05,Dairy,2416
+PUN-07,2026-10-05,Meat and eggs,700
+PUN-07,2026-10-12,Vegetables and fruits,2829
+PUN-07,2026-10-12,Dairy,2337
+PUN-07,2026-10-12,Meat and eggs,640
+PUN-07,2026-10-19,Vegetables and fruits,2948
+PUN-07,2026-10-19,Dairy,2458
+PUN-07,2026-10-19,Meat and eggs,672
+PUN-07,2026-10-26,Vegetables and fruits,2881
+PUN-07,2026-10-26,Dairy,2324
+PUN-07,2026-10-26,Meat and eggs,646
+PUN-07,2026-11-02,Vegetables and fruits,2968
+PUN-07,2026-11-02,Dairy,2283
+PUN-07,2026-11-02,Meat and eggs,606
+PUN-07,2026-11-09,Vegetables and fruits,2944
+PUN-07,2026-11-09,Dairy,2441
+PUN-07,2026-11-09,Meat and eggs,632
+PUN-07,2026-11-16,Vegetables and fruits,2900
+PUN-07,2026-11-16,Dairy,2318
+PUN-07,2026-11-16,Meat and eggs,655
+PUN-07,2026-11-23,Vegetables and fruits,2957
+PUN-07,2026-11-23,Dairy,2421
+PUN-07,2026-11-23,Meat and eggs,647
+PUN-08,2026-06-01,Vegetables and fruits,3161
+PUN-08,2026-06-01,Dairy,2753
+PUN-08,2026-06-01,Meat and eggs,772
+PUN-08,2026-06-08,Vegetables and fruits,3339
+PUN-08,2026-06-08,Dairy,2818
+PUN-08,2026-06-08,Meat and eggs,719
+PUN-08,2026-06-15,Vegetables and fruits,3453
+PUN-08,2026-06-15,Dairy,2568
+PUN-08,2026-06-15,Meat and eggs,763
+PUN-08,2026-06-22,Vegetables and fruits,3556
+PUN-08,2026-06-22,Dairy,2799
+PUN-08,2026-06-22,Meat and eggs,778
+PUN-08,2026-06-29,Vegetables and fruits,3345
+PUN-08,2026-06-29,Dairy,2793
+PUN-08,2026-06-29,Meat and eggs,762
+PUN-08,2026-07-06,Vegetables and fruits,3242
+PUN-08,2026-07-06,Dairy,2472
+PUN-08,2026-07-06,Meat and eggs,784
+PUN-08,2026-07-13,Vegetables and fruits,3256
+PUN-08,2026-07-13,Dairy,2585
+PUN-08,2026-07-13,Meat and eggs,736
+PUN-08,2026-07-20,Vegetables and fruits,3257
+PUN-08,2026-07-20,Dairy,2876
+PUN-08,2026-07-20,Meat and eggs,712
+PUN-08,2026-07-27,Vegetables and fruits,3304
+PUN-08,2026-07-27,Dairy,2653
+PUN-08,2026-07-27,Meat and eggs,755
+PUN-08,2026-08-03,Vegetables and fruits,3220
+PUN-08,2026-08-03,Dairy,2621
+PUN-08,2026-08-03,Meat and eggs,756
+PUN-08,2026-08-10,Vegetables and fruits,3355
+PUN-08,2026-08-10,Dairy,2725
+PUN-08,2026-08-10,Meat and eggs,757
+PUN-08,2026-08-17,Vegetables and fruits,2880
+PUN-08,2026-08-17,Dairy,2799
+PUN-08,2026-08-17,Meat and eggs,730
+PUN-08,2026-08-24,Vegetables and fruits,3280
+PUN-08,2026-08-24,Dairy,2671
+PUN-08,2026-08-24,Meat and eggs,716
+PUN-08,2026-08-31,Vegetables and fruits,3465
+PUN-08,2026-08-31,Dairy,2785
+PUN-08,2026-08-31,Meat and eggs,740
+PUN-08,2026-09-07,Vegetables and fruits,3093
+PUN-08,2026-09-07,Dairy,2764
+PUN-08,2026-09-07,Meat and eggs,716
+PUN-08,2026-09-14,Vegetables and fruits,3234
+PUN-08,2026-09-14,Dairy,2616
+PUN-08,2026-09-14,Meat and eggs,764
+PUN-08,2026-09-21,Vegetables and fruits,3272
+PUN-08,2026-09-21,Dairy,2773
+PUN-08,2026-09-21,Meat and eggs,805
+PUN-08,2026-09-28,Vegetables and fruits,3401
+PUN-08,2026-09-28,Dairy,2676
+PUN-08,2026-09-28,Meat and eggs,714
+PUN-08,2026-10-05,Vegetables and fruits,3299
+PUN-08,2026-10-05,Dairy,2654
+PUN-08,2026-10-05,Meat and eggs,728
+PUN-08,2026-10-12,Vegetables and fruits,3384
+PUN-08,2026-10-12,Dairy,2770
+PUN-08,2026-10-12,Meat and eggs,722
+PUN-08,2026-10-19,Vegetables and fruits,3405
+PUN-08,2026-10-19,Dairy,2784
+PUN-08,2026-10-19,Meat and eggs,725
+PUN-08,2026-10-26,Vegetables and fruits,3396
+PUN-08,2026-10-26,Dairy,2671
+PUN-08,2026-10-26,Meat and eggs,782
+PUN-08,2026-11-02,Vegetables and fruits,3520
+PUN-08,2026-11-02,Dairy,2686
+PUN-08,2026-11-02,Meat and eggs,693
+PUN-08,2026-11-09,Vegetables and fruits,3263
+PUN-08,2026-11-09,Dairy,2569
+PUN-08,2026-11-09,Meat and eggs,754
+PUN-08,2026-11-16,Vegetables and fruits,3376
+PUN-08,2026-11-16,Dairy,2596
+PUN-08,2026-11-16,Meat and eggs,737
+PUN-08,2026-11-23,Vegetables and fruits,3453
+PUN-08,2026-11-23,Dairy,2636
+PUN-08,2026-11-23,Meat and eggs,743
+PUN-09,2026-06-01,Vegetables and fruits,3099
+PUN-09,2026-06-01,Dairy,2283
+PUN-09,2026-06-01,Meat and eggs,721
+PUN-09,2026-06-08,Vegetables and fruits,3146
+PUN-09,2026-06-08,Dairy,2517
+PUN-09,2026-06-08,Meat and eggs,703
+PUN-09,2026-06-15,Vegetables and fruits,3154
+PUN-09,2026-06-15,Dairy,2452
+PUN-09,2026-06-15,Meat and eggs,700
+PUN-09,2026-06-22,Vegetables and fruits,3247
+PUN-09,2026-06-22,Dairy,2389
+PUN-09,2026-06-22,Meat and eggs,756
+PUN-09,2026-06-29,Vegetables and fruits,2946
+PUN-09,2026-06-29,Dairy,2557
+PUN-09,2026-06-29,Meat and eggs,699
+PUN-09,2026-07-06,Vegetables and fruits,2959
+PUN-09,2026-07-06,Dairy,2316
+PUN-09,2026-07-06,Meat and eggs,727
+PUN-09,2026-07-13,Vegetables and fruits,3212
+PUN-09,2026-07-13,Dairy,2484
+PUN-09,2026-07-13,Meat and eggs,689
+PUN-09,2026-07-20,Vegetables and fruits,3149
+PUN-09,2026-07-20,Dairy,2573
+PUN-09,2026-07-20,Meat and eggs,670
+PUN-09,2026-07-27,Vegetables and fruits,3284
+PUN-09,2026-07-27,Dairy,2553
+PUN-09,2026-07-27,Meat and eggs,728
+PUN-09,2026-08-03,Vegetables and fruits,2975
+PUN-09,2026-08-03,Dairy,2533
+PUN-09,2026-08-03,Meat and eggs,699
+PUN-09,2026-08-10,Vegetables and fruits,2949
+PUN-09,2026-08-10,Dairy,2496
+PUN-09,2026-08-10,Meat and eggs,638
+PUN-09,2026-08-17,Vegetables and fruits,2896
+PUN-09,2026-08-17,Dairy,2508
+PUN-09,2026-08-17,Meat and eggs,678
+PUN-09,2026-08-24,Vegetables and fruits,2960
+PUN-09,2026-08-24,Dairy,2519
+PUN-09,2026-08-24,Meat and eggs,724
+PUN-09,2026-08-31,Vegetables and fruits,3117
+PUN-09,2026-08-31,Dairy,2500
+PUN-09,2026-08-31,Meat and eggs,713
+PUN-09,2026-09-07,Vegetables and fruits,3169
+PUN-09,2026-09-07,Dairy,2410
+PUN-09,2026-09-07,Meat and eggs,701
+PUN-09,2026-09-14,Vegetables and fruits,3170
+PUN-09,2026-09-14,Dairy,2797
+PUN-09,2026-09-14,Meat and eggs,720
+PUN-09,2026-09-21,Vegetables and fruits,2965
+PUN-09,2026-09-21,Dairy,2413
+PUN-09,2026-09-21,Meat and eggs,753
+PUN-09,2026-09-28,Vegetables and fruits,3188
+PUN-09,2026-09-28,Dairy,2387
+PUN-09,2026-09-28,Meat and eggs,705
+PUN-09,2026-10-05,Vegetables and fruits,3360
+PUN-09,2026-10-05,Dairy,2541
+PUN-09,2026-10-05,Meat and eggs,694
+PUN-09,2026-10-12,Vegetables and fruits,2952
+PUN-09,2026-10-12,Dairy,2628
+PUN-09,2026-10-12,Meat and eggs,744
+PUN-09,2026-10-19,Vegetables and fruits,3164
+PUN-09,2026-10-19,Dairy,2606
+PUN-09,2026-10-19,Meat and eggs,727
+PUN-09,2026-10-26,Vegetables and fruits,3109
+PUN-09,2026-10-26,Dairy,2584
+PUN-09,2026-10-26,Meat and eggs,642
+PUN-09,2026-11-02,Vegetables and fruits,3028
+PUN-09,2026-11-02,Dairy,2688
+PUN-09,2026-11-02,Meat and eggs,670
+PUN-09,2026-11-09,Vegetables and fruits,2869
+PUN-09,2026-11-09,Dairy,2392
+PUN-09,2026-11-09,Meat and eggs,673
+PUN-09,2026-11-16,Vegetables and fruits,3089
+PUN-09,2026-11-16,Dairy,2561
+PUN-09,2026-11-16,Meat and eggs,706
+PUN-09,2026-11-23,Vegetables and fruits,2804
+PUN-09,2026-11-23,Dairy,2448
+PUN-09,2026-11-23,Meat and eggs,639
+PUN-10,2026-06-01,Vegetables and fruits,3291
+PUN-10,2026-06-01,Dairy,3050
+PUN-10,2026-06-01,Meat and eggs,816
+PUN-10,2026-06-08,Vegetables and fruits,3638
+PUN-10,2026-06-08,Dairy,2911
+PUN-10,2026-06-08,Meat and eggs,813
+PUN-10,2026-06-15,Vegetables and fruits,3489
+PUN-10,2026-06-15,Dairy,2833
+PUN-10,2026-06-15,Meat and eggs,814
+PUN-10,2026-06-22,Vegetables and fruits,3681
+PUN-10,2026-06-22,Dairy,2691
+PUN-10,2026-06-22,Meat and eggs,813
+PUN-10,2026-06-29,Vegetables and fruits,3515
+PUN-10,2026-06-29,Dairy,2824
+PUN-10,2026-06-29,Meat and eggs,781
+PUN-10,2026-07-06,Vegetables and fruits,3433
+PUN-10,2026-07-06,Dairy,2814
+PUN-10,2026-07-06,Meat and eggs,807
+PUN-10,2026-07-13,Vegetables and fruits,3324
+PUN-10,2026-07-13,Dairy,2994
+PUN-10,2026-07-13,Meat and eggs,780
+PUN-10,2026-07-20,Vegetables and fruits,3636
+PUN-10,2026-07-20,Dairy,2970
+PUN-10,2026-07-20,Meat and eggs,799
+PUN-10,2026-07-27,Vegetables and fruits,3603
+PUN-10,2026-07-27,Dairy,2906
+PUN-10,2026-07-27,Meat and eggs,781
+PUN-10,2026-08-03,Vegetables and fruits,3414
+PUN-10,2026-08-03,Dairy,2867
+PUN-10,2026-08-03,Meat and eggs,788
+PUN-10,2026-08-10,Vegetables and fruits,3738
+PUN-10,2026-08-10,Dairy,2919
+PUN-10,2026-08-10,Meat and eggs,796
+PUN-10,2026-08-17,Vegetables and fruits,3278
+PUN-10,2026-08-17,Dairy,2954
+PUN-10,2026-08-17,Meat and eggs,770
+PUN-10,2026-08-24,Vegetables and fruits,3284
+PUN-10,2026-08-24,Dairy,3102
+PUN-10,2026-08-24,Meat and eggs,770
+PUN-10,2026-08-31,Vegetables and fruits,3559
+PUN-10,2026-08-31,Dairy,2839
+PUN-10,2026-08-31,Meat and eggs,763
+PUN-10,2026-09-07,Vegetables and fruits,3342
+PUN-10,2026-09-07,Dairy,2801
+PUN-10,2026-09-07,Meat and eggs,758
+PUN-10,2026-09-14,Vegetables and fruits,3582
+PUN-10,2026-09-14,Dairy,2716
+PUN-10,2026-09-14,Meat and eggs,772
+PUN-10,2026-09-21,Vegetables and fruits,3468
+PUN-10,2026-09-21,Dairy,2800
+PUN-10,2026-09-21,Meat and eggs,735
+PUN-10,2026-09-28,Vegetables and fruits,3410
+PUN-10,2026-09-28,Dairy,2990
+PUN-10,2026-09-28,Meat and eggs,818
+PUN-10,2026-10-05,Vegetables and fruits,3393
+PUN-10,2026-10-05,Dairy,2839
+PUN-10,2026-10-05,Meat and eggs,788
+PUN-10,2026-10-12,Vegetables and fruits,3428
+PUN-10,2026-10-12,Dairy,2935
+PUN-10,2026-10-12,Meat and eggs,802
+PUN-10,2026-10-19,Vegetables and fruits,3220
+PUN-10,2026-10-19,Dairy,2777
+PUN-10,2026-10-19,Meat and eggs,751
+PUN-10,2026-10-26,Vegetables and fruits,3500
+PUN-10,2026-10-26,Dairy,2701
+PUN-10,2026-10-26,Meat and eggs,765
+PUN-10,2026-11-02,Vegetables and fruits,3411
+PUN-10,2026-11-02,Dairy,2866
+PUN-10,2026-11-02,Meat and eggs,806
+PUN-10,2026-11-09,Vegetables and fruits,3204
+PUN-10,2026-11-09,Dairy,2870
+PUN-10,2026-11-09,Meat and eggs,831
+PUN-10,2026-11-16,Vegetables and fruits,3328
+PUN-10,2026-11-16,Dairy,2821
+PUN-10,2026-11-16,Meat and eggs,793
+PUN-10,2026-11-23,Vegetables and fruits,3632
+PUN-10,2026-11-23,Dairy,3037
+PUN-10,2026-11-23,Meat and eggs,827
+PUN-11,2026-06-01,Vegetables and fruits,3356
+PUN-11,2026-06-01,Dairy,2863
+PUN-11,2026-06-01,Meat and eggs,747
+PUN-11,2026-06-08,Vegetables and fruits,3314
+PUN-11,2026-06-08,Dairy,2804
+PUN-11,2026-06-08,Meat and eggs,807
+PUN-11,2026-06-15,Vegetables and fruits,3240
+PUN-11,2026-06-15,Dairy,2702
+PUN-11,2026-06-15,Meat and eggs,760
+PUN-11,2026-06-22,Vegetables and fruits,3282
+PUN-11,2026-06-22,Dairy,2644
+PUN-11,2026-06-22,Meat and eggs,810
+PUN-11,2026-06-29,Vegetables and fruits,3397
+PUN-11,2026-06-29,Dairy,2805
+PUN-11,2026-06-29,Meat and eggs,807
+PUN-11,2026-07-06,Vegetables and fruits,3424
+PUN-11,2026-07-06,Dairy,3023
+PUN-11,2026-07-06,Meat and eggs,785
+PUN-11,2026-07-13,Vegetables and fruits,3325
+PUN-11,2026-07-13,Dairy,2627
+PUN-11,2026-07-13,Meat and eggs,761
+PUN-11,2026-07-20,Vegetables and fruits,3449
+PUN-11,2026-07-20,Dairy,2501
+PUN-11,2026-07-20,Meat and eggs,789
+PUN-11,2026-07-27,Vegetables and fruits,3373
+PUN-11,2026-07-27,Dairy,2688
+PUN-11,2026-07-27,Meat and eggs,764
+PUN-11,2026-08-03,Vegetables and fruits,3218
+PUN-11,2026-08-03,Dairy,2615
+PUN-11,2026-08-03,Meat and eggs,752
+PUN-11,2026-08-10,Vegetables and fruits,3367
+PUN-11,2026-08-10,Dairy,2843
+PUN-11,2026-08-10,Meat and eggs,813
+PUN-11,2026-08-17,Vegetables and fruits,3567
+PUN-11,2026-08-17,Dairy,2836
+PUN-11,2026-08-17,Meat and eggs,762
+PUN-11,2026-08-24,Vegetables and fruits,3079
+PUN-11,2026-08-24,Dairy,2892
+PUN-11,2026-08-24,Meat and eggs,791
+PUN-11,2026-08-31,Vegetables and fruits,3436
+PUN-11,2026-08-31,Dairy,2636
+PUN-11,2026-08-31,Meat and eggs,771
+PUN-11,2026-09-07,Vegetables and fruits,3725
+PUN-11,2026-09-07,Dairy,2748
+PUN-11,2026-09-07,Meat and eggs,755
+PUN-11,2026-09-14,Vegetables and fruits,3425
+PUN-11,2026-09-14,Dairy,2800
+PUN-11,2026-09-14,Meat and eggs,796
+PUN-11,2026-09-21,Vegetables and fruits,3529
+PUN-11,2026-09-21,Dairy,2834
+PUN-11,2026-09-21,Meat and eggs,843
+PUN-11,2026-09-28,Vegetables and fruits,3455
+PUN-11,2026-09-28,Dairy,2714
+PUN-11,2026-09-28,Meat and eggs,745
+PUN-11,2026-10-05,Vegetables and fruits,3391
+PUN-11,2026-10-05,Dairy,2722
+PUN-11,2026-10-05,Meat and eggs,742
+PUN-11,2026-10-12,Vegetables and fruits,3610
+PUN-11,2026-10-12,Dairy,2829
+PUN-11,2026-10-12,Meat and eggs,760
+PUN-11,2026-10-19,Vegetables and fruits,3374
+PUN-11,2026-10-19,Dairy,2796
+PUN-11,2026-10-19,Meat and eggs,798
+PUN-11,2026-10-26,Vegetables and fruits,3449
+PUN-11,2026-10-26,Dairy,2681
+PUN-11,2026-10-26,Meat and eggs,799
+PUN-11,2026-11-02,Vegetables and fruits,3264
+PUN-11,2026-11-02,Dairy,2859
+PUN-11,2026-11-02,Meat and eggs,824
+PUN-11,2026-11-09,Vegetables and fruits,3319
+PUN-11,2026-11-09,Dairy,2913
+PUN-11,2026-11-09,Meat and eggs,690
+PUN-11,2026-11-16,Vegetables and fruits,3448
+PUN-11,2026-11-16,Dairy,2697
+PUN-11,2026-11-16,Meat and eggs,794
+PUN-11,2026-11-23,Vegetables and fruits,3295
+PUN-11,2026-11-23,Dairy,2840
+PUN-11,2026-11-23,Meat and eggs,770
+PUN-12,2026-06-01,Vegetables and fruits,3111
+PUN-12,2026-06-01,Dairy,2536
+PUN-12,2026-06-01,Meat and eggs,708
+PUN-12,2026-06-08,Vegetables and fruits,3243
+PUN-12,2026-06-08,Dairy,2772
+PUN-12,2026-06-08,Meat and eggs,634
+PUN-12,2026-06-15,Vegetables and fruits,2938
+PUN-12,2026-06-15,Dairy,2483
+PUN-12,2026-06-15,Meat and eggs,640
+PUN-12,2026-06-22,Vegetables and fruits,3250
+PUN-12,2026-06-22,Dairy,2441
+PUN-12,2026-06-22,Meat and eggs,690
+PUN-12,2026-06-29,Vegetables and fruits,3128
+PUN-12,2026-06-29,Dairy,2564
+PUN-12,2026-06-29,Meat and eggs,690
+PUN-12,2026-07-06,Vegetables and fruits,3069
+PUN-12,2026-07-06,Dairy,2571
+PUN-12,2026-07-06,Meat and eggs,697
+PUN-12,2026-07-13,Vegetables and fruits,2806
+PUN-12,2026-07-13,Dairy,2526
+PUN-12,2026-07-13,Meat and eggs,625
+PUN-12,2026-07-20,Vegetables and fruits,3252
+PUN-12,2026-07-20,Dairy,2637
+PUN-12,2026-07-20,Meat and eggs,716
+PUN-12,2026-07-27,Vegetables and fruits,3265
+PUN-12,2026-07-27,Dairy,2522
+PUN-12,2026-07-27,Meat and eggs,686
+PUN-12,2026-08-03,Vegetables and fruits,2942
+PUN-12,2026-08-03,Dairy,2566
+PUN-12,2026-08-03,Meat and eggs,667
+PUN-12,2026-08-10,Vegetables and fruits,2989
+PUN-12,2026-08-10,Dairy,2638
+PUN-12,2026-08-10,Meat and eggs,694
+PUN-12,2026-08-17,Vegetables and fruits,3228
+PUN-12,2026-08-17,Dairy,2412
+PUN-12,2026-08-17,Meat and eggs,701
+PUN-12,2026-08-24,Vegetables and fruits,2972
+PUN-12,2026-08-24,Dairy,2729
+PUN-12,2026-08-24,Meat and eggs,688
+PUN-12,2026-08-31,Vegetables and fruits,3076
+PUN-12,2026-08-31,Dairy,2525
+PUN-12,2026-08-31,Meat and eggs,691
+PUN-12,2026-09-07,Vegetables and fruits,2920
+PUN-12,2026-09-07,Dairy,2470
+PUN-12,2026-09-07,Meat and eggs,700
+PUN-12,2026-09-14,Vegetables and fruits,3086
+PUN-12,2026-09-14,Dairy,2526
+PUN-12,2026-09-14,Meat and eggs,648
+PUN-12,2026-09-21,Vegetables and fruits,2885
+PUN-12,2026-09-21,Dairy,2571
+PUN-12,2026-09-21,Meat and eggs,641
+PUN-12,2026-09-28,Vegetables and fruits,3065
+PUN-12,2026-09-28,Dairy,2549
+PUN-12,2026-09-28,Meat and eggs,687
+PUN-12,2026-10-05,Vegetables and fruits,3296
+PUN-12,2026-10-05,Dairy,2519
+PUN-12,2026-10-05,Meat and eggs,718
+PUN-12,2026-10-12,Vegetables and fruits,2728
+PUN-12,2026-10-12,Dairy,2500
+PUN-12,2026-10-12,Meat and eggs,707
+PUN-12,2026-10-19,Vegetables and fruits,3076
+PUN-12,2026-10-19,Dairy,2498
+PUN-12,2026-10-19,Meat and eggs,725
+PUN-12,2026-10-26,Vegetables and fruits,3115
+PUN-12,2026-10-26,Dairy,2516
+PUN-12,2026-10-26,Meat and eggs,693
+PUN-12,2026-11-02,Vegetables and fruits,2997
+PUN-12,2026-11-02,Dairy,2443
+PUN-12,2026-11-02,Meat and eggs,680
+PUN-12,2026-11-09,Vegetables and fruits,3075
+PUN-12,2026-11-09,Dairy,2678
+PUN-12,2026-11-09,Meat and eggs,686
+PUN-12,2026-11-16,Vegetables and fruits,3205
+PUN-12,2026-11-16,Dairy,2550
+PUN-12,2026-11-16,Meat and eggs,686
+PUN-12,2026-11-23,Vegetables and fruits,3068
+PUN-12,2026-11-23,Dairy,2580
+PUN-12,2026-11-23,Meat and eggs,678
+PUN-13,2026-06-01,Vegetables and fruits,3089
+PUN-13,2026-06-01,Dairy,2289
+PUN-13,2026-06-01,Meat and eggs,608
+PUN-13,2026-06-08,Vegetables and fruits,2659
+PUN-13,2026-06-08,Dairy,2204
+PUN-13,2026-06-08,Meat and eggs,660
+PUN-13,2026-06-15,Vegetables and fruits,2885
+PUN-13,2026-06-15,Dairy,2372
+PUN-13,2026-06-15,Meat and eggs,648
+PUN-13,2026-06-22,Vegetables and fruits,2947
+PUN-13,2026-06-22,Dairy,2434
+PUN-13,2026-06-22,Meat and eggs,610
+PUN-13,2026-06-29,Vegetables and fruits,3027
+PUN-13,2026-06-29,Dairy,2277
+PUN-13,2026-06-29,Meat and eggs,604
+PUN-13,2026-07-06,Vegetables and fruits,2695
+PUN-13,2026-07-06,Dairy,2272
+PUN-13,2026-07-06,Meat and eggs,659
+PUN-13,2026-07-13,Vegetables and fruits,2661
+PUN-13,2026-07-13,Dairy,2291
+PUN-13,2026-07-13,Meat and eggs,611
+PUN-13,2026-07-20,Vegetables and fruits,2744
+PUN-13,2026-07-20,Dairy,2336
+PUN-13,2026-07-20,Meat and eggs,639
+PUN-13,2026-07-27,Vegetables and fruits,2826
+PUN-13,2026-07-27,Dairy,2515
+PUN-13,2026-07-27,Meat and eggs,633
+PUN-13,2026-08-03,Vegetables and fruits,2653
+PUN-13,2026-08-03,Dairy,2387
+PUN-13,2026-08-03,Meat and eggs,688
+PUN-13,2026-08-10,Vegetables and fruits,2816
+PUN-13,2026-08-10,Dairy,2358
+PUN-13,2026-08-10,Meat and eggs,656
+PUN-13,2026-08-17,Vegetables and fruits,3074
+PUN-13,2026-08-17,Dairy,2301
+PUN-13,2026-08-17,Meat and eggs,652
+PUN-13,2026-08-24,Vegetables and fruits,2675
+PUN-13,2026-08-24,Dairy,2102
+PUN-13,2026-08-24,Meat and eggs,703
+PUN-13,2026-08-31,Vegetables and fruits,2791
+PUN-13,2026-08-31,Dairy,2341
+PUN-13,2026-08-31,Meat and eggs,611
+PUN-13,2026-09-07,Vegetables and fruits,2862
+PUN-13,2026-09-07,Dairy,2276
+PUN-13,2026-09-07,Meat and eggs,613
+PUN-13,2026-09-14,Vegetables and fruits,2779
+PUN-13,2026-09-14,Dairy,2311
+PUN-13,2026-09-14,Meat and eggs,636
+PUN-13,2026-09-21,Vegetables and fruits,2792
+PUN-13,2026-09-21,Dairy,2427
+PUN-13,2026-09-21,Meat and eggs,626
+PUN-13,2026-09-28,Vegetables and fruits,2839
+PUN-13,2026-09-28,Dairy,2410
+PUN-13,2026-09-28,Meat and eggs,633
+PUN-13,2026-10-05,Vegetables and fruits,2776
+PUN-13,2026-10-05,Dairy,2374
+PUN-13,2026-10-05,Meat and eggs,602
+PUN-13,2026-10-12,Vegetables and fruits,2742
+PUN-13,2026-10-12,Dairy,2391
+PUN-13,2026-10-12,Meat and eggs,647
+PUN-13,2026-10-19,Vegetables and fruits,2785
+PUN-13,2026-10-19,Dairy,2180
+PUN-13,2026-10-19,Meat and eggs,662
+PUN-13,2026-10-26,Vegetables and fruits,2887
+PUN-13,2026-10-26,Dairy,2196
+PUN-13,2026-10-26,Meat and eggs,618
+PUN-13,2026-11-02,Vegetables and fruits,2849
+PUN-13,2026-11-02,Dairy,2218
+PUN-13,2026-11-02,Meat and eggs,622
+PUN-13,2026-11-09,Vegetables and fruits,2900
+PUN-13,2026-11-09,Dairy,2302
+PUN-13,2026-11-09,Meat and eggs,631
+PUN-13,2026-11-16,Vegetables and fruits,2653
+PUN-13,2026-11-16,Dairy,2194
+PUN-13,2026-11-16,Meat and eggs,641
+PUN-13,2026-11-23,Vegetables and fruits,2687
+PUN-13,2026-11-23,Dairy,2401
+PUN-13,2026-11-23,Meat and eggs,697
+PUN-14,2026-06-01,Vegetables and fruits,3128
+PUN-14,2026-06-01,Dairy,2647
+PUN-14,2026-06-01,Meat and eggs,686
+PUN-14,2026-06-08,Vegetables and fruits,3211
+PUN-14,2026-06-08,Dairy,2556
+PUN-14,2026-06-08,Meat and eggs,695
+PUN-14,2026-06-15,Vegetables and fruits,3044
+PUN-14,2026-06-15,Dairy,2536
+PUN-14,2026-06-15,Meat and eggs,724
+PUN-14,2026-06-22,Vegetables and fruits,3170
+PUN-14,2026-06-22,Dairy,2553
+PUN-14,2026-06-22,Meat and eggs,688
+PUN-14,2026-06-29,Vegetables and fruits,3088
+PUN-14,2026-06-29,Dairy,2262
+PUN-14,2026-06-29,Meat and eggs,692
+PUN-14,2026-07-06,Vegetables and fruits,2827
+PUN-14,2026-07-06,Dairy,2583
+PUN-14,2026-07-06,Meat and eggs,712
+PUN-14,2026-07-13,Vegetables and fruits,2800
+PUN-14,2026-07-13,Dairy,2665
+PUN-14,2026-07-13,Meat and eggs,683
+PUN-14,2026-07-20,Vegetables and fruits,2990
+PUN-14,2026-07-20,Dairy,2590
+PUN-14,2026-07-20,Meat and eggs,694
+PUN-14,2026-07-27,Vegetables and fruits,3123
+PUN-14,2026-07-27,Dairy,2493
+PUN-14,2026-07-27,Meat and eggs,664
+PUN-14,2026-08-03,Vegetables and fruits,2995
+PUN-14,2026-08-03,Dairy,2670
+PUN-14,2026-08-03,Meat and eggs,705
+PUN-14,2026-08-10,Vegetables and fruits,3063
+PUN-14,2026-08-10,Dairy,2650
+PUN-14,2026-08-10,Meat and eggs,735
+PUN-14,2026-08-17,Vegetables and fruits,3106
+PUN-14,2026-08-17,Dairy,2522
+PUN-14,2026-08-17,Meat and eggs,705
+PUN-14,2026-08-24,Vegetables and fruits,2826
+PUN-14,2026-08-24,Dairy,2560
+PUN-14,2026-08-24,Meat and eggs,639
+PUN-14,2026-08-31,Vegetables and fruits,3143
+PUN-14,2026-08-31,Dairy,2465
+PUN-14,2026-08-31,Meat and eggs,692
+PUN-14,2026-09-07,Vegetables and fruits,2820
+PUN-14,2026-09-07,Dairy,2547
+PUN-14,2026-09-07,Meat and eggs,728
+PUN-14,2026-09-14,Vegetables and fruits,2722
+PUN-14,2026-09-14,Dairy,2586
+PUN-14,2026-09-14,Meat and eggs,673
+PUN-14,2026-09-21,Vegetables and fruits,3084
+PUN-14,2026-09-21,Dairy,2358
+PUN-14,2026-09-21,Meat and eggs,703
+PUN-14,2026-09-28,Vegetables and fruits,3075
+PUN-14,2026-09-28,Dairy,2364
+PUN-14,2026-09-28,Meat and eggs,684
+PUN-14,2026-10-05,Vegetables and fruits,3113
+PUN-14,2026-10-05,Dairy,2592
+PUN-14,2026-10-05,Meat and eggs,698
+PUN-14,2026-10-12,Vegetables and fruits,3104
+PUN-14,2026-10-12,Dairy,2425
+PUN-14,2026-10-12,Meat and eggs,660
+PUN-14,2026-10-19,Vegetables and fruits,2946
+PUN-14,2026-10-19,Dairy,2398
+PUN-14,2026-10-19,Meat and eggs,674
+PUN-14,2026-10-26,Vegetables and fruits,2960
+PUN-14,2026-10-26,Dairy,2512
+PUN-14,2026-10-26,Meat and eggs,750
+PUN-14,2026-11-02,Vegetables and fruits,3132
+PUN-14,2026-11-02,Dairy,2458
+PUN-14,2026-11-02,Meat and eggs,682
+PUN-14,2026-11-09,Vegetables and fruits,2953
+PUN-14,2026-11-09,Dairy,2521
+PUN-14,2026-11-09,Meat and eggs,709
+PUN-14,2026-11-16,Vegetables and fruits,3043
+PUN-14,2026-11-16,Dairy,2717
+PUN-14,2026-11-16,Meat and eggs,760
+PUN-14,2026-11-23,Vegetables and fruits,3200
+PUN-14,2026-11-23,Dairy,2762
+PUN-14,2026-11-23,Meat and eggs,720
+PUN-15,2026-06-01,Vegetables and fruits,3368
+PUN-15,2026-06-01,Dairy,2973
+PUN-15,2026-06-01,Meat and eggs,811
+PUN-15,2026-06-08,Vegetables and fruits,3574
+PUN-15,2026-06-08,Dairy,2945
+PUN-15,2026-06-08,Meat and eggs,824
+PUN-15,2026-06-15,Vegetables and fruits,3566
+PUN-15,2026-06-15,Dairy,2765
+PUN-15,2026-06-15,Meat and eggs,834
+PUN-15,2026-06-22,Vegetables and fruits,3511
+PUN-15,2026-06-22,Dairy,2712
+PUN-15,2026-06-22,Meat and eggs,814
+PUN-15,2026-06-29,Vegetables and fruits,3405
+PUN-15,2026-06-29,Dairy,2744
+PUN-15,2026-06-29,Meat and eggs,779
+PUN-15,2026-07-06,Vegetables and fruits,3326
+PUN-15,2026-07-06,Dairy,2523
+PUN-15,2026-07-06,Meat and eggs,795
+PUN-15,2026-07-13,Vegetables and fruits,3354
+PUN-15,2026-07-13,Dairy,2866
+PUN-15,2026-07-13,Meat and eggs,746
+PUN-15,2026-07-20,Vegetables and fruits,3502
+PUN-15,2026-07-20,Dairy,2846
+PUN-15,2026-07-20,Meat and eggs,784
+PUN-15,2026-07-27,Vegetables and fruits,3423
+PUN-15,2026-07-27,Dairy,2946
+PUN-15,2026-07-27,Meat and eggs,761
+PUN-15,2026-08-03,Vegetables and fruits,3491
+PUN-15,2026-08-03,Dairy,2750
+PUN-15,2026-08-03,Meat and eggs,773
+PUN-15,2026-08-10,Vegetables and fruits,3328
+PUN-15,2026-08-10,Dairy,2851
+PUN-15,2026-08-10,Meat and eggs,741
+PUN-15,2026-08-17,Vegetables and fruits,3412
+PUN-15,2026-08-17,Dairy,2649
+PUN-15,2026-08-17,Meat and eggs,830
+PUN-15,2026-08-24,Vegetables and fruits,3078
+PUN-15,2026-08-24,Dairy,2609
+PUN-15,2026-08-24,Meat and eggs,822
+PUN-15,2026-08-31,Vegetables and fruits,3263
+PUN-15,2026-08-31,Dairy,2923
+PUN-15,2026-08-31,Meat and eggs,796
+PUN-15,2026-09-07,Vegetables and fruits,3581
+PUN-15,2026-09-07,Dairy,2947
+PUN-15,2026-09-07,Meat and eggs,791
+PUN-15,2026-09-14,Vegetables and fruits,3584
+PUN-15,2026-09-14,Dairy,2660
+PUN-15,2026-09-14,Meat and eggs,773
+PUN-15,2026-09-21,Vegetables and fruits,3381
+PUN-15,2026-09-21,Dairy,2822
+PUN-15,2026-09-21,Meat and eggs,799
+PUN-15,2026-09-28,Vegetables and fruits,3227
+PUN-15,2026-09-28,Dairy,2697
+PUN-15,2026-09-28,Meat and eggs,822
+PUN-15,2026-10-05,Vegetables and fruits,3455
+PUN-15,2026-10-05,Dairy,2923
+PUN-15,2026-10-05,Meat and eggs,781
+PUN-15,2026-10-12,Vegetables and fruits,3531
+PUN-15,2026-10-12,Dairy,2708
+PUN-15,2026-10-12,Meat and eggs,796
+PUN-15,2026-10-19,Vegetables and fruits,3147
+PUN-15,2026-10-19,Dairy,2969
+PUN-15,2026-10-19,Meat and eggs,785
+PUN-15,2026-10-26,Vegetables and fruits,3357
+PUN-15,2026-10-26,Dairy,2639
+PUN-15,2026-10-26,Meat and eggs,802
+PUN-15,2026-11-02,Vegetables and fruits,3353
+PUN-15,2026-11-02,Dairy,2856
+PUN-15,2026-11-02,Meat and eggs,813
+PUN-15,2026-11-09,Vegetables and fruits,3374
+PUN-15,2026-11-09,Dairy,2798
+PUN-15,2026-11-09,Meat and eggs,811
+PUN-15,2026-11-16,Vegetables and fruits,3567
+PUN-15,2026-11-16,Dairy,2834
+PUN-15,2026-11-16,Meat and eggs,802
+PUN-15,2026-11-23,Vegetables and fruits,3195
+PUN-15,2026-11-23,Dairy,2923
+PUN-15,2026-11-23,Meat and eggs,745
+THN-01,2026-06-01,Vegetables and fruits,3608
+THN-01,2026-06-01,Dairy,2888
+THN-01,2026-06-01,Meat and eggs,752
+THN-01,2026-06-08,Vegetables and fruits,3253
+THN-01,2026-06-08,Dairy,2758
+THN-01,2026-06-08,Meat and eggs,760
+THN-01,2026-06-15,Vegetables and fruits,3300
+THN-01,2026-06-15,Dairy,2723
+THN-01,2026-06-15,Meat and eggs,730
+THN-01,2026-06-22,Vegetables and fruits,3323
+THN-01,2026-06-22,Dairy,2682
+THN-01,2026-06-22,Meat and eggs,856
+THN-01,2026-06-29,Vegetables and fruits,3097
+THN-01,2026-06-29,Dairy,2820
+THN-01,2026-06-29,Meat and eggs,820
+THN-01,2026-07-06,Vegetables and fruits,3084
+THN-01,2026-07-06,Dairy,2660
+THN-01,2026-07-06,Meat and eggs,735
+THN-01,2026-07-13,Vegetables and fruits,3499
+THN-01,2026-07-13,Dairy,2616
+THN-01,2026-07-13,Meat and eggs,729
+THN-01,2026-07-20,Vegetables and fruits,3289
+THN-01,2026-07-20,Dairy,2791
+THN-01,2026-07-20,Meat and eggs,729
+THN-01,2026-07-27,Vegetables and fruits,3248
+THN-01,2026-07-27,Dairy,2757
+THN-01,2026-07-27,Meat and eggs,794
+THN-01,2026-08-03,Vegetables and fruits,3361
+THN-01,2026-08-03,Dairy,2846
+THN-01,2026-08-03,Meat and eggs,733
+THN-01,2026-08-10,Vegetables and fruits,3585
+THN-01,2026-08-10,Dairy,2610
+THN-01,2026-08-10,Meat and eggs,699
+THN-01,2026-08-17,Vegetables and fruits,3569
+THN-01,2026-08-17,Dairy,2965
+THN-01,2026-08-17,Meat and eggs,758
+THN-01,2026-08-24,Vegetables and fruits,2948
+THN-01,2026-08-24,Dairy,3046
+THN-01,2026-08-24,Meat and eggs,802
+THN-01,2026-08-31,Vegetables and fruits,3226
+THN-01,2026-08-31,Dairy,2853
+THN-01,2026-08-31,Meat and eggs,724
+THN-01,2026-09-07,Vegetables and fruits,3477
+THN-01,2026-09-07,Dairy,2621
+THN-01,2026-09-07,Meat and eggs,774
+THN-01,2026-09-14,Vegetables and fruits,3430
+THN-01,2026-09-14,Dairy,2685
+THN-01,2026-09-14,Meat and eggs,771
+THN-01,2026-09-21,Vegetables and fruits,3453
+THN-01,2026-09-21,Dairy,2889
+THN-01,2026-09-21,Meat and eggs,682
+THN-01,2026-09-28,Vegetables and fruits,3337
+THN-01,2026-09-28,Dairy,2780
+THN-01,2026-09-28,Meat and eggs,791
+THN-01,2026-10-05,Vegetables and fruits,3440
+THN-01,2026-10-05,Dairy,2743
+THN-01,2026-10-05,Meat and eggs,676
+THN-01,2026-10-12,Vegetables and fruits,3525
+THN-01,2026-10-12,Dairy,2803
+THN-01,2026-10-12,Meat and eggs,762
+THN-01,2026-10-19,Vegetables and fruits,3457
+THN-01,2026-10-19,Dairy,2877
+THN-01,2026-10-19,Meat and eggs,790
+THN-01,2026-10-26,Vegetables and fruits,3186
+THN-01,2026-10-26,Dairy,2963
+THN-01,2026-10-26,Meat and eggs,725
+THN-01,2026-11-02,Vegetables and fruits,3104
+THN-01,2026-11-02,Dairy,2824
+THN-01,2026-11-02,Meat and eggs,745
+THN-01,2026-11-09,Vegetables and fruits,3211
+THN-01,2026-11-09,Dairy,2695
+THN-01,2026-11-09,Meat and eggs,760
+THN-01,2026-11-16,Vegetables and fruits,3142
+THN-01,2026-11-16,Dairy,2853
+THN-01,2026-11-16,Meat and eggs,748
+THN-01,2026-11-23,Vegetables and fruits,3093
+THN-01,2026-11-23,Dairy,2665
+THN-01,2026-11-23,Meat and eggs,777
+THN-02,2026-06-01,Vegetables and fruits,2776
+THN-02,2026-06-01,Dairy,2491
+THN-02,2026-06-01,Meat and eggs,702
+THN-02,2026-06-08,Vegetables and fruits,2877
+THN-02,2026-06-08,Dairy,2333
+THN-02,2026-06-08,Meat and eggs,671
+THN-02,2026-06-15,Vegetables and fruits,2895
+THN-02,2026-06-15,Dairy,2463
+THN-02,2026-06-15,Meat and eggs,697
+THN-02,2026-06-22,Vegetables and fruits,3032
+THN-02,2026-06-22,Dairy,2390
+THN-02,2026-06-22,Meat and eggs,653
+THN-02,2026-06-29,Vegetables and fruits,2918
+THN-02,2026-06-29,Dairy,2657
+THN-02,2026-06-29,Meat and eggs,691
+THN-02,2026-07-06,Vegetables and fruits,2761
+THN-02,2026-07-06,Dairy,2436
+THN-02,2026-07-06,Meat and eggs,643
+THN-02,2026-07-13,Vegetables and fruits,2867
+THN-02,2026-07-13,Dairy,2314
+THN-02,2026-07-13,Meat and eggs,667
+THN-02,2026-07-20,Vegetables and fruits,2874
+THN-02,2026-07-20,Dairy,2422
+THN-02,2026-07-20,Meat and eggs,666
+THN-02,2026-07-27,Vegetables and fruits,2896
+THN-02,2026-07-27,Dairy,2275
+THN-02,2026-07-27,Meat and eggs,631
+THN-02,2026-08-03,Vegetables and fruits,3118
+THN-02,2026-08-03,Dairy,2336
+THN-02,2026-08-03,Meat and eggs,670
+THN-02,2026-08-10,Vegetables and fruits,2929
+THN-02,2026-08-10,Dairy,2137
+THN-02,2026-08-10,Meat and eggs,666
+THN-02,2026-08-17,Vegetables and fruits,3027
+THN-02,2026-08-17,Dairy,2516
+THN-02,2026-08-17,Meat and eggs,628
+THN-02,2026-08-24,Vegetables and fruits,2894
+THN-02,2026-08-24,Dairy,2193
+THN-02,2026-08-24,Meat and eggs,665
+THN-02,2026-08-31,Vegetables and fruits,2820
+THN-02,2026-08-31,Dairy,2498
+THN-02,2026-08-31,Meat and eggs,620
+THN-02,2026-09-07,Vegetables and fruits,3169
+THN-02,2026-09-07,Dairy,2327
+THN-02,2026-09-07,Meat and eggs,665
+THN-02,2026-09-14,Vegetables and fruits,2985
+THN-02,2026-09-14,Dairy,2447
+THN-02,2026-09-14,Meat and eggs,712
+THN-02,2026-09-21,Vegetables and fruits,2793
+THN-02,2026-09-21,Dairy,2300
+THN-02,2026-09-21,Meat and eggs,692
+THN-02,2026-09-28,Vegetables and fruits,2836
+THN-02,2026-09-28,Dairy,2345
+THN-02,2026-09-28,Meat and eggs,664
+THN-02,2026-10-05,Vegetables and fruits,2890
+THN-02,2026-10-05,Dairy,2427
+THN-02,2026-10-05,Meat and eggs,683
+THN-02,2026-10-12,Vegetables and fruits,2888
+THN-02,2026-10-12,Dairy,2300
+THN-02,2026-10-12,Meat and eggs,647
+THN-02,2026-10-19,Vegetables and fruits,2995
+THN-02,2026-10-19,Dairy,2304
+THN-02,2026-10-19,Meat and eggs,656
+THN-02,2026-10-26,Vegetables and fruits,2926
+THN-02,2026-10-26,Dairy,2367
+THN-02,2026-10-26,Meat and eggs,663
+THN-02,2026-11-02,Vegetables and fruits,2964
+THN-02,2026-11-02,Dairy,2326
+THN-02,2026-11-02,Meat and eggs,665
+THN-02,2026-11-09,Vegetables and fruits,2843
+THN-02,2026-11-09,Dairy,2528
+THN-02,2026-11-09,Meat and eggs,645
+THN-02,2026-11-16,Vegetables and fruits,3003
+THN-02,2026-11-16,Dairy,2528
+THN-02,2026-11-16,Meat and eggs,680
+THN-02,2026-11-23,Vegetables and fruits,3074
+THN-02,2026-11-23,Dairy,2353
+THN-02,2026-11-23,Meat and eggs,671
+THN-03,2026-06-01,Vegetables and fruits,2538
+THN-03,2026-06-01,Dairy,2170
+THN-03,2026-06-01,Meat and eggs,553
+THN-03,2026-06-08,Vegetables and fruits,2554
+THN-03,2026-06-08,Dairy,2018
+THN-03,2026-06-08,Meat and eggs,548
+THN-03,2026-06-15,Vegetables and fruits,2521
+THN-03,2026-06-15,Dairy,2171
+THN-03,2026-06-15,Meat and eggs,548
+THN-03,2026-06-22,Vegetables and fruits,2520
+THN-03,2026-06-22,Dairy,1966
+THN-03,2026-06-22,Meat and eggs,565
+THN-03,2026-06-29,Vegetables and fruits,2580
+THN-03,2026-06-29,Dairy,1979
+THN-03,2026-06-29,Meat and eggs,568
+THN-03,2026-07-06,Vegetables and fruits,2515
+THN-03,2026-07-06,Dairy,1945
+THN-03,2026-07-06,Meat and eggs,537
+THN-03,2026-07-13,Vegetables and fruits,2431
+THN-03,2026-07-13,Dairy,2076
+THN-03,2026-07-13,Meat and eggs,560
+THN-03,2026-07-20,Vegetables and fruits,2579
+THN-03,2026-07-20,Dairy,2136
+THN-03,2026-07-20,Meat and eggs,590
+THN-03,2026-07-27,Vegetables and fruits,2493
+THN-03,2026-07-27,Dairy,1965
+THN-03,2026-07-27,Meat and eggs,564
+THN-03,2026-08-03,Vegetables and fruits,2430
+THN-03,2026-08-03,Dairy,2142
+THN-03,2026-08-03,Meat and eggs,574
+THN-03,2026-08-10,Vegetables and fruits,2567
+THN-03,2026-08-10,Dairy,2115
+THN-03,2026-08-10,Meat and eggs,546
+THN-03,2026-08-17,Vegetables and fruits,2393
+THN-03,2026-08-17,Dairy,1979
+THN-03,2026-08-17,Meat and eggs,548
+THN-03,2026-08-24,Vegetables and fruits,2560
+THN-03,2026-08-24,Dairy,2074
+THN-03,2026-08-24,Meat and eggs,603
+THN-03,2026-08-31,Vegetables and fruits,2620
+THN-03,2026-08-31,Dairy,1957
+THN-03,2026-08-31,Meat and eggs,624
+THN-03,2026-09-07,Vegetables and fruits,2477
+THN-03,2026-09-07,Dairy,2135
+THN-03,2026-09-07,Meat and eggs,595
+THN-03,2026-09-14,Vegetables and fruits,2512
+THN-03,2026-09-14,Dairy,2131
+THN-03,2026-09-14,Meat and eggs,587
+THN-03,2026-09-21,Vegetables and fruits,2341
+THN-03,2026-09-21,Dairy,2096
+THN-03,2026-09-21,Meat and eggs,587
+THN-03,2026-09-28,Vegetables and fruits,2507
+THN-03,2026-09-28,Dairy,1892
+THN-03,2026-09-28,Meat and eggs,589
+THN-03,2026-10-05,Vegetables and fruits,2484
+THN-03,2026-10-05,Dairy,2124
+THN-03,2026-10-05,Meat and eggs,562
+THN-03,2026-10-12,Vegetables and fruits,2529
+THN-03,2026-10-12,Dairy,2158
+THN-03,2026-10-12,Meat and eggs,558
+THN-03,2026-10-19,Vegetables and fruits,2498
+THN-03,2026-10-19,Dairy,2124
+THN-03,2026-10-19,Meat and eggs,583
+THN-03,2026-10-26,Vegetables and fruits,2431
+THN-03,2026-10-26,Dairy,1942
+THN-03,2026-10-26,Meat and eggs,567
+THN-03,2026-11-02,Vegetables and fruits,2421
+THN-03,2026-11-02,Dairy,2130
+THN-03,2026-11-02,Meat and eggs,592
+THN-03,2026-11-09,Vegetables and fruits,2445
+THN-03,2026-11-09,Dairy,2064
+THN-03,2026-11-09,Meat and eggs,616
+THN-03,2026-11-16,Vegetables and fruits,2582
+THN-03,2026-11-16,Dairy,1822
+THN-03,2026-11-16,Meat and eggs,592
+THN-03,2026-11-23,Vegetables and fruits,2453
+THN-03,2026-11-23,Dairy,1935
+THN-03,2026-11-23,Meat and eggs,613
+THN-04,2026-06-01,Vegetables and fruits,2571
+THN-04,2026-06-01,Dairy,2252
+THN-04,2026-06-01,Meat and eggs,538
+THN-04,2026-06-08,Vegetables and fruits,2716
+THN-04,2026-06-08,Dairy,2001
+THN-04,2026-06-08,Meat and eggs,633
+THN-04,2026-06-15,Vegetables and fruits,2497
+THN-04,2026-06-15,Dairy,2207
+THN-04,2026-06-15,Meat and eggs,593
+THN-04,2026-06-22,Vegetables and fruits,2683
+THN-04,2026-06-22,Dairy,2278
+THN-04,2026-06-22,Meat and eggs,578
+THN-04,2026-06-29,Vegetables and fruits,2553
+THN-04,2026-06-29,Dairy,2207
+THN-04,2026-06-29,Meat and eggs,573
+THN-04,2026-07-06,Vegetables and fruits,2793
+THN-04,2026-07-06,Dairy,2097
+THN-04,2026-07-06,Meat and eggs,596
+THN-04,2026-07-13,Vegetables and fruits,2581
+THN-04,2026-07-13,Dairy,2201
+THN-04,2026-07-13,Meat and eggs,576
+THN-04,2026-07-20,Vegetables and fruits,2772
+THN-04,2026-07-20,Dairy,2264
+THN-04,2026-07-20,Meat and eggs,598
+THN-04,2026-07-27,Vegetables and fruits,2634
+THN-04,2026-07-27,Dairy,2262
+THN-04,2026-07-27,Meat and eggs,624
+THN-04,2026-08-03,Vegetables and fruits,2634
+THN-04,2026-08-03,Dairy,2057
+THN-04,2026-08-03,Meat and eggs,631
+THN-04,2026-08-10,Vegetables and fruits,2520
+THN-04,2026-08-10,Dairy,2130
+THN-04,2026-08-10,Meat and eggs,608
+THN-04,2026-08-17,Vegetables and fruits,2689
+THN-04,2026-08-17,Dairy,2149
+THN-04,2026-08-17,Meat and eggs,614
+THN-04,2026-08-24,Vegetables and fruits,2696
+THN-04,2026-08-24,Dairy,2122
+THN-04,2026-08-24,Meat and eggs,644
+THN-04,2026-08-31,Vegetables and fruits,2677
+THN-04,2026-08-31,Dairy,2224
+THN-04,2026-08-31,Meat and eggs,582
+THN-04,2026-09-07,Vegetables and fruits,2740
+THN-04,2026-09-07,Dairy,2028
+THN-04,2026-09-07,Meat and eggs,585
+THN-04,2026-09-14,Vegetables and fruits,2545
+THN-04,2026-09-14,Dairy,2285
+THN-04,2026-09-14,Meat and eggs,556
+THN-04,2026-09-21,Vegetables and fruits,2735
+THN-04,2026-09-21,Dairy,2177
+THN-04,2026-09-21,Meat and eggs,567
+THN-04,2026-09-28,Vegetables and fruits,2766
+THN-04,2026-09-28,Dairy,2100
+THN-04,2026-09-28,Meat and eggs,582
+THN-04,2026-10-05,Vegetables and fruits,2741
+THN-04,2026-10-05,Dairy,2221
+THN-04,2026-10-05,Meat and eggs,628
+THN-04,2026-10-12,Vegetables and fruits,2738
+THN-04,2026-10-12,Dairy,2299
+THN-04,2026-10-12,Meat and eggs,646
+THN-04,2026-10-19,Vegetables and fruits,2728
+THN-04,2026-10-19,Dairy,2055
+THN-04,2026-10-19,Meat and eggs,593
+THN-04,2026-10-26,Vegetables and fruits,2465
+THN-04,2026-10-26,Dairy,2102
+THN-04,2026-10-26,Meat and eggs,602
+THN-04,2026-11-02,Vegetables and fruits,2680
+THN-04,2026-11-02,Dairy,2091
+THN-04,2026-11-02,Meat and eggs,572
+THN-04,2026-11-09,Vegetables and fruits,2497
+THN-04,2026-11-09,Dairy,2071
+THN-04,2026-11-09,Meat and eggs,567
+THN-04,2026-11-16,Vegetables and fruits,2661
+THN-04,2026-11-16,Dairy,2199
+THN-04,2026-11-16,Meat and eggs,574
+THN-04,2026-11-23,Vegetables and fruits,2738
+THN-04,2026-11-23,Dairy,2198
+THN-04,2026-11-23,Meat and eggs,619
+THN-05,2026-06-01,Vegetables and fruits,3441
+THN-05,2026-06-01,Dairy,2845
+THN-05,2026-06-01,Meat and eggs,753
+THN-05,2026-06-08,Vegetables and fruits,3265
+THN-05,2026-06-08,Dairy,2752
+THN-05,2026-06-08,Meat and eggs,767
+THN-05,2026-06-15,Vegetables and fruits,2886
+THN-05,2026-06-15,Dairy,2525
+THN-05,2026-06-15,Meat and eggs,709
+THN-05,2026-06-22,Vegetables and fruits,3218
+THN-05,2026-06-22,Dairy,2791
+THN-05,2026-06-22,Meat and eggs,733
+THN-05,2026-06-29,Vegetables and fruits,3409
+THN-05,2026-06-29,Dairy,2582
+THN-05,2026-06-29,Meat and eggs,721
+THN-05,2026-07-06,Vegetables and fruits,3366
+THN-05,2026-07-06,Dairy,2697
+THN-05,2026-07-06,Meat and eggs,706
+THN-05,2026-07-13,Vegetables and fruits,3088
+THN-05,2026-07-13,Dairy,2697
+THN-05,2026-07-13,Meat and eggs,752
+THN-05,2026-07-20,Vegetables and fruits,3210
+THN-05,2026-07-20,Dairy,2709
+THN-05,2026-07-20,Meat and eggs,739
+THN-05,2026-07-27,Vegetables and fruits,3370
+THN-05,2026-07-27,Dairy,2533
+THN-05,2026-07-27,Meat and eggs,729
+THN-05,2026-08-03,Vegetables and fruits,3182
+THN-05,2026-08-03,Dairy,2533
+THN-05,2026-08-03,Meat and eggs,734
+THN-05,2026-08-10,Vegetables and fruits,3307
+THN-05,2026-08-10,Dairy,2536
+THN-05,2026-08-10,Meat and eggs,737
+THN-05,2026-08-17,Vegetables and fruits,3208
+THN-05,2026-08-17,Dairy,2532
+THN-05,2026-08-17,Meat and eggs,750
+THN-05,2026-08-24,Vegetables and fruits,3504
+THN-05,2026-08-24,Dairy,2579
+THN-05,2026-08-24,Meat and eggs,723
+THN-05,2026-08-31,Vegetables and fruits,3631
+THN-05,2026-08-31,Dairy,2566
+THN-05,2026-08-31,Meat and eggs,689
+THN-05,2026-09-07,Vegetables and fruits,3118
+THN-05,2026-09-07,Dairy,2596
+THN-05,2026-09-07,Meat and eggs,698
+THN-05,2026-09-14,Vegetables and fruits,3114
+THN-05,2026-09-14,Dairy,2621
+THN-05,2026-09-14,Meat and eggs,671
+THN-05,2026-09-21,Vegetables and fruits,3215
+THN-05,2026-09-21,Dairy,2600
+THN-05,2026-09-21,Meat and eggs,708
+THN-05,2026-09-28,Vegetables and fruits,3131
+THN-05,2026-09-28,Dairy,2513
+THN-05,2026-09-28,Meat and eggs,767
+THN-05,2026-10-05,Vegetables and fruits,3513
+THN-05,2026-10-05,Dairy,2677
+THN-05,2026-10-05,Meat and eggs,722
+THN-05,2026-10-12,Vegetables and fruits,3406
+THN-05,2026-10-12,Dairy,2688
+THN-05,2026-10-12,Meat and eggs,760
+THN-05,2026-10-19,Vegetables and fruits,3052
+THN-05,2026-10-19,Dairy,2684
+THN-05,2026-10-19,Meat and eggs,835
+THN-05,2026-10-26,Vegetables and fruits,3103
+THN-05,2026-10-26,Dairy,2635
+THN-05,2026-10-26,Meat and eggs,728
+THN-05,2026-11-02,Vegetables and fruits,3164
+THN-05,2026-11-02,Dairy,2644
+THN-05,2026-11-02,Meat and eggs,745
+THN-05,2026-11-09,Vegetables and fruits,3102
+THN-05,2026-11-09,Dairy,2506
+THN-05,2026-11-09,Meat and eggs,708
+THN-05,2026-11-16,Vegetables and fruits,3120
+THN-05,2026-11-16,Dairy,2704
+THN-05,2026-11-16,Meat and eggs,722
+THN-05,2026-11-23,Vegetables and fruits,3217
+THN-05,2026-11-23,Dairy,2518
+THN-05,2026-11-23,Meat and eggs,756
+THN-06,2026-06-01,Vegetables and fruits,3151
+THN-06,2026-06-01,Dairy,2286
+THN-06,2026-06-01,Meat and eggs,608
+THN-06,2026-06-08,Vegetables and fruits,2886
+THN-06,2026-06-08,Dairy,2647
+THN-06,2026-06-08,Meat and eggs,735
+THN-06,2026-06-15,Vegetables and fruits,3108
+THN-06,2026-06-15,Dairy,2400
+THN-06,2026-06-15,Meat and eggs,654
+THN-06,2026-06-22,Vegetables and fruits,2922
+THN-06,2026-06-22,Dairy,2227
+THN-06,2026-06-22,Meat and eggs,669
+THN-06,2026-06-29,Vegetables and fruits,2881
+THN-06,2026-06-29,Dairy,2396
+THN-06,2026-06-29,Meat and eggs,665
+THN-06,2026-07-06,Vegetables and fruits,3096
+THN-06,2026-07-06,Dairy,2366
+THN-06,2026-07-06,Meat and eggs,699
+THN-06,2026-07-13,Vegetables and fruits,2852
+THN-06,2026-07-13,Dairy,2451
+THN-06,2026-07-13,Meat and eggs,661
+THN-06,2026-07-20,Vegetables and fruits,2677
+THN-06,2026-07-20,Dairy,2433
+THN-06,2026-07-20,Meat and eggs,691
+THN-06,2026-07-27,Vegetables and fruits,2724
+THN-06,2026-07-27,Dairy,2340
+THN-06,2026-07-27,Meat and eggs,657
+THN-06,2026-08-03,Vegetables and fruits,2737
+THN-06,2026-08-03,Dairy,2484
+THN-06,2026-08-03,Meat and eggs,682
+THN-06,2026-08-10,Vegetables and fruits,3081
+THN-06,2026-08-10,Dairy,2374
+THN-06,2026-08-10,Meat and eggs,624
+THN-06,2026-08-17,Vegetables and fruits,2871
+THN-06,2026-08-17,Dairy,2516
+THN-06,2026-08-17,Meat and eggs,678
+THN-06,2026-08-24,Vegetables and fruits,3076
+THN-06,2026-08-24,Dairy,2267
+THN-06,2026-08-24,Meat and eggs,699
+THN-06,2026-08-31,Vegetables and fruits,2950
+THN-06,2026-08-31,Dairy,2370
+THN-06,2026-08-31,Meat and eggs,649
+THN-06,2026-09-07,Vegetables and fruits,3109
+THN-06,2026-09-07,Dairy,2234
+THN-06,2026-09-07,Meat and eggs,687
+THN-06,2026-09-14,Vegetables and fruits,2790
+THN-06,2026-09-14,Dairy,2331
+THN-06,2026-09-14,Meat and eggs,684
+THN-06,2026-09-21,Vegetables and fruits,2793
+THN-06,2026-09-21,Dairy,2358
+THN-06,2026-09-21,Meat and eggs,646
+THN-06,2026-09-28,Vegetables and fruits,3024
+THN-06,2026-09-28,Dairy,2360
+THN-06,2026-09-28,Meat and eggs,675
+THN-06,2026-10-05,Vegetables and fruits,2896
+THN-06,2026-10-05,Dairy,2348
+THN-06,2026-10-05,Meat and eggs,642
+THN-06,2026-10-12,Vegetables and fruits,2847
+THN-06,2026-10-12,Dairy,2390
+THN-06,2026-10-12,Meat and eggs,663
+THN-06,2026-10-19,Vegetables and fruits,2828
+THN-06,2026-10-19,Dairy,2390
+THN-06,2026-10-19,Meat and eggs,684
+THN-06,2026-10-26,Vegetables and fruits,2921
+THN-06,2026-10-26,Dairy,2467
+THN-06,2026-10-26,Meat and eggs,651
+THN-06,2026-11-02,Vegetables and fruits,2793
+THN-06,2026-11-02,Dairy,2159
+THN-06,2026-11-02,Meat and eggs,689
+THN-06,2026-11-09,Vegetables and fruits,2783
+THN-06,2026-11-09,Dairy,2417
+THN-06,2026-11-09,Meat and eggs,662
+THN-06,2026-11-16,Vegetables and fruits,2893
+THN-06,2026-11-16,Dairy,2339
+THN-06,2026-11-16,Meat and eggs,673
+THN-06,2026-11-23,Vegetables and fruits,2753
+THN-06,2026-11-23,Dairy,2343
+THN-06,2026-11-23,Meat and eggs,661
+THN-07,2026-06-01,Vegetables and fruits,3067
+THN-07,2026-06-01,Dairy,2350
+THN-07,2026-06-01,Meat and eggs,638
+THN-07,2026-06-08,Vegetables and fruits,2734
+THN-07,2026-06-08,Dairy,2425
+THN-07,2026-06-08,Meat and eggs,668
+THN-07,2026-06-15,Vegetables and fruits,3038
+THN-07,2026-06-15,Dairy,2390
+THN-07,2026-06-15,Meat and eggs,645
+THN-07,2026-06-22,Vegetables and fruits,2992
+THN-07,2026-06-22,Dairy,2393
+THN-07,2026-06-22,Meat and eggs,617
+THN-07,2026-06-29,Vegetables and fruits,2947
+THN-07,2026-06-29,Dairy,2573
+THN-07,2026-06-29,Meat and eggs,637
+THN-07,2026-07-06,Vegetables and fruits,2912
+THN-07,2026-07-06,Dairy,2410
+THN-07,2026-07-06,Meat and eggs,697
+THN-07,2026-07-13,Vegetables and fruits,3153
+THN-07,2026-07-13,Dairy,2431
+THN-07,2026-07-13,Meat and eggs,695
+THN-07,2026-07-20,Vegetables and fruits,2926
+THN-07,2026-07-20,Dairy,2247
+THN-07,2026-07-20,Meat and eggs,698
+THN-07,2026-07-27,Vegetables and fruits,3068
+THN-07,2026-07-27,Dairy,2350
+THN-07,2026-07-27,Meat and eggs,664
+THN-07,2026-08-03,Vegetables and fruits,2937
+THN-07,2026-08-03,Dairy,2472
+THN-07,2026-08-03,Meat and eggs,686
+THN-07,2026-08-10,Vegetables and fruits,2900
+THN-07,2026-08-10,Dairy,2365
+THN-07,2026-08-10,Meat and eggs,702
+THN-07,2026-08-17,Vegetables and fruits,3059
+THN-07,2026-08-17,Dairy,2405
+THN-07,2026-08-17,Meat and eggs,648
+THN-07,2026-08-24,Vegetables and fruits,3003
+THN-07,2026-08-24,Dairy,2529
+THN-07,2026-08-24,Meat and eggs,738
+THN-07,2026-08-31,Vegetables and fruits,2763
+THN-07,2026-08-31,Dairy,2375
+THN-07,2026-08-31,Meat and eggs,677
+THN-07,2026-09-07,Vegetables and fruits,3016
+THN-07,2026-09-07,Dairy,2537
+THN-07,2026-09-07,Meat and eggs,688
+THN-07,2026-09-14,Vegetables and fruits,3059
+THN-07,2026-09-14,Dairy,2312
+THN-07,2026-09-14,Meat and eggs,660
+THN-07,2026-09-21,Vegetables and fruits,3064
+THN-07,2026-09-21,Dairy,2643
+THN-07,2026-09-21,Meat and eggs,649
+THN-07,2026-09-28,Vegetables and fruits,3038
+THN-07,2026-09-28,Dairy,2363
+THN-07,2026-09-28,Meat and eggs,684
+THN-07,2026-10-05,Vegetables and fruits,2963
+THN-07,2026-10-05,Dairy,2410
+THN-07,2026-10-05,Meat and eggs,644
+THN-07,2026-10-12,Vegetables and fruits,2935
+THN-07,2026-10-12,Dairy,2453
+THN-07,2026-10-12,Meat and eggs,664
+THN-07,2026-10-19,Vegetables and fruits,2739
+THN-07,2026-10-19,Dairy,2557
+THN-07,2026-10-19,Meat and eggs,645
+THN-07,2026-10-26,Vegetables and fruits,3008
+THN-07,2026-10-26,Dairy,2460
+THN-07,2026-10-26,Meat and eggs,727
+THN-07,2026-11-02,Vegetables and fruits,2973
+THN-07,2026-11-02,Dairy,2481
+THN-07,2026-11-02,Meat and eggs,654
+THN-07,2026-11-09,Vegetables and fruits,2729
+THN-07,2026-11-09,Dairy,2309
+THN-07,2026-11-09,Meat and eggs,686
+THN-07,2026-11-16,Vegetables and fruits,2793
+THN-07,2026-11-16,Dairy,2258
+THN-07,2026-11-16,Meat and eggs,684
+THN-07,2026-11-23,Vegetables and fruits,2967
+THN-07,2026-11-23,Dairy,2389
+THN-07,2026-11-23,Meat and eggs,630
+THN-08,2026-06-01,Vegetables and fruits,2961
+THN-08,2026-06-01,Dairy,2296
+THN-08,2026-06-01,Meat and eggs,610
+THN-08,2026-06-08,Vegetables and fruits,2763
+THN-08,2026-06-08,Dairy,2304
+THN-08,2026-06-08,Meat and eggs,567
+THN-08,2026-06-15,Vegetables and fruits,2781
+THN-08,2026-06-15,Dairy,2190
+THN-08,2026-06-15,Meat and eggs,641
+THN-08,2026-06-22,Vegetables and fruits,2712
+THN-08,2026-06-22,Dairy,2231
+THN-08,2026-06-22,Meat and eggs,634
+THN-08,2026-06-29,Vegetables and fruits,2717
+THN-08,2026-06-29,Dairy,2253
+THN-08,2026-06-29,Meat and eggs,607
+THN-08,2026-07-06,Vegetables and fruits,2844
+THN-08,2026-07-06,Dairy,2240
+THN-08,2026-07-06,Meat and eggs,619
+THN-08,2026-07-13,Vegetables and fruits,2696
+THN-08,2026-07-13,Dairy,2196
+THN-08,2026-07-13,Meat and eggs,656
+THN-08,2026-07-20,Vegetables and fruits,2841
+THN-08,2026-07-20,Dairy,2216
+THN-08,2026-07-20,Meat and eggs,619
+THN-08,2026-07-27,Vegetables and fruits,2907
+THN-08,2026-07-27,Dairy,2180
+THN-08,2026-07-27,Meat and eggs,604
+THN-08,2026-08-03,Vegetables and fruits,2929
+THN-08,2026-08-03,Dairy,2232
+THN-08,2026-08-03,Meat and eggs,613
+THN-08,2026-08-10,Vegetables and fruits,2741
+THN-08,2026-08-10,Dairy,2248
+THN-08,2026-08-10,Meat and eggs,615
+THN-08,2026-08-17,Vegetables and fruits,2907
+THN-08,2026-08-17,Dairy,2205
+THN-08,2026-08-17,Meat and eggs,629
+THN-08,2026-08-24,Vegetables and fruits,2658
+THN-08,2026-08-24,Dairy,2232
+THN-08,2026-08-24,Meat and eggs,627
+THN-08,2026-08-31,Vegetables and fruits,2491
+THN-08,2026-08-31,Dairy,2473
+THN-08,2026-08-31,Meat and eggs,611
+THN-08,2026-09-07,Vegetables and fruits,2883
+THN-08,2026-09-07,Dairy,2341
+THN-08,2026-09-07,Meat and eggs,593
+THN-08,2026-09-14,Vegetables and fruits,2489
+THN-08,2026-09-14,Dairy,2348
+THN-08,2026-09-14,Meat and eggs,626
+THN-08,2026-09-21,Vegetables and fruits,2727
+THN-08,2026-09-21,Dairy,2163
+THN-08,2026-09-21,Meat and eggs,601
+THN-08,2026-09-28,Vegetables and fruits,2812
+THN-08,2026-09-28,Dairy,2243
+THN-08,2026-09-28,Meat and eggs,594
+THN-08,2026-10-05,Vegetables and fruits,2741
+THN-08,2026-10-05,Dairy,2193
+THN-08,2026-10-05,Meat and eggs,617
+THN-08,2026-10-12,Vegetables and fruits,2709
+THN-08,2026-10-12,Dairy,2208
+THN-08,2026-10-12,Meat and eggs,624
+THN-08,2026-10-19,Vegetables and fruits,2853
+THN-08,2026-10-19,Dairy,2182
+THN-08,2026-10-19,Meat and eggs,629
+THN-08,2026-10-26,Vegetables and fruits,2928
+THN-08,2026-10-26,Dairy,2212
+THN-08,2026-10-26,Meat and eggs,650
+THN-08,2026-11-02,Vegetables and fruits,2730
+THN-08,2026-11-02,Dairy,2169
+THN-08,2026-11-02,Meat and eggs,613
+THN-08,2026-11-09,Vegetables and fruits,2723
+THN-08,2026-11-09,Dairy,2151
+THN-08,2026-11-09,Meat and eggs,649
+THN-08,2026-11-16,Vegetables and fruits,2713
+THN-08,2026-11-16,Dairy,2166
+THN-08,2026-11-16,Meat and eggs,625
+THN-08,2026-11-23,Vegetables and fruits,2448
+THN-08,2026-11-23,Dairy,2190
+THN-08,2026-11-23,Meat and eggs,643
+THN-09,2026-06-01,Vegetables and fruits,2785
+THN-09,2026-06-01,Dairy,2356
+THN-09,2026-06-01,Meat and eggs,593
+THN-09,2026-06-08,Vegetables and fruits,2773
+THN-09,2026-06-08,Dairy,2371
+THN-09,2026-06-08,Meat and eggs,613
+THN-09,2026-06-15,Vegetables and fruits,2792
+THN-09,2026-06-15,Dairy,2301
+THN-09,2026-06-15,Meat and eggs,607
+THN-09,2026-06-22,Vegetables and fruits,2980
+THN-09,2026-06-22,Dairy,2265
+THN-09,2026-06-22,Meat and eggs,631
+THN-09,2026-06-29,Vegetables and fruits,2609
+THN-09,2026-06-29,Dairy,2293
+THN-09,2026-06-29,Meat and eggs,673
+THN-09,2026-07-06,Vegetables and fruits,2751
+THN-09,2026-07-06,Dairy,2335
+THN-09,2026-07-06,Meat and eggs,570
+THN-09,2026-07-13,Vegetables and fruits,2749
+THN-09,2026-07-13,Dairy,2314
+THN-09,2026-07-13,Meat and eggs,631
+THN-09,2026-07-20,Vegetables and fruits,2678
+THN-09,2026-07-20,Dairy,2266
+THN-09,2026-07-20,Meat and eggs,611
+THN-09,2026-07-27,Vegetables and fruits,2794
+THN-09,2026-07-27,Dairy,2320
+THN-09,2026-07-27,Meat and eggs,608
+THN-09,2026-08-03,Vegetables and fruits,2638
+THN-09,2026-08-03,Dairy,2099
+THN-09,2026-08-03,Meat and eggs,643
+THN-09,2026-08-10,Vegetables and fruits,2672
+THN-09,2026-08-10,Dairy,2341
+THN-09,2026-08-10,Meat and eggs,586
+THN-09,2026-08-17,Vegetables and fruits,2763
+THN-09,2026-08-17,Dairy,2219
+THN-09,2026-08-17,Meat and eggs,628
+THN-09,2026-08-24,Vegetables and fruits,2846
+THN-09,2026-08-24,Dairy,2158
+THN-09,2026-08-24,Meat and eggs,670
+THN-09,2026-08-31,Vegetables and fruits,2941
+THN-09,2026-08-31,Dairy,2397
+THN-09,2026-08-31,Meat and eggs,618
+THN-09,2026-09-07,Vegetables and fruits,2792
+THN-09,2026-09-07,Dairy,2206
+THN-09,2026-09-07,Meat and eggs,618
+THN-09,2026-09-14,Vegetables and fruits,2628
+THN-09,2026-09-14,Dairy,2234
+THN-09,2026-09-14,Meat and eggs,650
+THN-09,2026-09-21,Vegetables and fruits,2642
+THN-09,2026-09-21,Dairy,2064
+THN-09,2026-09-21,Meat and eggs,635
+THN-09,2026-09-28,Vegetables and fruits,2858
+THN-09,2026-09-28,Dairy,2311
+THN-09,2026-09-28,Meat and eggs,670
+THN-09,2026-10-05,Vegetables and fruits,2812
+THN-09,2026-10-05,Dairy,2354
+THN-09,2026-10-05,Meat and eggs,573
+THN-09,2026-10-12,Vegetables and fruits,2894
+THN-09,2026-10-12,Dairy,2201
+THN-09,2026-10-12,Meat and eggs,635
+THN-09,2026-10-19,Vegetables and fruits,2620
+THN-09,2026-10-19,Dairy,2258
+THN-09,2026-10-19,Meat and eggs,651
+THN-09,2026-10-26,Vegetables and fruits,2818
+THN-09,2026-10-26,Dairy,2305
+THN-09,2026-10-26,Meat and eggs,661
+THN-09,2026-11-02,Vegetables and fruits,2690
+THN-09,2026-11-02,Dairy,2305
+THN-09,2026-11-02,Meat and eggs,667
+THN-09,2026-11-09,Vegetables and fruits,2672
+THN-09,2026-11-09,Dairy,2348
+THN-09,2026-11-09,Meat and eggs,628
+THN-09,2026-11-16,Vegetables and fruits,2975
+THN-09,2026-11-16,Dairy,2308
+THN-09,2026-11-16,Meat and eggs,617
+THN-09,2026-11-23,Vegetables and fruits,2771
+THN-09,2026-11-23,Dairy,2112
+THN-09,2026-11-23,Meat and eggs,618
+THN-10,2026-06-01,Vegetables and fruits,3665
+THN-10,2026-06-01,Dairy,2882
+THN-10,2026-06-01,Meat and eggs,753
+THN-10,2026-06-08,Vegetables and fruits,3224
+THN-10,2026-06-08,Dairy,2767
+THN-10,2026-06-08,Meat and eggs,779
+THN-10,2026-06-15,Vegetables and fruits,3247
+THN-10,2026-06-15,Dairy,2921
+THN-10,2026-06-15,Meat and eggs,740
+THN-10,2026-06-22,Vegetables and fruits,3362
+THN-10,2026-06-22,Dairy,2913
+THN-10,2026-06-22,Meat and eggs,768
+THN-10,2026-06-29,Vegetables and fruits,3559
+THN-10,2026-06-29,Dairy,3043
+THN-10,2026-06-29,Meat and eggs,795
+THN-10,2026-07-06,Vegetables and fruits,3349
+THN-10,2026-07-06,Dairy,2950
+THN-10,2026-07-06,Meat and eggs,810
+THN-10,2026-07-13,Vegetables and fruits,3509
+THN-10,2026-07-13,Dairy,2900
+THN-10,2026-07-13,Meat and eggs,726
+THN-10,2026-07-20,Vegetables and fruits,3366
+THN-10,2026-07-20,Dairy,2767
+THN-10,2026-07-20,Meat and eggs,816
+THN-10,2026-07-27,Vegetables and fruits,3472
+THN-10,2026-07-27,Dairy,2772
+THN-10,2026-07-27,Meat and eggs,767
+THN-10,2026-08-03,Vegetables and fruits,3491
+THN-10,2026-08-03,Dairy,2675
+THN-10,2026-08-03,Meat and eggs,723
+THN-10,2026-08-10,Vegetables and fruits,3657
+THN-10,2026-08-10,Dairy,2758
+THN-10,2026-08-10,Meat and eggs,778
+THN-10,2026-08-17,Vegetables and fruits,3542
+THN-10,2026-08-17,Dairy,2658
+THN-10,2026-08-17,Meat and eggs,720
+THN-10,2026-08-24,Vegetables and fruits,3439
+THN-10,2026-08-24,Dairy,2838
+THN-10,2026-08-24,Meat and eggs,690
+THN-10,2026-08-31,Vegetables and fruits,3239
+THN-10,2026-08-31,Dairy,2738
+THN-10,2026-08-31,Meat and eggs,719
+THN-10,2026-09-07,Vegetables and fruits,3357
+THN-10,2026-09-07,Dairy,2686
+THN-10,2026-09-07,Meat and eggs,812
+THN-10,2026-09-14,Vegetables and fruits,3233
+THN-10,2026-09-14,Dairy,2775
+THN-10,2026-09-14,Meat and eggs,857
+THN-10,2026-09-21,Vegetables and fruits,3275
+THN-10,2026-09-21,Dairy,2797
+THN-10,2026-09-21,Meat and eggs,771
+THN-10,2026-09-28,Vegetables and fruits,3723
+THN-10,2026-09-28,Dairy,3003
+THN-10,2026-09-28,Meat and eggs,744
+THN-10,2026-10-05,Vegetables and fruits,3387
+THN-10,2026-10-05,Dairy,2844
+THN-10,2026-10-05,Meat and eggs,778
+THN-10,2026-10-12,Vegetables and fruits,3464
+THN-10,2026-10-12,Dairy,2819
+THN-10,2026-10-12,Meat and eggs,740
+THN-10,2026-10-19,Vegetables and fruits,3449
+THN-10,2026-10-19,Dairy,2971
+THN-10,2026-10-19,Meat and eggs,828
+THN-10,2026-10-26,Vegetables and fruits,3453
+THN-10,2026-10-26,Dairy,2748
+THN-10,2026-10-26,Meat and eggs,800
+THN-10,2026-11-02,Vegetables and fruits,3405
+THN-10,2026-11-02,Dairy,2563
+THN-10,2026-11-02,Meat and eggs,781
+THN-10,2026-11-09,Vegetables and fruits,3490
+THN-10,2026-11-09,Dairy,2819
+THN-10,2026-11-09,Meat and eggs,824
+THN-10,2026-11-16,Vegetables and fruits,3456
+THN-10,2026-11-16,Dairy,2745
+THN-10,2026-11-16,Meat and eggs,770
+THN-10,2026-11-23,Vegetables and fruits,3380
+THN-10,2026-11-23,Dairy,2840
+THN-10,2026-11-23,Meat and eggs,789
+NAG-01,2026-06-01,Vegetables and fruits,2799
+NAG-01,2026-06-01,Dairy,2329
+NAG-01,2026-06-01,Meat and eggs,639
+NAG-01,2026-06-08,Vegetables and fruits,2826
+NAG-01,2026-06-08,Dairy,2332
+NAG-01,2026-06-08,Meat and eggs,652
+NAG-01,2026-06-15,Vegetables and fruits,2677
+NAG-01,2026-06-15,Dairy,2215
+NAG-01,2026-06-15,Meat and eggs,620
+NAG-01,2026-06-22,Vegetables and fruits,2624
+NAG-01,2026-06-22,Dairy,2341
+NAG-01,2026-06-22,Meat and eggs,624
+NAG-01,2026-06-29,Vegetables and fruits,2540
+NAG-01,2026-06-29,Dairy,2287
+NAG-01,2026-06-29,Meat and eggs,617
+NAG-01,2026-07-06,Vegetables and fruits,2930
+NAG-01,2026-07-06,Dairy,2233
+NAG-01,2026-07-06,Meat and eggs,645
+NAG-01,2026-07-13,Vegetables and fruits,2763
+NAG-01,2026-07-13,Dairy,2381
+NAG-01,2026-07-13,Meat and eggs,586
+NAG-01,2026-07-20,Vegetables and fruits,2756
+NAG-01,2026-07-20,Dairy,2199
+NAG-01,2026-07-20,Meat and eggs,645
+NAG-01,2026-07-27,Vegetables and fruits,2773
+NAG-01,2026-07-27,Dairy,2267
+NAG-01,2026-07-27,Meat and eggs,603
+NAG-01,2026-08-03,Vegetables and fruits,2641
+NAG-01,2026-08-03,Dairy,1921
+NAG-01,2026-08-03,Meat and eggs,616
+NAG-01,2026-08-10,Vegetables and fruits,2627
+NAG-01,2026-08-10,Dairy,2246
+NAG-01,2026-08-10,Meat and eggs,614
+NAG-01,2026-08-17,Vegetables and fruits,2948
+NAG-01,2026-08-17,Dairy,2270
+NAG-01,2026-08-17,Meat and eggs,640
+NAG-01,2026-08-24,Vegetables and fruits,2792
+NAG-01,2026-08-24,Dairy,1990
+NAG-01,2026-08-24,Meat and eggs,691
+NAG-01,2026-08-31,Vegetables and fruits,2872
+NAG-01,2026-08-31,Dairy,2246
+NAG-01,2026-08-31,Meat and eggs,638
+NAG-01,2026-09-07,Vegetables and fruits,2559
+NAG-01,2026-09-07,Dairy,2190
+NAG-01,2026-09-07,Meat and eggs,607
+NAG-01,2026-09-14,Vegetables and fruits,2876
+NAG-01,2026-09-14,Dairy,2451
+NAG-01,2026-09-14,Meat and eggs,642
+NAG-01,2026-09-21,Vegetables and fruits,2787
+NAG-01,2026-09-21,Dairy,2301
+NAG-01,2026-09-21,Meat and eggs,628
+NAG-01,2026-09-28,Vegetables and fruits,2823
+NAG-01,2026-09-28,Dairy,2280
+NAG-01,2026-09-28,Meat and eggs,625
+NAG-01,2026-10-05,Vegetables and fruits,2499
+NAG-01,2026-10-05,Dairy,2383
+NAG-01,2026-10-05,Meat and eggs,638
+NAG-01,2026-10-12,Vegetables and fruits,2947
+NAG-01,2026-10-12,Dairy,2228
+NAG-01,2026-10-12,Meat and eggs,658
+NAG-01,2026-10-19,Vegetables and fruits,2695
+NAG-01,2026-10-19,Dairy,2469
+NAG-01,2026-10-19,Meat and eggs,648
+NAG-01,2026-10-26,Vegetables and fruits,2731
+NAG-01,2026-10-26,Dairy,2372
+NAG-01,2026-10-26,Meat and eggs,682
+NAG-01,2026-11-02,Vegetables and fruits,2846
+NAG-01,2026-11-02,Dairy,2278
+NAG-01,2026-11-02,Meat and eggs,592
+NAG-01,2026-11-09,Vegetables and fruits,2847
+NAG-01,2026-11-09,Dairy,2361
+NAG-01,2026-11-09,Meat and eggs,667
+NAG-01,2026-11-16,Vegetables and fruits,2377
+NAG-01,2026-11-16,Dairy,2261
+NAG-01,2026-11-16,Meat and eggs,593
+NAG-01,2026-11-23,Vegetables and fruits,2696
+NAG-01,2026-11-23,Dairy,2322
+NAG-01,2026-11-23,Meat and eggs,618
+NAG-02,2026-06-01,Vegetables and fruits,2425
+NAG-02,2026-06-01,Dairy,1897
+NAG-02,2026-06-01,Meat and eggs,546
+NAG-02,2026-06-08,Vegetables and fruits,2486
+NAG-02,2026-06-08,Dairy,1964
+NAG-02,2026-06-08,Meat and eggs,559
+NAG-02,2026-06-15,Vegetables and fruits,2418
+NAG-02,2026-06-15,Dairy,1975
+NAG-02,2026-06-15,Meat and eggs,560
+NAG-02,2026-06-22,Vegetables and fruits,2310
+NAG-02,2026-06-22,Dairy,1936
+NAG-02,2026-06-22,Meat and eggs,555
+NAG-02,2026-06-29,Vegetables and fruits,2464
+NAG-02,2026-06-29,Dairy,2019
+NAG-02,2026-06-29,Meat and eggs,544
+NAG-02,2026-07-06,Vegetables and fruits,2407
+NAG-02,2026-07-06,Dairy,2001
+NAG-02,2026-07-06,Meat and eggs,537
+NAG-02,2026-07-13,Vegetables and fruits,2339
+NAG-02,2026-07-13,Dairy,2128
+NAG-02,2026-07-13,Meat and eggs,531
+NAG-02,2026-07-20,Vegetables and fruits,2468
+NAG-02,2026-07-20,Dairy,2125
+NAG-02,2026-07-20,Meat and eggs,557
+NAG-02,2026-07-27,Vegetables and fruits,2620
+NAG-02,2026-07-27,Dairy,2109
+NAG-02,2026-07-27,Meat and eggs,541
+NAG-02,2026-08-03,Vegetables and fruits,2437
+NAG-02,2026-08-03,Dairy,1883
+NAG-02,2026-08-03,Meat and eggs,581
+NAG-02,2026-08-10,Vegetables and fruits,2432
+NAG-02,2026-08-10,Dairy,1938
+NAG-02,2026-08-10,Meat and eggs,540
+NAG-02,2026-08-17,Vegetables and fruits,2481
+NAG-02,2026-08-17,Dairy,2009
+NAG-02,2026-08-17,Meat and eggs,542
+NAG-02,2026-08-24,Vegetables and fruits,2405
+NAG-02,2026-08-24,Dairy,1998
+NAG-02,2026-08-24,Meat and eggs,543
+NAG-02,2026-08-31,Vegetables and fruits,2297
+NAG-02,2026-08-31,Dairy,2066
+NAG-02,2026-08-31,Meat and eggs,545
+NAG-02,2026-09-07,Vegetables and fruits,2480
+NAG-02,2026-09-07,Dairy,1858
+NAG-02,2026-09-07,Meat and eggs,554
+NAG-02,2026-09-14,Vegetables and fruits,2418
+NAG-02,2026-09-14,Dairy,2008
+NAG-02,2026-09-14,Meat and eggs,554
+NAG-02,2026-09-21,Vegetables and fruits,2352
+NAG-02,2026-09-21,Dairy,2065
+NAG-02,2026-09-21,Meat and eggs,568
+NAG-02,2026-09-28,Vegetables and fruits,2405
+NAG-02,2026-09-28,Dairy,1909
+NAG-02,2026-09-28,Meat and eggs,570
+NAG-02,2026-10-05,Vegetables and fruits,2379
+NAG-02,2026-10-05,Dairy,1809
+NAG-02,2026-10-05,Meat and eggs,581
+NAG-02,2026-10-12,Vegetables and fruits,2357
+NAG-02,2026-10-12,Dairy,1939
+NAG-02,2026-10-12,Meat and eggs,562
+NAG-02,2026-10-19,Vegetables and fruits,2556
+NAG-02,2026-10-19,Dairy,2133
+NAG-02,2026-10-19,Meat and eggs,548
+NAG-02,2026-10-26,Vegetables and fruits,2417
+NAG-02,2026-10-26,Dairy,2082
+NAG-02,2026-10-26,Meat and eggs,541
+NAG-02,2026-11-02,Vegetables and fruits,2338
+NAG-02,2026-11-02,Dairy,1967
+NAG-02,2026-11-02,Meat and eggs,595
+NAG-02,2026-11-09,Vegetables and fruits,2337
+NAG-02,2026-11-09,Dairy,2027
+NAG-02,2026-11-09,Meat and eggs,585
+NAG-02,2026-11-16,Vegetables and fruits,2413
+NAG-02,2026-11-16,Dairy,1990
+NAG-02,2026-11-16,Meat and eggs,599
+NAG-02,2026-11-23,Vegetables and fruits,2414
+NAG-02,2026-11-23,Dairy,1833
+NAG-02,2026-11-23,Meat and eggs,531
+NAG-03,2026-06-01,Vegetables and fruits,2636
+NAG-03,2026-06-01,Dairy,2196
+NAG-03,2026-06-01,Meat and eggs,618
+NAG-03,2026-06-08,Vegetables and fruits,2653
+NAG-03,2026-06-08,Dairy,2233
+NAG-03,2026-06-08,Meat and eggs,585
+NAG-03,2026-06-15,Vegetables and fruits,2663
+NAG-03,2026-06-15,Dairy,2182
+NAG-03,2026-06-15,Meat and eggs,620
+NAG-03,2026-06-22,Vegetables and fruits,2543
+NAG-03,2026-06-22,Dairy,2223
+NAG-03,2026-06-22,Meat and eggs,607
+NAG-03,2026-06-29,Vegetables and fruits,2749
+NAG-03,2026-06-29,Dairy,2156
+NAG-03,2026-06-29,Meat and eggs,621
+NAG-03,2026-07-06,Vegetables and fruits,2763
+NAG-03,2026-07-06,Dairy,2193
+NAG-03,2026-07-06,Meat and eggs,652
+NAG-03,2026-07-13,Vegetables and fruits,2762
+NAG-03,2026-07-13,Dairy,2028
+NAG-03,2026-07-13,Meat and eggs,609
+NAG-03,2026-07-20,Vegetables and fruits,2579
+NAG-03,2026-07-20,Dairy,2123
+NAG-03,2026-07-20,Meat and eggs,595
+NAG-03,2026-07-27,Vegetables and fruits,2532
+NAG-03,2026-07-27,Dairy,2052
+NAG-03,2026-07-27,Meat and eggs,628
+NAG-03,2026-08-03,Vegetables and fruits,2628
+NAG-03,2026-08-03,Dairy,2227
+NAG-03,2026-08-03,Meat and eggs,572
+NAG-03,2026-08-10,Vegetables and fruits,2838
+NAG-03,2026-08-10,Dairy,2189
+NAG-03,2026-08-10,Meat and eggs,615
+NAG-03,2026-08-17,Vegetables and fruits,2340
+NAG-03,2026-08-17,Dairy,2094
+NAG-03,2026-08-17,Meat and eggs,601
+NAG-03,2026-08-24,Vegetables and fruits,2684
+NAG-03,2026-08-24,Dairy,2214
+NAG-03,2026-08-24,Meat and eggs,576
+NAG-03,2026-08-31,Vegetables and fruits,2495
+NAG-03,2026-08-31,Dairy,2258
+NAG-03,2026-08-31,Meat and eggs,579
+NAG-03,2026-09-07,Vegetables and fruits,2661
+NAG-03,2026-09-07,Dairy,1988
+NAG-03,2026-09-07,Meat and eggs,630
+NAG-03,2026-09-14,Vegetables and fruits,2661
+NAG-03,2026-09-14,Dairy,2247
+NAG-03,2026-09-14,Meat and eggs,645
+NAG-03,2026-09-21,Vegetables and fruits,2688
+NAG-03,2026-09-21,Dairy,2088
+NAG-03,2026-09-21,Meat and eggs,596
+NAG-03,2026-09-28,Vegetables and fruits,2566
+NAG-03,2026-09-28,Dairy,2239
+NAG-03,2026-09-28,Meat and eggs,597
+NAG-03,2026-10-05,Vegetables and fruits,2675
+NAG-03,2026-10-05,Dairy,2280
+NAG-03,2026-10-05,Meat and eggs,587
+NAG-03,2026-10-12,Vegetables and fruits,2521
+NAG-03,2026-10-12,Dairy,2119
+NAG-03,2026-10-12,Meat and eggs,620
+NAG-03,2026-10-19,Vegetables and fruits,2591
+NAG-03,2026-10-19,Dairy,2134
+NAG-03,2026-10-19,Meat and eggs,615
+NAG-03,2026-10-26,Vegetables and fruits,2721
+NAG-03,2026-10-26,Dairy,2200
+NAG-03,2026-10-26,Meat and eggs,591
+NAG-03,2026-11-02,Vegetables and fruits,2797
+NAG-03,2026-11-02,Dairy,2064
+NAG-03,2026-11-02,Meat and eggs,635
+NAG-03,2026-11-09,Vegetables and fruits,2519
+NAG-03,2026-11-09,Dairy,2116
+NAG-03,2026-11-09,Meat and eggs,576
+NAG-03,2026-11-16,Vegetables and fruits,2733
+NAG-03,2026-11-16,Dairy,2062
+NAG-03,2026-11-16,Meat and eggs,581
+NAG-03,2026-11-23,Vegetables and fruits,2607
+NAG-03,2026-11-23,Dairy,2209
+NAG-03,2026-11-23,Meat and eggs,598
+NAG-04,2026-06-01,Vegetables and fruits,2679
+NAG-04,2026-06-01,Dairy,2243
+NAG-04,2026-06-01,Meat and eggs,630
+NAG-04,2026-06-08,Vegetables and fruits,2595
+NAG-04,2026-06-08,Dairy,2171
+NAG-04,2026-06-08,Meat and eggs,593
+NAG-04,2026-06-15,Vegetables and fruits,2540
+NAG-04,2026-06-15,Dairy,2165
+NAG-04,2026-06-15,Meat and eggs,662
+NAG-04,2026-06-22,Vegetables and fruits,2633
+NAG-04,2026-06-22,Dairy,2263
+NAG-04,2026-06-22,Meat and eggs,597
+NAG-04,2026-06-29,Vegetables and fruits,2787
+NAG-04,2026-06-29,Dairy,2170
+NAG-04,2026-06-29,Meat and eggs,652
+NAG-04,2026-07-06,Vegetables and fruits,2680
+NAG-04,2026-07-06,Dairy,2154
+NAG-04,2026-07-06,Meat and eggs,599
+NAG-04,2026-07-13,Vegetables and fruits,2762
+NAG-04,2026-07-13,Dairy,2228
+NAG-04,2026-07-13,Meat and eggs,609
+NAG-04,2026-07-20,Vegetables and fruits,2823
+NAG-04,2026-07-20,Dairy,2308
+NAG-04,2026-07-20,Meat and eggs,616
+NAG-04,2026-07-27,Vegetables and fruits,2573
+NAG-04,2026-07-27,Dairy,2054
+NAG-04,2026-07-27,Meat and eggs,568
+NAG-04,2026-08-03,Vegetables and fruits,2755
+NAG-04,2026-08-03,Dairy,2170
+NAG-04,2026-08-03,Meat and eggs,590
+NAG-04,2026-08-10,Vegetables and fruits,2834
+NAG-04,2026-08-10,Dairy,2281
+NAG-04,2026-08-10,Meat and eggs,614
+NAG-04,2026-08-17,Vegetables and fruits,2771
+NAG-04,2026-08-17,Dairy,2305
+NAG-04,2026-08-17,Meat and eggs,629
+NAG-04,2026-08-24,Vegetables and fruits,2655
+NAG-04,2026-08-24,Dairy,2164
+NAG-04,2026-08-24,Meat and eggs,633
+NAG-04,2026-08-31,Vegetables and fruits,2762
+NAG-04,2026-08-31,Dairy,2141
+NAG-04,2026-08-31,Meat and eggs,632
+NAG-04,2026-09-07,Vegetables and fruits,2653
+NAG-04,2026-09-07,Dairy,2263
+NAG-04,2026-09-07,Meat and eggs,616
+NAG-04,2026-09-14,Vegetables and fruits,2662
+NAG-04,2026-09-14,Dairy,2133
+NAG-04,2026-09-14,Meat and eggs,612
+NAG-04,2026-09-21,Vegetables and fruits,2677
+NAG-04,2026-09-21,Dairy,2434
+NAG-04,2026-09-21,Meat and eggs,602
+NAG-04,2026-09-28,Vegetables and fruits,3028
+NAG-04,2026-09-28,Dairy,2158
+NAG-04,2026-09-28,Meat and eggs,648
+NAG-04,2026-10-05,Vegetables and fruits,2652
+NAG-04,2026-10-05,Dairy,2305
+NAG-04,2026-10-05,Meat and eggs,651
+NAG-04,2026-10-12,Vegetables and fruits,2679
+NAG-04,2026-10-12,Dairy,2026
+NAG-04,2026-10-12,Meat and eggs,610
+NAG-04,2026-10-19,Vegetables and fruits,2729
+NAG-04,2026-10-19,Dairy,2135
+NAG-04,2026-10-19,Meat and eggs,609
+NAG-04,2026-10-26,Vegetables and fruits,2908
+NAG-04,2026-10-26,Dairy,2332
+NAG-04,2026-10-26,Meat and eggs,604
+NAG-04,2026-11-02,Vegetables and fruits,2637
+NAG-04,2026-11-02,Dairy,2209
+NAG-04,2026-11-02,Meat and eggs,596
+NAG-04,2026-11-09,Vegetables and fruits,2706
+NAG-04,2026-11-09,Dairy,2264
+NAG-04,2026-11-09,Meat and eggs,624
+NAG-04,2026-11-16,Vegetables and fruits,2813
+NAG-04,2026-11-16,Dairy,2116
+NAG-04,2026-11-16,Meat and eggs,629
+NAG-04,2026-11-23,Vegetables and fruits,2825
+NAG-04,2026-11-23,Dairy,2157
+NAG-04,2026-11-23,Meat and eggs,650
+NAG-05,2026-06-01,Vegetables and fruits,3082
+NAG-05,2026-06-01,Dairy,2897
+NAG-05,2026-06-01,Meat and eggs,740
+NAG-05,2026-06-08,Vegetables and fruits,3201
+NAG-05,2026-06-08,Dairy,2648
+NAG-05,2026-06-08,Meat and eggs,739
+NAG-05,2026-06-15,Vegetables and fruits,3262
+NAG-05,2026-06-15,Dairy,2596
+NAG-05,2026-06-15,Meat and eggs,736
+NAG-05,2026-06-22,Vegetables and fruits,3103
+NAG-05,2026-06-22,Dairy,2528
+NAG-05,2026-06-22,Meat and eggs,759
+NAG-05,2026-06-29,Vegetables and fruits,3255
+NAG-05,2026-06-29,Dairy,2657
+NAG-05,2026-06-29,Meat and eggs,758
+NAG-05,2026-07-06,Vegetables and fruits,3046
+NAG-05,2026-07-06,Dairy,2434
+NAG-05,2026-07-06,Meat and eggs,685
+NAG-05,2026-07-13,Vegetables and fruits,3361
+NAG-05,2026-07-13,Dairy,2575
+NAG-05,2026-07-13,Meat and eggs,716
+NAG-05,2026-07-20,Vegetables and fruits,3232
+NAG-05,2026-07-20,Dairy,2601
+NAG-05,2026-07-20,Meat and eggs,683
+NAG-05,2026-07-27,Vegetables and fruits,3235
+NAG-05,2026-07-27,Dairy,2458
+NAG-05,2026-07-27,Meat and eggs,736
+NAG-05,2026-08-03,Vegetables and fruits,3002
+NAG-05,2026-08-03,Dairy,2633
+NAG-05,2026-08-03,Meat and eggs,695
+NAG-05,2026-08-10,Vegetables and fruits,3123
+NAG-05,2026-08-10,Dairy,2532
+NAG-05,2026-08-10,Meat and eggs,768
+NAG-05,2026-08-17,Vegetables and fruits,3007
+NAG-05,2026-08-17,Dairy,2552
+NAG-05,2026-08-17,Meat and eggs,688
+NAG-05,2026-08-24,Vegetables and fruits,3111
+NAG-05,2026-08-24,Dairy,2577
+NAG-05,2026-08-24,Meat and eggs,745
+NAG-05,2026-08-31,Vegetables and fruits,3242
+NAG-05,2026-08-31,Dairy,2581
+NAG-05,2026-08-31,Meat and eggs,721
+NAG-05,2026-09-07,Vegetables and fruits,3221
+NAG-05,2026-09-07,Dairy,2663
+NAG-05,2026-09-07,Meat and eggs,709
+NAG-05,2026-09-14,Vegetables and fruits,3185
+NAG-05,2026-09-14,Dairy,2522
+NAG-05,2026-09-14,Meat and eggs,735
+NAG-05,2026-09-21,Vegetables and fruits,3248
+NAG-05,2026-09-21,Dairy,2488
+NAG-05,2026-09-21,Meat and eggs,678
+NAG-05,2026-09-28,Vegetables and fruits,2964
+NAG-05,2026-09-28,Dairy,2729
+NAG-05,2026-09-28,Meat and eggs,681
+NAG-05,2026-10-05,Vegetables and fruits,3038
+NAG-05,2026-10-05,Dairy,2546
+NAG-05,2026-10-05,Meat and eggs,675
+NAG-05,2026-10-12,Vegetables and fruits,3264
+NAG-05,2026-10-12,Dairy,2434
+NAG-05,2026-10-12,Meat and eggs,707
+NAG-05,2026-10-19,Vegetables and fruits,3161
+NAG-05,2026-10-19,Dairy,2512
+NAG-05,2026-10-19,Meat and eggs,741
+NAG-05,2026-10-26,Vegetables and fruits,3053
+NAG-05,2026-10-26,Dairy,2460
+NAG-05,2026-10-26,Meat and eggs,702
+NAG-05,2026-11-02,Vegetables and fruits,3174
+NAG-05,2026-11-02,Dairy,2684
+NAG-05,2026-11-02,Meat and eggs,713
+NAG-05,2026-11-09,Vegetables and fruits,3222
+NAG-05,2026-11-09,Dairy,2498
+NAG-05,2026-11-09,Meat and eggs,734
+NAG-05,2026-11-16,Vegetables and fruits,3065
+NAG-05,2026-11-16,Dairy,2860
+NAG-05,2026-11-16,Meat and eggs,724
+NAG-05,2026-11-23,Vegetables and fruits,3276
+NAG-05,2026-11-23,Dairy,2510
+NAG-05,2026-11-23,Meat and eggs,722

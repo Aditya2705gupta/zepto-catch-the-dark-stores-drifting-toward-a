@@ -4,26 +4,88 @@
   <meta charset="utf-8">
   <title>Catch the dark stores drifting toward a food-safety failure before the FDA does</title>
   <style>
-    @page { margin: 18mm; }
-    body { font: 11pt/1.5 Georgia, serif; color: #222; max-width: 680px; margin: 0 auto; }
-    h1 { font-size: 22pt; margin: 0 0 4px; }
-    h2 { font: 600 13pt Helvetica, Arial, sans-serif; margin: 24px 0 6px; }
+    @page { size: A4; margin: 18mm; }
+    body { font: 10.5pt/1.5 Georgia, serif; color: #222; max-width: 680px; margin: 0 auto; }
+    h1 { font: 600 20pt/1.2 Helvetica, Arial, sans-serif; margin: 0 0 6px; }
+    h2 { font: 600 13pt Helvetica, Arial, sans-serif; margin: 22px 0 6px; }
     .sub, .note { font: 9pt Helvetica, Arial, sans-serif; color: #666; }
-    table { border-collapse: collapse; width: 100%; font: 9.5pt Helvetica, Arial, sans-serif; }
-    th, td { border-bottom: 1px solid #ddd; padding: 5px 8px; text-align: left; }
+    .box { font: 9.5pt/1.4 Helvetica, Arial, sans-serif; background: #f6effc; border-left: 3px solid #8a0ccb; padding: 8px 12px; margin: 12px 0; }
+    table { border-collapse: collapse; width: 100%; font: 9pt Helvetica, Arial, sans-serif; margin: 8px 0; }
+    th, td { border-bottom: 1px solid #ddd; padding: 4px 6px; text-align: left; vertical-align: top; }
+    td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     img { max-width: 100%; }
+    .page { page-break-before: always; }
+    blockquote { margin: 8px 0 8px 12px; font-style: italic; color: #444; }
+    ul, ol { padding-left: 20px; }
   </style>
 </head>
 <body>
-  <h1>Catch the dark stores drifting toward a food-safety failure before the FDA does</h1>
-  <p class="sub">An independent project on Zepto by Aditya Gupta, NSUT. Synthetic data.</p>
-  <h2>Problem</h2><p>REPLACE: problem and public evidence.</p>
-  <h2>The customer</h2><p>REPLACE: who feels it, where in their journey, real quotes.</p>
-  <h2>Product thinking</h2><p>REPLACE: why this first, success and guardrail metrics, smallest version, trade-off.</p>
-  <h2>Approach</h2><p>REPLACE: data, SQL, model, prototype.</p>
-  <h2>Findings</h2><p>REPLACE: numbers from the code, with a table or chart.</p>
-  <h2>Recommendation</h2><p>REPLACE: what to change, who owns it, expected impact, how to test it.</p>
-  <h2>How I used AI</h2><p>REPLACE: what Claude generated, what was checked by hand, one correction.</p>
-  <p class="note">Not affiliated with or endorsed by Zepto.</p>
+  <h1>Six of the seven dark stores a complaint-rate screen flags fail the audit</h1>
+  <p class="sub">A weekly fresh-quality screen for dark stores. An independent project on Zepto by Aditya Gupta, B.Tech, NSUT, 26 Dec 2026. Synthetic complaint and order data, shaped to public facts. Not affiliated with or endorsed by Zepto.</p>
+
+  <div class="box"><b>In one line:</b> on 60 synthetic Maharashtra dark stores over 26 weeks, ranking stores by quality complaints per 1,000 fresh orders, with an anomaly flag on top, picks 7 stores for audit and 6 of them fail it. Picking the 7 stores with the most complaints finds 2. The confirmed stores were flagged a median of 4 weeks before the December audit, the earliest 16 weeks before.</div>
+
+  <h2>1. The question</h2>
+  <p>In November 2026 the Maharashtra FDA suspended the food licence of Zepto's Sakinaka dark store after inspectors found live cockroaches and expired or damaged food stored with sale stock (The Statesman, Nov 2026). For months before that, customers had been writing about rotten vegetables, expired products and damaged packets:</p>
+  <blockquote>"They send rotten and smelly vegetables and chicken and the customer chat support does nothing." (Trustpilot, 15 Jul 2026)</blockquote>
+  <p>Each complaint like this ends in a chat reply and, at best, a refund. It is not counted against the store it came from. Zepto ran 1,139 dark stores at about 2,140 orders per store per day in Q4 FY26 (UDRHP reporting), so a closed store loses a lot of orders, and a suspension makes national news.</p>
+  <p>The question for the quality and food-safety team: <b>which dark stores are drifting toward a food-safety failure, judged by their own customers' complaints, and which should get an audit this week?</b></p>
+
+  <h2>2. The data</h2>
+  <ul>
+    <li><b>All synthetic</b> (<code>generate_dataset.py</code>, fixed seed). Per-store complaint and hygiene data is not public. 60 dark stores in Maharashtra (Mumbai 30, Pune 15, Thane 10, Nagpur 5), 26 weeks from 1 Jun to 29 Nov 2026.</li>
+    <li><b>Orders:</b> weekly orders containing each fresh category (vegetables and fruits, dairy, meat and eggs). Store volume is set around Zepto's ~2,140 orders per store per day; the sample averages 2,240.</li>
+    <li><b>Complaints:</b> 40,658 rows, one per complaint: store, date, category, SKU and reason. Quality reasons are rotten, expired, damaged packet and bad smell, the themes in the reviews. Missing, wrong and late complaints are in the log too (29.6% of the last 4 weeks), and the SQL leaves them out.</li>
+    <li><b>Audit:</b> a synthetic audit of all 60 stores in the first week of December: at risk or pass, with the main finding. 9 stores are at risk. This is the ground truth the screen is scored against.</li>
+    <li><b>Planted patterns, my assumptions:</b> 6 stores whose rate drifts up from different weeks, driven by one or two SKUs; 3 very busy stores with normal rates; 2 stores high but stable; 1 store with a one-week bad batch; 2 at-risk stores that complaints cannot see. The point is to check what the screen finds and what fools it.</li>
+  </ul>
+
+  <h2>3. The method</h2>
+  <ol>
+    <li><b>The metric:</b> quality complaints per 1,000 fresh orders, last 4 weeks against the prior 4. A rate, not a count, so a busy store is not punished for being busy.</li>
+    <li><b>SQL</b> (Postgres on Neon, 8 named queries): fleet trend with LAG, the store screen with RANK by rate and by count, driving SKUs with ROW_NUMBER, the 12-week store series for the prototype, the screen against the audit, weeks of warning (a gaps-and-islands query over the weekly flags) and the running total of complaints at the worst store.</li>
+    <li><b>Three ways to pick stores</b>, each scored against the audit: (a) the 7 stores with the most quality complaints; (b) a rate rule, 1.5 times the fleet rate; (c) an IsolationForest on five features (rate against the fleet, the worst category's z-score, change on the prior 4 weeks, z-score against the store's own earlier rate, share of complaints that are "expired"), kept only when the store or one category is clearly above the fleet. (a) picks as many stores as (c), so both use the same audit budget.</li>
+    <li><b>Backtest:</b> the model is refitted every week from 27 Jul to 23 Nov using only data up to that week. Weeks of warning is the length of each confirmed store's unbroken run of flagged weeks before the audit.</li>
+    <li><b>Tests</b> on three scenarios that differ from the main data: a quiet fleet (at most one flag), a busy but clean store at 3 times the volume (top by count, not flagged), and a store drifting in dairy only (flagged, dairy named). All pass.</li>
+  </ol>
+
+  <h2 class="page">4. Findings</h2>
+  <img src="chart_methods.png" alt="Bar chart: the model picks 7 stores and 6 fail the audit; the rate rule picks 5 and 4 fail; most complaints picks 7 and 2 fail">
+  <ol>
+    <li><b>Counts point at busy stores, not dirty ones.</b> Ranked by raw complaints, 3 of the top 8 are the busiest stores with normal rates (MUM-02 is 3rd by count and 18th by rate). Only 2 of the 7 most-complained-about stores fail the audit.</li>
+    <li><b>The rate screen finds two thirds of the at-risk stores.</b> The model flags 7 stores and 6 fail the audit (86%); it finds 6 of the 9 at-risk stores. The 1.5-times rate rule is almost as precise (4 of 5) but finds only 4.</li>
+    <li><b>A chicken problem hides in the all-fresh rate.</b> MUM-19's chicken complaints run 2.8 times the fleet's meat rate, but meat is about a ninth of fresh orders, so its all-fresh rate (2.89) sits at the fleet average. The rate rule misses it; the model's category feature catches it.</li>
+    <li><b>The model gives weeks of warning.</b> The 6 confirmed stores were flagged a median of 4 weeks before the audit. MUM-07 was flagged on 10 Aug, 16 weeks ahead; customers filed 615 more quality complaints there from that week to the end of November. The audit found pests and expired stock kept with sale stock, the same findings as the Sakinaka case.</li>
+    <li><b>What drives a flag is usually one or two SKUs, and "expired".</b> At MUM-24, Tomato 1 kg is 55% of quality complaints, mostly expired; at MUM-07, tomatoes (44%) and paneer (28%). That turns a flag into a short audit brief: which shelf to check first.</li>
+    <li><b>What it misses.</b> 3 at-risk stores are not flagged: PUN-09 runs high but steady (1.37 times the fleet), and the 2 stores with pests customers never see have normal rates. Complaints are a leading signal, not a replacement for routine audits. One store that passes (MUM-28) is flagged: a high but stable rate.</li>
+  </ol>
+  <img src="chart_drift.png" alt="Line chart: MUM-07's weekly rate rises from about 3 to 8 per 1,000 fresh orders while the fleet stays near 2.5; flagged from 10 Aug">
+
+  <h2>5. What a closed store costs</h2>
+  <p>A suspended store-day loses the store's orders. At the sample average of 2,240 orders a day and Zepto's FY26 average order value of Rs 387, that is about Rs 8.7 lakh of orders a day, before the news coverage. The length of a suspension and the cost of an audit are not public, so the prototype lets the user set both. At my assumption of Rs 10,000 an audit, auditing all 7 flagged stores costs Rs 70,000, less than 2 hours of one average store's orders. These are gross order values, not profit.</p>
+
+  <h2 class="page">6. Recommendation</h2>
+  <table>
+    <thead><tr><th>Change</th><th>Owner</th><th>Expected impact (sample)</th><th>How to test</th></tr></thead>
+    <tbody>
+      <tr><td>Tag every fresh complaint with store, SKU and reason, and count quality complaints per 1,000 fresh orders per store each week</td><td>Customer support ops with the quality analytics team</td><td>Makes the signal exist: today it ends in a refund</td><td>Check one month of tagged complaints against a hand-labelled sample of 200</td></tr>
+      <tr><td>Run the screen every Monday for one state and audit the flagged stores within the week, with the drafted brief</td><td>Quality and food-safety team, Maharashtra</td><td>6 of 7 audits find a real problem, against 2 of 7 for the most-complaints list</td><td>Shadow mode for 8 weeks: audit flagged stores and an equal random sample; compare hit rates</td></tr>
+      <tr><td>Screen each fresh category, not only the total</td><td>Quality analytics</td><td>Catches small-category problems like MUM-19's chicken</td><td>Count category-only flags the audit confirms</td></tr>
+      <tr><td>Keep routine audits for every store</td><td>Dark-store operations</td><td>Covers the 3 at-risk stores complaints cannot see</td><td>Track at-risk findings in stores the screen did not flag</td></tr>
+    </tbody>
+  </table>
+  <p><b>Success metric:</b> share of flagged stores the audit confirms as at risk. <b>Guardrail:</b> flags in stores that pass, per week; a flag is a reason to audit, never an automatic penalty, because complaint rates also move with customer mix. <b>Smallest version worth shipping:</b> the three fresh categories, one state, one weekly table. <b>Trade-off:</b> the model is gated to stores clearly above the fleet, so a store at a steady, moderately high rate (PUN-09) is not flagged; lowering the gate finds it but sends auditors to more stores that pass.</p>
+
+  <h2>7. Limitations</h2>
+  <ul>
+    <li>Synthetic data: the drift patterns and the audit results are my assumptions. Only store count, throughput and the FDA findings come from public sources. Real precision will differ.</li>
+    <li>The planted drifts are clean; real complaints are noisier, and tagging reasons from free-text chats would add errors.</li>
+    <li>"Fresh orders" counts an order once per fresh category it contains, so an order with vegetables and dairy counts twice.</li>
+    <li>The audit brief is drafted by rules from the complaint reasons, not by a language model.</li>
+    <li>There was no walk-through of the app; the customer journey comes from reviews in Muse's research.</li>
+  </ul>
+  <h2>How I used AI</h2>
+  <p>Claude wrote the generator, SQL, model, prototype and first drafts. I checked the windows by hand (the SQL's last-4-week rate for MUM-07, 205 complaints over 28,631 fresh orders = 7.16, matches the model's file and the prototype) and read every flagged store's SKUs against the planted drift. One correction: the first model gated on a 1.2-times rate ratio per category and flagged 4 stores in a test fleet where nothing was wrong, because meat counts are small and noisy. I switched the gate to Poisson z-scores, and the quiet-fleet test now passes.</p>
+  <p class="note">Sources (from Muse's research): The Statesman and Outlook Business, Nov 2026 (FDA action); Trustpilot reviews of Zepto, pages 4 and 6; Times of India and Angel One (UDRHP figures: 1,139 dark stores, ~2,140 orders per store per day); VaultStreet / Blooprint (AOV Rs 387, FY26).</p>
 </body>
 </html>
