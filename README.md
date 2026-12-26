@@ -3,7 +3,7 @@
 An independent project on **Zepto**, built with public information by Aditya Gupta, B.Tech, NSUT.
 It is not affiliated with or endorsed by Zepto.
 
-**Live prototype:** {{LIVE_URL}}  ·  **Report:** [report/report.pdf](report/report.pdf)
+**Live prototype:** https://zepto-catch-the-dark-stores-driftin.vercel.app  ·  **Report:** [report/report.pdf](report/report.pdf)
 
 > Synthetic data, generated to match public facts. Findings are illustrative, not the company's real numbers.
 
